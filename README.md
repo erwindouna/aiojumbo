@@ -24,8 +24,8 @@ An asynchronous Python client for the API behind the [Jumbo](https://www.jumbo.c
 | Area | Examples |
 | --- | --- |
 | Products | search with paging, sorting and facets, lookup by SKU or barcode (EAN), product details, search suggestions; no login needed |
-| Basket | read the basket with totals and minimum order value, add products, change quantities, remove products, empty the basket |
-| Lists | your product lists, previously bought products, the in-store shopping list |
+| Basket | read the basket with totals and minimum order value, add one or several products at once, change quantities, remove products, empty the basket |
+| Lists | your product lists, previously bought products and a search within them, the in-store shopping list |
 | Orders | open and past orders, delivery time, store receipts, available and reserved delivery periods |
 | Checkout | address, delivery or pickup, store, delivery period, voucher codes, place an order |
 | Changing orders | cancel an order, change its products, its delivery period or its voucher codes |

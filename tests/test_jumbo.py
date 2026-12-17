@@ -21,6 +21,7 @@ from aiojumbo import (
     JumboError,
     JumboResponseError,
     JumboTimeoutError,
+    NewBasketLine,
     Tokens,
 )
 
@@ -86,6 +87,14 @@ async def test_get_basket(aresponses: ResponsesMockServer, jumbo_client: Jumbo, 
             id="add",
         ),
         pytest.param(
+            "add_basket_lines",
+            ([NewBasketLine(sku=SKU, quantity=2), NewBasketLine(sku="498518PAK")],),
+            "add_basket_lines.json",
+            "AddBasketItems",
+            {"lines": [{"sku": SKU, "quantity": 2}, {"sku": "498518PAK", "quantity": 1}], "type": "ECOMMERCE"},
+            id="add_lines",
+        ),
+        pytest.param(
             "update_basket_line",
             ("line-1", 3),
             "update_basket_line.json",
@@ -121,6 +130,14 @@ async def test_basket_mutations(
     assert basket == snapshot
     assert requests[0]["body"]["operationName"] == operation
     assert requests[0]["body"]["variables"]["input"] == expected_input
+
+
+async def test_add_basket_lines_without_lines(aresponses: ResponsesMockServer, jumbo_client: Jumbo) -> None:
+    """Test adding no lines is refused before a request is made."""
+    with pytest.raises(ValueError, match="at least one line"):
+        await jumbo_client.add_basket_lines([])
+
+    aresponses.assert_plan_strictly_followed()
 
 
 @pytest.mark.parametrize(

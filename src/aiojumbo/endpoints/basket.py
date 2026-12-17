@@ -5,10 +5,12 @@ from typing import TYPE_CHECKING, Any
 from aiojumbo.client import JumboClient
 from aiojumbo.const import ORDER_CHANNEL
 from aiojumbo.exceptions import JumboBasketError
-from aiojumbo.models.basket import Basket, BasketType
+from aiojumbo.models.basket import Basket, BasketType, NewBasketLine
 from aiojumbo.queries import basket as queries
 
 if TYPE_CHECKING:
+    from collections.abc import Sequence
+
     from aiojumbo.models.common import Money
 
 
@@ -44,8 +46,21 @@ class BasketMixin(JumboClient):
 
         Use `set_basket_quantity` for a product that may already be in the basket.
         """
+        return await self.add_basket_lines([NewBasketLine(sku=sku, quantity=quantity)], basket_type=basket_type)
+
+    async def add_basket_lines(self, lines: Sequence[NewBasketLine], *, basket_type: BasketType = BasketType.ECOMMERCE) -> Basket:
+        """Add products to the basket as new lines in one request and return the basket.
+
+        This is how the Jumbo app adds all products of a recipe at once.
+        """
+        if not lines:
+            msg = "Pass at least one line"
+            raise ValueError(msg)
         return await self._basket_mutation(
-            "AddBasketItems", queries.ADD_BASKET_LINES, "addBasketLines", {"lines": [{"sku": sku, "quantity": quantity}], "type": basket_type}
+            "AddBasketItems",
+            queries.ADD_BASKET_LINES,
+            "addBasketLines",
+            {"lines": [{"sku": line.sku, "quantity": line.quantity} for line in lines], "type": basket_type},
         )
 
     async def update_basket_line(self, line_id: str, quantity: int, *, basket_type: BasketType = BasketType.ECOMMERCE) -> Basket:

@@ -1,13 +1,17 @@
 """Product lists and the in-store shopping list of the Jumbo API."""
 
 from datetime import UTC, datetime
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 from aiojumbo.client import JumboClient
 from aiojumbo.exceptions import JumboResponseError
+from aiojumbo.models.catalog import ProductSearch
 from aiojumbo.models.lists import CustomerProductLists, EarlierBoughtProducts, ProductList, ProductListSort, ShoppingList, ShoppingListItem
 from aiojumbo.models.products import Product
 from aiojumbo.queries import lists as queries
+
+if TYPE_CHECKING:
+    from collections.abc import Sequence
 
 EARLIER_BOUGHT_LIST_ID = "mostorearlierbought"
 PRODUCT_LIST_TITLE_MAX_LENGTH = 200
@@ -86,6 +90,35 @@ class ListsMixin(JumboClient):
             sort_options=result.get("sortOptions"),
             products=[Product.from_dict(item["product"]) for item in result.get("items") or [] if item.get("product")],
         )
+
+    async def get_product_list_skus(self, list_id: str) -> list[str]:
+        """Return the SKUs of all products on a product list, without paging."""
+        result = await self._product_list_v2("GetProductListSkus", queries.PRODUCT_LIST_SKUS, {"productListV2Id": list_id})
+        skus: list[str] = result.get("skus") or []
+        return skus
+
+    async def get_earlier_bought_skus(self) -> list[str]:
+        """Return the SKUs of all products the customer bought before."""
+        return await self.get_product_list_skus(EARLIER_BOUGHT_LIST_ID)
+
+    async def search_earlier_bought_products(
+        self, terms: str, *, skus: Sequence[str] | None = None, offset: int = 0, limit: int | None = None
+    ) -> ProductSearch:
+        """Search the products the customer bought before, one page at a time, the way the Jumbo app searches its "bought before" page.
+
+        Pass `skus` from `get_earlier_bought_skus` to skip fetching them again for every search.
+        """
+        if skus is None:
+            skus = await self.get_earlier_bought_skus()
+        if not skus:
+            return ProductSearch(count=0)
+        search_input: dict[str, Any] = {"offSet": offset, "searchType": "keyword", "searchTerms": terms, "skuFilter": ",".join(skus)}
+        if limit is not None:
+            search_input["limit"] = limit
+        data = await self._graphql(
+            "list", "GetEarlierBoughtListSearchResult", queries.SEARCH_EARLIER_BOUGHT, {"input": search_input}, authenticated=True
+        )
+        return ProductSearch.from_dict(data["searchProducts"])
 
     async def create_product_list(self, title: str) -> str:
         """Create a product list and return its id."""

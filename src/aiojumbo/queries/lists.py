@@ -107,6 +107,35 @@ query productListV2Query($productListV2Id: ID!, $pagination: PaginationInput, $s
 }
 """
 
+PRODUCT_LIST_SKUS = """
+query GetProductListSkus($productListV2Id: ID!) {
+  productListV2(id: $productListV2Id) {
+    skus
+  }
+}
+"""
+
+SEARCH_EARLIER_BOUGHT = """
+query GetEarlierBoughtListSearchResult($input: ProductSearchInput!) {
+  searchProducts(input: $input) {
+    count
+    products {
+      sku
+      title
+      brand
+      subtitle: packSizeDisplay
+      image
+      link
+      inAssortment
+      assortmentEligibility { orderable orderabilityStatus }
+      availability { availability isAvailable label reason }
+      price { price promoPrice pricePerUnit { price unit } }
+      quantityDetails { minAmount maxAmount stepAmount defaultAmount }
+    }
+  }
+}
+"""
+
 CREATE_PRODUCT_LIST = """
 mutation CreateProductList($input: CreateProductListInput!) {
   createProductList(input: $input) { id }

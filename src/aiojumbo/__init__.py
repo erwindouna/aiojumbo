@@ -34,6 +34,7 @@ from .models.basket import (
     BasketType,
     CheckoutMinimumOrderValue,
     MinimumOrderValue,
+    NewBasketLine,
 )
 from .models.catalog import (
     BrandSuggestion,
@@ -184,6 +185,7 @@ __all__ = [
     "LoyaltyCard",
     "MinimumOrderValue",
     "Money",
+    "NewBasketLine",
     "NewsletterPreferences",
     "NextOrders",
     "NutriScore",
