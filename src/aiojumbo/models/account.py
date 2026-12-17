@@ -1,18 +1,20 @@
 """Models for changes to the Jumbo account."""
 
 from dataclasses import dataclass, field, fields
-from enum import StrEnum
 from typing import Any
 
 from mashumaro import field_options
 from mashumaro.mixins.orjson import DataClassORJSONMixin
 
+from aiojumbo.models.common import ResponseEnum
 
-class AddressType(StrEnum):
+
+class AddressType(ResponseEnum):
     """What an address of the customer is used for."""
 
     DELIVERY = "DELIVERY"
     BILLING = "BILLING"
+    UNKNOWN = "UNKNOWN"
 
 
 @dataclass(kw_only=True)

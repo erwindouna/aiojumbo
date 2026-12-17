@@ -1,13 +1,12 @@
 """Models for the Jumbo customer."""
 
 from dataclasses import dataclass, field
-from enum import StrEnum
 
 from mashumaro import field_options
 from mashumaro.mixins.orjson import DataClassORJSONMixin
 
 from aiojumbo.models.account import CustomerAddress
-from aiojumbo.models.common import LoyaltyCard
+from aiojumbo.models.common import LoyaltyCard, ResponseEnum
 
 
 @dataclass(kw_only=True)
@@ -100,12 +99,13 @@ class Profile(DataClassORJSONMixin):
     loyalty_card: LoyaltyCard | None = field(default=None, metadata=field_options(alias="loyaltyCard"))
 
 
-class PackingState(StrEnum):
+class PackingState(ResponseEnum):
     """Whether a personal promotion has been unwrapped."""
 
     NONPACKED = "NONPACKED"
     PACKED = "PACKED"
     UNPACKED = "UNPACKED"
+    UNKNOWN = "UNKNOWN"
 
 
 @dataclass(kw_only=True)
