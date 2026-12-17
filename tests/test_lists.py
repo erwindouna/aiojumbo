@@ -80,6 +80,38 @@ async def lists_client_fixture(tokens: Tokens) -> AsyncGenerator[ListsMixin]:
             id="get_earlier_bought_products",
         ),
         pytest.param(
+            "get_product_list_skus",
+            {"list_id": "list-1"},
+            "lists_product_list_skus.json",
+            "GetProductListSkus",
+            {"productListV2Id": "list-1"},
+            id="get_product_list_skus",
+        ),
+        pytest.param(
+            "get_earlier_bought_skus",
+            {},
+            "lists_product_list_skus.json",
+            "GetProductListSkus",
+            {"productListV2Id": "mostorearlierbought"},
+            id="get_earlier_bought_skus",
+        ),
+        pytest.param(
+            "search_earlier_bought_products",
+            {"terms": "melk", "skus": [SKU, "498518PAK"]},
+            "lists_search_earlier_bought.json",
+            "GetEarlierBoughtListSearchResult",
+            {"input": {"offSet": 0, "searchType": "keyword", "searchTerms": "melk", "skuFilter": f"{SKU},498518PAK"}},
+            id="search_earlier_bought_products",
+        ),
+        pytest.param(
+            "search_earlier_bought_products",
+            {"terms": "melk", "skus": [SKU], "offset": 10, "limit": 10},
+            "lists_search_earlier_bought.json",
+            "GetEarlierBoughtListSearchResult",
+            {"input": {"offSet": 10, "searchType": "keyword", "searchTerms": "melk", "skuFilter": SKU, "limit": 10}},
+            id="search_earlier_bought_products_next_page",
+        ),
+        pytest.param(
             "create_product_list",
             {"title": "Weekboodschappen"},
             "lists_create_product_list.json",
@@ -177,6 +209,31 @@ async def test_lists(
     assert requests[0]["headers"]["x-source"] == "JUMBO_MOBILE-list"
 
 
+async def test_search_earlier_bought_products_fetches_skus(aresponses: ResponsesMockServer, lists_client: ListsMixin) -> None:
+    """Test searching the earlier bought products looks up their SKUs first when they are not passed."""
+    requests: list[dict[str, Any]] = []
+    aresponses.add(HOST, PATH, "POST", _capture(requests, "lists_product_list_skus.json"))
+    aresponses.add(HOST, PATH, "POST", _capture(requests, "lists_search_earlier_bought.json"))
+    result = await lists_client.search_earlier_bought_products("melk")
+
+    assert [product.sku for product in result.products] == [SKU]
+    assert [request["body"]["operationName"] for request in requests] == ["GetProductListSkus", "GetEarlierBoughtListSearchResult"]
+    assert requests[1]["body"]["variables"]["input"]["skuFilter"] == f"{SKU},498518PAK"
+
+
+@pytest.mark.parametrize("skus_response", [pytest.param({"skus": []}, id="empty"), pytest.param({"skus": None}, id="null")])
+async def test_search_earlier_bought_products_nothing_bought(
+    aresponses: ResponsesMockServer, lists_client: ListsMixin, skus_response: dict[str, Any]
+) -> None:
+    """Test searching without earlier bought products does not search all products."""
+    aresponses.add(HOST, PATH, "POST", _json(json.dumps({"data": {"productListV2": skus_response}})))
+    result = await lists_client.search_earlier_bought_products("melk")
+
+    assert result.count == 0
+    assert result.products == []
+    aresponses.assert_plan_strictly_followed()
+
+
 async def test_favourites(aresponses: ResponsesMockServer, lists_client: ListsMixin) -> None:
     """Test the favourites list is found among the product lists."""
     aresponses.add(HOST, PATH, "POST", _json(load_fixtures("lists_customer_product_lists.json")))
@@ -188,7 +245,11 @@ async def test_favourites(aresponses: ResponsesMockServer, lists_client: ListsMi
 
 @pytest.mark.parametrize(
     ("method", "args"),
-    [pytest.param("get_product_list", ("list-1",), id="product_list"), pytest.param("get_earlier_bought_products", (), id="earlier_bought")],
+    [
+        pytest.param("get_product_list", ("list-1",), id="product_list"),
+        pytest.param("get_earlier_bought_products", (), id="earlier_bought"),
+        pytest.param("get_product_list_skus", ("list-1",), id="product_list_skus"),
+    ],
 )
 async def test_product_list_missing(aresponses: ResponsesMockServer, lists_client: ListsMixin, method: str, args: tuple[str, ...]) -> None:
     """Test a product list that does not exist."""

@@ -17,6 +17,14 @@ class BasketType(StrEnum):
     AMEND_ORDER = "AMENDORDER"
 
 
+@dataclass(frozen=True, kw_only=True)
+class NewBasketLine:
+    """A product to add to the basket as a new line."""
+
+    sku: str
+    quantity: int = 1
+
+
 @dataclass(kw_only=True)
 class BasketDiscounts(DataClassORJSONMixin):
     """Discounts on a basket."""
