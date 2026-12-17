@@ -113,14 +113,6 @@ async def checkout_client_fixture(tokens: Tokens) -> AsyncGenerator[CheckoutMixi
             id="address_without_addition",
         ),
         pytest.param(
-            "check_postal_code",
-            ("1234AB",),
-            {"data": {"checkPostalCode": {"homeDeliveryAvailable": True}}},
-            "CheckoutCheckPostalCode",
-            {"postalCode": "1234AB"},
-            id="postal_code",
-        ),
-        pytest.param(
             "set_fulfilment_type",
             (FulfilmentType.COLLECTION,),
             {"data": {"saveFulfilmentTypeToCheckoutSession": {"fulfilmentType": "COLLECTION"}}},
@@ -143,14 +135,6 @@ async def checkout_client_fixture(tokens: Tokens) -> AsyncGenerator[CheckoutMixi
             "CheckoutStores",
             {"input": {"deliveryDate": "2026-12-24", "fulfilmentType": "HOME_DELIVERY", "postalCode": "1234AB"}},
             id="no_stores",
-        ),
-        pytest.param(
-            "get_pickup_stores",
-            (52.1, "5.1"),
-            _fixture("checkout_pickup_stores.json"),
-            "StoresByCoordinates",
-            {"input": {"latitude": "52.1", "longitude": "5.1", "locationTypes": ["PICK_UP_POINT", "SUPERMARKET_PICK_UP_POINT"]}},
-            id="pickup_stores",
         ),
         pytest.param(
             "set_checkout_store",
@@ -326,6 +310,48 @@ async def test_operations(
     assert requests[0]["body"]["variables"] == variables
     assert requests[0]["headers"]["x-source"] == f"JUMBO_MOBILE-{domain}"
     assert requests[0]["headers"]["Authorization"] == "Bearer access"
+
+
+@pytest.mark.parametrize(
+    ("method", "args", "response", "operation", "variables"),
+    [
+        pytest.param(
+            "check_postal_code",
+            ("1234AB",),
+            {"data": {"checkPostalCode": {"homeDeliveryAvailable": True}}},
+            "CheckoutCheckPostalCode",
+            {"postalCode": "1234AB"},
+            id="postal_code",
+        ),
+        pytest.param(
+            "get_pickup_stores",
+            (52.1, "5.1"),
+            _fixture("checkout_pickup_stores.json"),
+            "StoresByCoordinates",
+            {"input": {"latitude": "52.1", "longitude": "5.1", "locationTypes": ["PICK_UP_POINT", "SUPERMARKET_PICK_UP_POINT"]}},
+            id="pickup_stores",
+        ),
+    ],
+)
+async def test_lookups_without_login(
+    aresponses: ResponsesMockServer,
+    method: str,
+    args: tuple[Any, ...],
+    response: dict[str, Any],
+    operation: str,
+    variables: dict[str, Any],
+    snapshot: SnapshotAssertion,
+) -> None:
+    """Test the lookups that Jumbo answers without a login."""
+    requests: list[dict[str, Any]] = []
+    aresponses.add(HOST, PATH, "POST", _capture(requests, response))
+    async with CheckoutMixin() as client:
+        result = await getattr(client, method)(*args)
+
+    assert result == snapshot
+    assert requests[0]["body"]["operationName"] == operation
+    assert requests[0]["body"]["variables"] == variables
+    assert "Authorization" not in requests[0]["headers"]
 
 
 @pytest.mark.parametrize("include_basket", [True, False])

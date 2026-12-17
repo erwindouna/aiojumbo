@@ -3,15 +3,15 @@
     "storesByCoordinates": {
       "stores": [
         {
-          "distance": 0.8,
-          "storeId": "3605",
-          "name": "Jumbo Voorbeeldstad Marktplein",
+          "distance": "6.23",
+          "storeId": "6444",
+          "name": "Jumbo Diemen Kruidenhof",
           "location": {
             "address": {
-              "houseNumber": "1",
-              "postalCode": "1234CD",
-              "street": "Marktplein",
-              "city": "Voorbeeldstad"
+              "houseNumber": "26",
+              "postalCode": "1112PS",
+              "street": "Kruidenhof",
+              "city": "DIEMEN"
             }
           }
         }

@@ -295,21 +295,24 @@ async def test_update_dietary_preferences(aresponses: ResponsesMockServer, accou
     assert requests[0]["body"]["variables"] == {"customerId": CUSTOMER_ID, "active": True, "noGluten": True, "noPeanut": False}
 
 
-async def test_search_address(aresponses: ResponsesMockServer, account_client: AccountMixin, snapshot: SnapshotAssertion) -> None:
-    """Test searching an address."""
+async def test_search_address(aresponses: ResponsesMockServer, snapshot: SnapshotAssertion) -> None:
+    """Test searching an address, which needs no login."""
     requests: list[dict[str, Any]] = []
     aresponses.add(HOST, PATH, "POST", _capture(requests, "account_address_search.json"))
-    addresses = await account_client.search_address("1234AB", 12)
+    async with AccountMixin() as client:
+        addresses = await client.search_address("5462CE", 15)
 
     assert addresses == snapshot
     assert requests[0]["body"]["operationName"] == "AddressSearch"
-    assert requests[0]["body"]["variables"] == {"input": {"postalCode": "1234AB", "houseNumber": 12}}
+    assert requests[0]["body"]["variables"] == {"input": {"postalCode": "5462CE", "houseNumber": 15}}
+    assert "Authorization" not in requests[0]["headers"]
 
 
-async def test_search_address_no_result(aresponses: ResponsesMockServer, account_client: AccountMixin) -> None:
+async def test_search_address_no_result(aresponses: ResponsesMockServer) -> None:
     """Test an address that Jumbo does not know."""
     aresponses.add(HOST, PATH, "POST", _json('{"data": {"addressSearch": {"addresses": []}}}'))
-    assert await account_client.search_address("9999ZZ", 1) == []
+    async with AccountMixin() as client:
+        assert await client.search_address("9999ZZ", 1) == []
 
 
 @pytest.mark.parametrize(
@@ -320,7 +323,6 @@ async def test_search_address_no_result(aresponses: ResponsesMockServer, account
         pytest.param("update_email", ("old@example.com", "new@example.com", "secret"), id="email"),
         pytest.param("get_dietary_preferences", (), id="get_dietary"),
         pytest.param("update_dietary_preferences", (DietaryPreferences(active=False),), id="update_dietary"),
-        pytest.param("search_address", ("1234AB", 12), id="search_address"),
     ],
 )
 async def test_not_logged_in(method: str, args: tuple[Any, ...]) -> None:

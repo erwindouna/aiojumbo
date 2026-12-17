@@ -6,15 +6,16 @@ from enum import StrEnum
 from mashumaro import field_options
 from mashumaro.mixins.orjson import DataClassORJSONMixin
 
-from aiojumbo.models.common import LoyaltyCard, Money
+from aiojumbo.models.common import LoyaltyCard, Money, ResponseEnum
 from aiojumbo.models.products import Product
 
 
-class FulfilmentType(StrEnum):
+class FulfilmentType(ResponseEnum):
     """Way an order is received."""
 
     COLLECTION = "COLLECTION"
     HOME_DELIVERY = "HOME_DELIVERY"
+    UNKNOWN = "UNKNOWN"
 
 
 class OrderStatusCategory(StrEnum):
@@ -25,7 +26,7 @@ class OrderStatusCategory(StrEnum):
     CLOSED = "CLOSED"
 
 
-class OrderStatus(StrEnum):
+class OrderStatus(ResponseEnum):
     """Status of an order."""
 
     ALLOCATED_TO_VAN = "ALLOCATED_TO_VAN"
@@ -46,21 +47,24 @@ class OrderStatus(StrEnum):
     NO_UPDATE_APPROVAL_RECEIVED_BEFORE_CUTOFF = "NO_UPDATE_APPROVAL_RECEIVED_BEFORE_CUTOFF"
     ON_HOLD_FOR_INITIAL_APPROVAL = "ON_HOLD_FOR_INITIAL_APPROVAL"
     ON_HOLD_FOR_UPDATE_APPROVAL = "ON_HOLD_FOR_UPDATE_APPROVAL"
+    UNKNOWN = "UNKNOWN"
 
 
-class EtaState(StrEnum):
+class EtaState(ResponseEnum):
     """How close a delivery is."""
 
     PLANNED = "PLANNED"
     SEE_YOU_SOON = "SEE_YOU_SOON"
     ALMOST_THERE = "ALMOST_THERE"
+    UNKNOWN = "UNKNOWN"
 
 
-class ReceiptSource(StrEnum):
+class ReceiptSource(ResponseEnum):
     """Where a receipt comes from."""
 
     CASHIER = "CASHIER"
     ONLINE = "ONLINE"
+    UNKNOWN = "UNKNOWN"
 
 
 @dataclass(kw_only=True)

@@ -23,13 +23,13 @@
 # name: test_search_address
   list([
     dict({
-      'addition': None,
-      'city': 'Voorbeeldstad',
-      'house_number': 12,
-      'latitude': 52.1,
-      'longitude': 5.1,
-      'postal_code': '1234AB',
-      'street': 'Voorbeeldstraat',
+      'addition': '',
+      'city': 'Veghel',
+      'house_number': '15',
+      'latitude': 51.61254954,
+      'longitude': 5.52610435,
+      'postal_code': '5462CE',
+      'street': 'Rijksweg',
     }),
   ])
 # ---

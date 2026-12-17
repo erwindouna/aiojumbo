@@ -1,4 +1,25 @@
 # serializer version: 1
+# name: test_lookups_without_login[pickup_stores]
+  list([
+    dict({
+      'distance': 6.23,
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'DIEMEN',
+          'house_number': '26',
+          'postal_code': '1112PS',
+          'street': 'Kruidenhof',
+        }),
+      }),
+      'name': 'Jumbo Diemen Kruidenhof',
+      'store_id': '6444',
+    }),
+  ])
+# ---
+# name: test_lookups_without_login[postal_code]
+  True
+# ---
 # name: test_operations[address]
   dict({
     'addition': 'A',
@@ -198,24 +219,6 @@
     }),
   })
 # ---
-# name: test_operations[pickup_stores]
-  list([
-    dict({
-      'distance': 0.8,
-      'location': dict({
-        'address': dict({
-          'addition': None,
-          'city': 'Voorbeeldstad',
-          'house_number': '1',
-          'postal_code': '1234CD',
-          'street': 'Marktplein',
-        }),
-      }),
-      'name': 'Jumbo Voorbeeldstad Marktplein',
-      'store_id': '3605',
-    }),
-  ])
-# ---
 # name: test_operations[place_order]
   dict({
     'delivery_period': dict({
@@ -258,9 +261,6 @@
       'store_id': '3605',
     }),
   })
-# ---
-# name: test_operations[postal_code]
-  True
 # ---
 # name: test_operations[prereserved]
   dict({

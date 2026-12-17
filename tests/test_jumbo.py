@@ -178,6 +178,7 @@ async def test_basket_error(aresponses: ResponsesMockServer, jumbo_client: Jumbo
         pytest.param(Response(status=200, text="<html>"), JumboResponseError, id="no_json"),
         pytest.param(_json('{"errors": [{"message": "Cannot query field"}], "data": null}'), JumboResponseError, id="graphql_errors"),
         pytest.param(_json('{"data": null}'), JumboResponseError, id="no_data"),
+        pytest.param(_json(load_fixtures("unauthenticated.json")), JumboAuthenticationError, id="service_unauthenticated"),
     ],
 )
 async def test_request_errors(aresponses: ResponsesMockServer, jumbo_client: Jumbo, response: Response, error: type[JumboError]) -> None:
@@ -229,3 +230,15 @@ async def test_token_refresh(aresponses: ResponsesMockServer, tokens: Tokens) ->
     assert [update.refresh_token for update in updates] == ["rotated"]
     assert [request["headers"]["Authorization"] for request in requests] == ["Bearer new-access", "Bearer new-access"]
     aresponses.assert_plan_strictly_followed()
+
+
+async def test_token_refresh_without_callback(aresponses: ResponsesMockServer, tokens: Tokens) -> None:
+    """Test an expiring token is refreshed when nobody listens for new tokens."""
+    tokens.expires_at = time.time() + 10
+    aresponses.add("auth.jumbo.com", "/oauth/token", "POST", _json(json.dumps({"access_token": "new-access", "expires_in": 86400})))
+    aresponses.add(HOST, PATH, "POST", _json(load_fixtures("active_basket.json")))
+    async with Jumbo(tokens) as jumbo:
+        await jumbo.get_basket()
+
+        assert jumbo.tokens is not None
+        assert jumbo.tokens.access_token == "new-access"
