@@ -17,6 +17,15 @@
             "typeCode": "DELIVERY",
             "city": "Teststad",
             "country": "NL"
+          },
+          {
+            "houseNumber": "1",
+            "addition": "",
+            "postalCode": "1234AB",
+            "street": "Voorbeeldstraat",
+            "typeCode": "HOME",
+            "city": "TESTSTAD",
+            "country": "NL"
           }
         ]
       },

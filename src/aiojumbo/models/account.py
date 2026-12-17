@@ -14,6 +14,7 @@ class AddressType(ResponseEnum):
 
     DELIVERY = "DELIVERY"
     BILLING = "BILLING"
+    HOME = "HOME"
     UNKNOWN = "UNKNOWN"
 
 
