@@ -1,0 +1,12 @@
+{
+  "errors": [
+    {
+      "message": "Failed to fetch from Subgraph 'checkout'.",
+      "extensions": {
+        "errors": [{"message": "401: Unauthorized", "path": ["checkoutStores"], "extensions": {"code": "UNAUTHENTICATED"}}],
+        "serviceName": "checkout"
+      }
+    }
+  ],
+  "data": null
+}

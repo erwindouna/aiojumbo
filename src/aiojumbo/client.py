@@ -17,6 +17,15 @@ if TYPE_CHECKING:
     from aiojumbo.models.auth import Tokens
 
 
+def _is_unauthenticated(errors: list[dict[str, Any]] | None) -> bool:
+    """Return whether the router or a service behind it refused the login."""
+    return any(
+        nested.get("extensions", {}).get("code") == "UNAUTHENTICATED"
+        for error in errors or []
+        for nested in (error, *error.get("extensions", {}).get("errors", []))
+    )
+
+
 class JumboClient:
     """Connection handling shared by all parts of the Jumbo API."""
 
@@ -112,6 +121,9 @@ class JumboClient:
         except orjson.JSONDecodeError as err:
             msg = f"Unexpected response during {operation}"
             raise JumboResponseError(msg) from err
+        if _is_unauthenticated(result.get("errors")):
+            msg = f"Jumbo rejected the session during {operation}"
+            raise JumboAuthenticationError(msg)
         if result.get("errors") or not isinstance(result.get("data"), dict):
             msg = f"Jumbo answered {operation} with errors: {result.get('errors')}"
             raise JumboResponseError(msg, errors=result.get("errors"))

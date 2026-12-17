@@ -137,12 +137,12 @@ class AccountMixin(JumboClient):
         )
 
     async def search_address(self, postal_code: str, house_number: int) -> list[FoundAddress]:
-        """Return the addresses Jumbo knows for a postal code and house number."""
+        """Return the addresses Jumbo knows for a postal code and house number; works without a login."""
         data = await self._graphql(
             "account",
             "AddressSearch",
             queries.ADDRESS_SEARCH,
             {"input": {"postalCode": postal_code, "houseNumber": house_number}},
-            authenticated=True,
+            authenticated=False,
         )
         return [FoundAddress.from_dict(address) for address in (data["addressSearch"] or {}).get("addresses") or []]

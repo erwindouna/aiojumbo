@@ -48,7 +48,7 @@ class FoundAddress(DataClassORJSONMixin):
 
     street: str | None = None
     postal_code: str | None = field(default=None, metadata=field_options(alias="postalCode"))
-    house_number: int | str | None = field(default=None, metadata=field_options(alias="houseNumber"))
+    house_number: str | None = field(default=None, metadata=field_options(alias="houseNumber"))
     addition: str | None = None
     city: str | None = None
     latitude: float | None = None

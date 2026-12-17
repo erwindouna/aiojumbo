@@ -40,9 +40,9 @@ class CheckoutStore(DataClassORJSONMixin):
 
 @dataclass(kw_only=True)
 class PickupStore(Store):
-    """A store or pick-up point where an order can be collected."""
+    """A store or pick-up point where an order can be collected, with its distance in kilometres."""
 
-    distance: float | str | None = None
+    distance: float | None = field(default=None, metadata=field_options(deserialize=float))
 
 
 @dataclass(kw_only=True)

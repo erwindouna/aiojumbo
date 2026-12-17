@@ -1,1 +1,17 @@
-{"data": {"addressSearch": {"addresses": [{"street": "Voorbeeldstraat", "postalCode": "1234AB", "houseNumber": 12, "addition": null, "city": "Voorbeeldstad", "latitude": 52.1, "longitude": 5.1}]}}}
+{
+  "data": {
+    "addressSearch": {
+      "addresses": [
+        {
+          "street": "Rijksweg",
+          "postalCode": "5462CE",
+          "houseNumber": "15",
+          "addition": "",
+          "city": "Veghel",
+          "latitude": 51.61254954,
+          "longitude": 5.52610435
+        }
+      ]
+    }
+  }
+}

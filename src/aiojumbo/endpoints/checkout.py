@@ -42,10 +42,17 @@ class CheckoutMixin(BasketMixin):
     """Place an order from the basket, and cancel or change a placed order."""
 
     async def _checkout_graphql(
-        self, domain: str, operation: str, query: str, variables: dict[str, Any], *, extra_headers: dict[str, str] | None = None
+        self,
+        domain: str,
+        operation: str,
+        query: str,
+        variables: dict[str, Any],
+        *,
+        authenticated: bool = True,
+        extra_headers: dict[str, str] | None = None,
     ) -> dict[str, Any]:
         try:
-            return await self._graphql(domain, operation, query, variables, authenticated=True, extra_headers=extra_headers)
+            return await self._graphql(domain, operation, query, variables, authenticated=authenticated, extra_headers=extra_headers)
         except JumboResponseError as err:
             if (message := _upstream_message(err.errors)) is None:
                 raise
@@ -73,8 +80,10 @@ class CheckoutMixin(BasketMixin):
         return Address.from_dict(data["saveAddressToCheckoutSession"]["address"])
 
     async def check_postal_code(self, postal_code: str) -> bool:
-        """Return whether Jumbo delivers at home in a postal code."""
-        data = await self._checkout_graphql("checkout", "CheckoutCheckPostalCode", queries.CHECK_POSTAL_CODE, {"postalCode": postal_code})
+        """Return whether Jumbo delivers at home in a postal code; works without a login."""
+        data = await self._checkout_graphql(
+            "checkout", "CheckoutCheckPostalCode", queries.CHECK_POSTAL_CODE, {"postalCode": postal_code}, authenticated=False
+        )
         return bool(data["checkPostalCode"]["homeDeliveryAvailable"])
 
     async def set_fulfilment_type(self, fulfilment_type: FulfilmentType) -> FulfilmentType:
@@ -93,9 +102,9 @@ class CheckoutMixin(BasketMixin):
         return [CheckoutStore.from_dict(store) for store in data["checkoutStores"] or []]
 
     async def get_pickup_stores(self, latitude: float | str, longitude: float | str) -> list[PickupStore]:
-        """Return the stores and pick-up points near a location where an order can be collected."""
+        """Return the stores and pick-up points near a location where an order can be collected; works without a login."""
         stores_input = {"latitude": str(latitude), "longitude": str(longitude), "locationTypes": PICKUP_LOCATION_TYPES}
-        data = await self._checkout_graphql("checkout", "StoresByCoordinates", queries.PICKUP_STORES, {"input": stores_input})
+        data = await self._checkout_graphql("checkout", "StoresByCoordinates", queries.PICKUP_STORES, {"input": stores_input}, authenticated=False)
         return [PickupStore.from_dict(store) for store in data["storesByCoordinates"]["stores"] or []]
 
     async def set_checkout_store(self, store_id: str) -> CheckoutSession:
