@@ -1,5 +1,15 @@
 """Constants for aiojumbo."""
 
+from importlib import metadata
+
+try:
+    VERSION = metadata.version(__package__)
+except metadata.PackageNotFoundError:  # pragma: no cover
+    VERSION = "0.0.0"
+
+# Jumbo drops requests that carry the default user agent of aiohttp
+USER_AGENT = f"aiojumbo/{VERSION}"
+
 AUTH_URL = "https://auth.jumbo.com"
 AUTHORIZE_PATH = "/authorize"
 OAUTH_PATH = "/oauth/token"

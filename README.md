@@ -91,7 +91,7 @@ if __name__ == "__main__":
     asyncio.run(main())
 ```
 
-Prices are in cents. `Jumbo()` without tokens can only search products.
+Prices are in cents. `Jumbo()` without tokens can only search products. The scripts in [examples](examples) log in once and then show or change the basket from the command line.
 
 ## Contributing
 
