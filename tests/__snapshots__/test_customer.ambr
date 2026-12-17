@@ -12,6 +12,15 @@
           'street': 'Voorbeeldstraat',
           'type_code': <AddressType.DELIVERY: 'DELIVERY'>,
         }),
+        dict({
+          'addition': '',
+          'city': 'TESTSTAD',
+          'country': 'NL',
+          'house_number': '1',
+          'postal_code': '1234AB',
+          'street': 'Voorbeeldstraat',
+          'type_code': <AddressType.HOME: 'HOME'>,
+        }),
       ]),
       'email': 'test@example.com',
       'name': dict({
