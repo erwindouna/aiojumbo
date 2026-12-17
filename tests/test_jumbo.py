@@ -43,20 +43,6 @@ def _capture(requests: list[dict[str, Any]], fixture: str) -> Any:
     return handler
 
 
-async def test_search_products(aresponses: ResponsesMockServer, snapshot: SnapshotAssertion) -> None:
-    """Test searching products works without a login."""
-    requests: list[dict[str, Any]] = []
-    aresponses.add(HOST, PATH, "POST", _capture(requests, "search_products.json"))
-    async with Jumbo() as jumbo:
-        result = await jumbo.search_products("halfvolle melk", limit=3)
-
-    assert result == snapshot
-    assert requests[0]["body"]["variables"] == {"input": {"searchType": "keyword", "searchTerms": "halfvolle melk", "limit": 3}}
-    assert requests[0]["headers"]["x-source"] == "JUMBO_MOBILE-search"
-    assert requests[0]["headers"]["apollographql-client-name"] == "JUMBO_MOBILE-search"
-    assert "Authorization" not in requests[0]["headers"]
-
-
 async def test_find_product(aresponses: ResponsesMockServer) -> None:
     """Test the first product that can be ordered is returned."""
     result = json.loads(load_fixtures("search_products.json"))

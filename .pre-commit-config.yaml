@@ -70,7 +70,7 @@ repos:
         name: ✅ Check code for common misspellings
         language: system
         types: [text]
-        exclude: ^(uv\.lock|assets/.*|src/aiojumbo/queries\.py|tests/fixtures/.*)$
+        exclude: ^(uv\.lock|assets/.*|src/aiojumbo/queries/.*|tests/fixtures/.*|tests/__snapshots__/.*)$
         entry: uv run codespell
         args: [--ignore-words=.codespell-ignore]
       - id: detect-private-key

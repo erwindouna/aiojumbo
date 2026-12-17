@@ -6,14 +6,14 @@
         'collection': dict({
           'is_reached': False,
           'minimum_order_value': dict({
-            'amount': 3500.0,
+            'amount': Decimal('35.00'),
             'currency': 'EUR',
           }),
         }),
         'home_delivery': dict({
           'is_reached': False,
           'minimum_order_value': dict({
-            'amount': 5000.0,
+            'amount': Decimal('50.00'),
             'currency': 'EUR',
           }),
         }),
@@ -21,22 +21,22 @@
       'totals': dict({
         'deposit': dict({
           'total_deposit': dict({
-            'amount': 0.0,
+            'amount': Decimal('0.00'),
             'currency': 'EUR',
           }),
         }),
         'discounts': dict({
           'total_discounts': dict({
-            'amount': 0.0,
+            'amount': Decimal('0.00'),
             'currency': 'EUR',
           }),
         }),
         'item_total': dict({
-          'amount': 970.0,
+          'amount': Decimal('9.70'),
           'currency': 'EUR',
         }),
         'total_to_pay': dict({
-          'amount': 970.0,
+          'amount': Decimal('9.70'),
           'currency': 'EUR',
         }),
       }),
@@ -93,14 +93,14 @@
         'collection': dict({
           'is_reached': False,
           'minimum_order_value': dict({
-            'amount': 3500.0,
+            'amount': Decimal('35.00'),
             'currency': 'EUR',
           }),
         }),
         'home_delivery': dict({
           'is_reached': False,
           'minimum_order_value': dict({
-            'amount': 5000.0,
+            'amount': Decimal('50.00'),
             'currency': 'EUR',
           }),
         }),
@@ -108,22 +108,22 @@
       'totals': dict({
         'deposit': dict({
           'total_deposit': dict({
-            'amount': 0.0,
+            'amount': Decimal('0.00'),
             'currency': 'EUR',
           }),
         }),
         'discounts': dict({
           'total_discounts': dict({
-            'amount': 0.0,
+            'amount': Decimal('0.00'),
             'currency': 'EUR',
           }),
         }),
         'item_total': dict({
-          'amount': 970.0,
+          'amount': Decimal('9.70'),
           'currency': 'EUR',
         }),
         'total_to_pay': dict({
-          'amount': 970.0,
+          'amount': Decimal('9.70'),
           'currency': 'EUR',
         }),
       }),
@@ -142,14 +142,14 @@
         'collection': dict({
           'is_reached': False,
           'minimum_order_value': dict({
-            'amount': 3500.0,
+            'amount': Decimal('35.00'),
             'currency': 'EUR',
           }),
         }),
         'home_delivery': dict({
           'is_reached': False,
           'minimum_order_value': dict({
-            'amount': 5000.0,
+            'amount': Decimal('50.00'),
             'currency': 'EUR',
           }),
         }),
@@ -157,22 +157,22 @@
       'totals': dict({
         'deposit': dict({
           'total_deposit': dict({
-            'amount': 0.0,
+            'amount': Decimal('0.00'),
             'currency': 'EUR',
           }),
         }),
         'discounts': dict({
           'total_discounts': dict({
-            'amount': 0.0,
+            'amount': Decimal('0.00'),
             'currency': 'EUR',
           }),
         }),
         'item_total': dict({
-          'amount': 970.0,
+          'amount': Decimal('9.70'),
           'currency': 'EUR',
         }),
         'total_to_pay': dict({
-          'amount': 970.0,
+          'amount': Decimal('9.70'),
           'currency': 'EUR',
         }),
       }),
@@ -229,14 +229,14 @@
         'collection': dict({
           'is_reached': False,
           'minimum_order_value': dict({
-            'amount': 3500.0,
+            'amount': Decimal('35.00'),
             'currency': 'EUR',
           }),
         }),
         'home_delivery': dict({
           'is_reached': False,
           'minimum_order_value': dict({
-            'amount': 5000.0,
+            'amount': Decimal('50.00'),
             'currency': 'EUR',
           }),
         }),
@@ -244,22 +244,22 @@
       'totals': dict({
         'deposit': dict({
           'total_deposit': dict({
-            'amount': 0.0,
+            'amount': Decimal('0.00'),
             'currency': 'EUR',
           }),
         }),
         'discounts': dict({
           'total_discounts': dict({
-            'amount': 0.0,
+            'amount': Decimal('0.00'),
             'currency': 'EUR',
           }),
         }),
         'item_total': dict({
-          'amount': 970.0,
+          'amount': Decimal('9.70'),
           'currency': 'EUR',
         }),
         'total_to_pay': dict({
-          'amount': 970.0,
+          'amount': Decimal('9.70'),
           'currency': 'EUR',
         }),
       }),
@@ -307,144 +307,5 @@
     ]),
     'total_product_count': 2.0,
     'type': 'ECOMMERCE',
-  })
-# ---
-# name: test_search_products
-  dict({
-    'count': 40,
-    'products': list([
-      dict({
-        'assortment_eligibility': dict({
-          'orderability_status': 'ORDERABLE',
-          'orderable': True,
-        }),
-        'availability': dict({
-          'availability': 'AVAILABLE',
-          'is_available': True,
-          'label': None,
-          'reason': None,
-        }),
-        'brand': 'Jumbo',
-        'image': None,
-        'in_assortment': True,
-        'link': '/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK',
-        'price': dict({
-          'price': 485,
-          'price_per_unit': dict({
-            'price': 81,
-            'unit': 'l',
-          }),
-          'promo_price': None,
-        }),
-        'quantity_details': dict({
-          'default_amount': 1.0,
-          'max_amount': 99.0,
-          'min_amount': 1.0,
-          'step_amount': 1.0,
-        }),
-        'sku': '305425PAK',
-        'subtitle': '6 x 1 L',
-        'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
-      }),
-      dict({
-        'assortment_eligibility': dict({
-          'orderability_status': 'ORDERABLE',
-          'orderable': True,
-        }),
-        'availability': dict({
-          'availability': 'AVAILABLE',
-          'is_available': True,
-          'label': None,
-          'reason': None,
-        }),
-        'brand': 'Jumbo',
-        'image': None,
-        'in_assortment': True,
-        'link': '/producten/jumbo-verse-halfvolle-melk-1-l-498518PAK',
-        'price': dict({
-          'price': 129,
-          'price_per_unit': dict({
-            'price': 129,
-            'unit': 'l',
-          }),
-          'promo_price': None,
-        }),
-        'quantity_details': dict({
-          'default_amount': 1.0,
-          'max_amount': 99.0,
-          'min_amount': 1.0,
-          'step_amount': 1.0,
-        }),
-        'sku': '498518PAK',
-        'subtitle': '1 L',
-        'title': 'Jumbo Verse Halfvolle Melk 1 L',
-      }),
-      dict({
-        'assortment_eligibility': dict({
-          'orderability_status': 'ORDERABLE',
-          'orderable': True,
-        }),
-        'availability': dict({
-          'availability': 'AVAILABLE',
-          'is_available': True,
-          'label': None,
-          'reason': None,
-        }),
-        'brand': 'Arla',
-        'image': None,
-        'in_assortment': True,
-        'link': '/producten/arla-bio-halfvolle-melk-1-l-47868DSL',
-        'price': dict({
-          'price': 1129,
-          'price_per_unit': dict({
-            'price': 188,
-            'unit': 'l',
-          }),
-          'promo_price': None,
-        }),
-        'quantity_details': dict({
-          'default_amount': 1.0,
-          'max_amount': 99.0,
-          'min_amount': 1.0,
-          'step_amount': 1.0,
-        }),
-        'sku': '47868DSL',
-        'subtitle': '6 x 1 L',
-        'title': 'Arla Bio Halfvolle Melk 1 L',
-      }),
-      dict({
-        'assortment_eligibility': dict({
-          'orderability_status': 'ORDERABLE',
-          'orderable': True,
-        }),
-        'availability': dict({
-          'availability': 'AVAILABLE',
-          'is_available': True,
-          'label': None,
-          'reason': None,
-        }),
-        'brand': 'Jumbo',
-        'image': None,
-        'in_assortment': True,
-        'link': '/producten/jumbo-halfvolle-melk-2-l-771364CAN',
-        'price': dict({
-          'price': 199,
-          'price_per_unit': dict({
-            'price': 100,
-            'unit': 'l',
-          }),
-          'promo_price': None,
-        }),
-        'quantity_details': dict({
-          'default_amount': 1.0,
-          'max_amount': 99.0,
-          'min_amount': 1.0,
-          'step_amount': 1.0,
-        }),
-        'sku': '771364CAN',
-        'subtitle': '2 L',
-        'title': 'Jumbo Halfvolle Melk 2 L',
-      }),
-    ]),
   })
 # ---

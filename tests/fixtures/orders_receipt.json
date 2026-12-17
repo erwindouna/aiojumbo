@@ -1,0 +1,35 @@
+{
+  "data": {
+    "receipt": {
+      "receiptImage": {
+        "image": "{\"documents\": [{\"documents\": [{\"printSections\": [{\"textObjects\": [{\"text\": \"JUMBO VOORBEELDSTAD\"}]}]}]}]}",
+        "type": "JSON",
+        "receiptPoints": {
+          "earned": 12,
+          "newBalance": 120,
+          "oldBalance": 108,
+          "redeemed": 0
+        }
+      },
+      "store": {
+        "name": "Jumbo Voorbeeldstad Marktplein",
+        "location": {
+          "address": {
+            "city": "Voorbeeldstad",
+            "houseNumber": "1",
+            "postalCode": "1234CD",
+            "street": "Marktplein"
+          }
+        }
+      },
+      "purchaseEndOn": "2026-12-12T14:03:11.000Z",
+      "receiptSource": "CASHIER",
+      "customerDetails": {
+        "customerId": "12345",
+        "loyaltyCard": {
+          "number": "2610000000000"
+        }
+      }
+    }
+  }
+}

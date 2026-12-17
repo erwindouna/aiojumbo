@@ -1,0 +1,10 @@
+{
+  "data": {
+    "removeShoppingListItems": {
+      "itemIds": [
+        "sl-1",
+        "sl-2"
+      ]
+    }
+  }
+}

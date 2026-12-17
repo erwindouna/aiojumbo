@@ -1,0 +1,71 @@
+{
+  "data": {
+    "product": {
+      "sku": "305425PAK",
+      "title": "Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L",
+      "brand": "Jumbo",
+      "subtitle": "6 x 1 L",
+      "image": "https://example.com/305425PAK.png",
+      "link": "/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK",
+      "ean": "8718452000000",
+      "rootCategory": "Zuivel, eieren, boter",
+      "categories": [
+        {
+          "id": "100",
+          "name": "Zuivel, eieren, boter",
+          "path": "zuivel-eieren-boter"
+        },
+        {
+          "id": "110",
+          "name": "Melk",
+          "path": "zuivel-eieren-boter/melk"
+        }
+      ],
+      "canonicalUrl": "https://www.jumbo.com/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK",
+      "description": "Houdbare halfvolle melk.",
+      "ingredients": [
+        "Halfvolle MELK"
+      ],
+      "productAllergens": {
+        "contains": [
+          "Melk"
+        ],
+        "mayContain": []
+      },
+      "nutriScore": {
+        "value": "B"
+      },
+      "storage": "Na openen gekoeld bewaren.",
+      "preparationAndUsage": null,
+      "origin": "Nederland",
+      "alcoholByVolume": null,
+      "regulatedProductName": "Halfvolle melk",
+      "safetyWarning": null,
+      "isMedicine": false,
+      "assortmentEligibility": {
+        "orderable": true,
+        "orderabilityStatus": "ORDERABLE"
+      },
+      "availability": {
+        "availability": "AVAILABLE",
+        "isAvailable": true,
+        "label": null,
+        "reason": null
+      },
+      "price": {
+        "price": 485,
+        "promoPrice": null,
+        "pricePerUnit": {
+          "price": 81,
+          "unit": "l"
+        }
+      },
+      "quantityDetails": {
+        "minAmount": 1.0,
+        "maxAmount": 99.0,
+        "stepAmount": 1.0,
+        "defaultAmount": 1.0
+      }
+    }
+  }
+}

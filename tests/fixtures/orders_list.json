@@ -1,0 +1,64 @@
+{
+  "data": {
+    "ordersV2": {
+      "orders": [
+        {
+          "orderId": 1234567,
+          "customerId": "12345",
+          "deliveryDate": "2026-12-20T00:00:00.000Z",
+          "deliveryAddress": {
+            "street": "Voorbeeldstraat",
+            "postalCode": "1234AB",
+            "houseNumber": "12",
+            "addition": "A",
+            "city": "Voorbeeldstad"
+          },
+          "reservationId": "res-1234567",
+          "reservation": {
+            "cutoffDateTime": "2026-12-19T22:00:00.000Z",
+            "startDateTime": "2026-12-20T17:00:00.000Z",
+            "endDateTime": "2026-12-20T18:00:00.000Z"
+          },
+          "creationTime": "2026-12-10T09:30:00.000Z",
+          "fulfilmentType": "HOME_DELIVERY",
+          "status": "OPEN",
+          "totalToPay": {
+            "amount": "54.31",
+            "currency": "EUR"
+          }
+        },
+        {
+          "orderId": 1234568,
+          "customerId": "12345",
+          "deliveryDate": "2026-12-27T00:00:00.000Z",
+          "deliveryAddress": {
+            "street": "Voorbeeldstraat",
+            "postalCode": "1234AB",
+            "houseNumber": "12",
+            "addition": "A",
+            "city": "Voorbeeldstad"
+          },
+          "reservationId": "res-1234568",
+          "reservation": {
+            "cutoffDateTime": "2026-12-26T22:00:00.000Z",
+            "startDateTime": "2026-12-27T17:00:00.000Z",
+            "endDateTime": "2026-12-27T18:00:00.000Z"
+          },
+          "creationTime": "2026-12-10T09:30:00.000Z",
+          "fulfilmentType": "COLLECTION",
+          "status": "OPEN",
+          "totalToPay": {
+            "amount": "12.00",
+            "currency": "EUR"
+          }
+        }
+      ],
+      "totalCount": 2,
+      "pageCount": 2,
+      "page": 0,
+      "totalPages": 1,
+      "hasNext": false,
+      "hasPrevious": false
+    }
+  }
+}

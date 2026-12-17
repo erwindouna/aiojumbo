@@ -1,0 +1,755 @@
+# serializer version: 1
+# name: test_queries[checkout_session]
+  dict({
+    'collection_store': None,
+    'customer_id': '12345',
+    'delivery_address': dict({
+      'addition': 'A',
+      'city': 'Voorbeeldstad',
+      'house_number': '12',
+      'postal_code': '1234AB',
+      'street': 'Voorbeeldstraat',
+    }),
+    'delivery_period': dict({
+      'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+      'delivery_period_id': 'period-23-17',
+      'end_date_time': '2026-12-23T18:00:00.000Z',
+      'expiration_date_time': '2026-12-17T15:00:00.000Z',
+      'fulfilment_type': None,
+      'order_id': None,
+      'price_ex_discount': dict({
+        'amount': Decimal('6.95'),
+        'currency': 'EUR',
+      }),
+      'price_inc_discount': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'reservation_id': 'res-open',
+      'shipping_costs': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'source': None,
+      'start_date_time': '2026-12-23T17:00:00.000Z',
+      'store_sap_id': None,
+    }),
+    'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+    'home_delivery_store': dict({
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'Voorbeeldstad',
+          'house_number': '1',
+          'postal_code': '1234CD',
+          'street': 'Marktplein',
+        }),
+      }),
+      'name': 'Jumbo Voorbeeldstad Marktplein',
+      'store_id': '3605',
+    }),
+    'voucher_codes': list([
+    ]),
+  })
+# ---
+# name: test_queries[delivery_periods]
+  list([
+    dict({
+      'date': '2026-12-23',
+      'delivery_periods': list([
+        dict({
+          'available': True,
+          'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+          'end_date_time': '2026-12-23T11:00:00.000Z',
+          'price_ex_discount': dict({
+            'amount': Decimal('3.95'),
+            'currency': 'EUR',
+          }),
+          'price_inc_discount': dict({
+            'amount': Decimal('3.95'),
+            'currency': 'EUR',
+          }),
+          'primary_tag': 'CHEAPEST',
+          'start_date_time': '2026-12-23T10:00:00.000Z',
+          'tags': list([
+            'CHEAPEST',
+          ]),
+        }),
+        dict({
+          'available': False,
+          'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+          'end_date_time': '2026-12-23T18:00:00.000Z',
+          'price_ex_discount': dict({
+            'amount': Decimal('6.95'),
+            'currency': 'EUR',
+          }),
+          'price_inc_discount': dict({
+            'amount': Decimal('6.95'),
+            'currency': 'EUR',
+          }),
+          'primary_tag': None,
+          'start_date_time': '2026-12-23T17:00:00.000Z',
+          'tags': list([
+          ]),
+        }),
+      ]),
+      'has_available_delivery_periods': True,
+      'highest_price': dict({
+        'amount': Decimal('6.95'),
+        'currency': 'EUR',
+      }),
+      'lowest_price': dict({
+        'amount': Decimal('3.95'),
+        'currency': 'EUR',
+      }),
+    }),
+    dict({
+      'date': '2026-12-24',
+      'delivery_periods': list([
+      ]),
+      'has_available_delivery_periods': False,
+      'highest_price': None,
+      'lowest_price': None,
+    }),
+  ])
+# ---
+# name: test_queries[eta]
+  dict({
+    'estimated_delivery_window': dict({
+      'end_date_time': '2026-12-18T17:40:00.000Z',
+      'start_date_time': '2026-12-18T17:10:00.000Z',
+    }),
+    'number_of_stops_ahead': 3,
+    'state': <EtaState.SEE_YOU_SOON: 'SEE_YOU_SOON'>,
+  })
+# ---
+# name: test_queries[eta_error]
+  None
+# ---
+# name: test_queries[next_orders]
+  dict({
+    'editable': dict({
+      'creation_time': None,
+      'customer_id': '12345',
+      'delivery_address': dict({
+        'addition': 'A',
+        'city': 'Voorbeeldstad',
+        'house_number': '12',
+        'postal_code': '1234AB',
+        'street': 'Voorbeeldstraat',
+      }),
+      'delivery_date': '2026-12-20T00:00:00.000Z',
+      'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+      'order_id': '1234567',
+      'reservation': dict({
+        'cutoff_date_time': '2026-12-19T22:00:00.000Z',
+        'end_date_time': '2026-12-20T18:00:00.000Z',
+        'start_date_time': '2026-12-20T17:00:00.000Z',
+      }),
+      'reservation_id': None,
+      'status': <OrderStatus.OPEN: 'OPEN'>,
+      'total_to_pay': None,
+    }),
+    'processing': dict({
+      'creation_time': None,
+      'customer_id': '12345',
+      'delivery_address': dict({
+        'addition': 'A',
+        'city': 'Voorbeeldstad',
+        'house_number': '12',
+        'postal_code': '1234AB',
+        'street': 'Voorbeeldstraat',
+      }),
+      'delivery_date': '2026-12-18T00:00:00.000Z',
+      'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+      'order_id': '1234560',
+      'reservation': dict({
+        'cutoff_date_time': '2026-12-17T22:00:00.000Z',
+        'end_date_time': '2026-12-18T18:00:00.000Z',
+        'start_date_time': '2026-12-18T17:00:00.000Z',
+      }),
+      'reservation_id': None,
+      'status': <OrderStatus.READY_FOR_DELIVERY: 'READY_FOR_DELIVERY'>,
+      'total_to_pay': None,
+    }),
+  })
+# ---
+# name: test_queries[next_orders_none]
+  dict({
+    'editable': None,
+    'processing': None,
+  })
+# ---
+# name: test_queries[order]
+  dict({
+    'customer_id': '12345',
+    'delivery_date': '2026-12-20T00:00:00.000Z',
+    'fulfilment_data': dict({
+      'display_address': dict({
+        'addition': 'A',
+        'city': 'Voorbeeldstad',
+        'house_number': '12',
+        'postal_code': '1234AB',
+        'street': 'Voorbeeldstraat',
+      }),
+      'end_time': '2026-12-20T18:00:00.000Z',
+      'reservation_id': 'res-1234567',
+      'start_time': '2026-12-20T17:00:00.000Z',
+      'store': dict({
+        'location': dict({
+          'address': dict({
+            'addition': None,
+            'city': 'Voorbeeldstad',
+            'house_number': '1',
+            'postal_code': '1234CD',
+            'street': 'Marktplein',
+          }),
+        }),
+        'name': 'Jumbo Voorbeeldstad Marktplein',
+        'store_id': '3605',
+      }),
+      'store_id': '3605',
+    }),
+    'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+    'has_age_restricted_items': False,
+    'items': list([
+      dict({
+        'details': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/305425PAK.png',
+          'in_assortment': None,
+          'link': '/producten/jumbo-halfvolle-melk-1l-305425PAK',
+          'price': dict({
+            'price': 129,
+            'price_per_unit': dict({
+              'price': 129,
+              'unit': 'l',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'sku': '305425PAK',
+          'subtitle': '1 l',
+          'title': 'Jumbo Halfvolle Melk 1L',
+        }),
+        'line_number': 1,
+        'line_price_ex_discount': dict({
+          'amount': Decimal('2.58'),
+          'currency': 'EUR',
+        }),
+        'line_price_inc_discount': dict({
+          'amount': Decimal('2.58'),
+          'currency': 'EUR',
+        }),
+        'ordered_quantity': 2.0,
+        'picked_quantity': None,
+        'quantity': 2.0,
+        'sku': '305425PAK',
+        'substitution': None,
+        'unit': 'pieces',
+      }),
+      dict({
+        'details': None,
+        'line_number': 2,
+        'line_price_ex_discount': dict({
+          'amount': Decimal('3.49'),
+          'currency': 'EUR',
+        }),
+        'line_price_inc_discount': dict({
+          'amount': Decimal('2.99'),
+          'currency': 'EUR',
+        }),
+        'ordered_quantity': 1.0,
+        'picked_quantity': 1.0,
+        'quantity': 1.0,
+        'sku': '498518PAK',
+        'substitution': dict({
+          'substitute_for': '498517PAK',
+          'substituted_by': None,
+        }),
+        'unit': 'pieces',
+      }),
+    ]),
+    'order_id': '1234567',
+    'payment_link': dict({
+      'is_authorized': False,
+      'url': 'https://www.jumbo.com/betalen/1234567',
+    }),
+    'payment_method': 'PIN_AT_DOOR',
+    'progress': dict({
+      'collected_time': None,
+      'cutoff_time': '2026-12-19T22:00:00.000Z',
+      'order_channel': 'MOBILE_WEB',
+      'status': <OrderStatus.ON_HOLD_FOR_UPDATE_APPROVAL: 'ON_HOLD_FOR_UPDATE_APPROVAL'>,
+    }),
+    'progress_helpers': dict({
+      'has_passed_cutoff_time': False,
+      'is_cancelled': False,
+      'is_closed': False,
+      'is_completed': False,
+      'is_editable': True,
+      'is_ready_for_delivery': False,
+    }),
+    'totals': dict({
+      'deposit': dict({
+        'total_deposit': dict({
+          'amount': Decimal('0.00'),
+          'currency': 'EUR',
+        }),
+      }),
+      'discounts': dict({
+        'total_discounts': dict({
+          'amount': Decimal('0.50'),
+          'currency': 'EUR',
+        }),
+      }),
+      'item_total': dict({
+        'amount': Decimal('5.57'),
+        'currency': 'EUR',
+      }),
+      'shipping_costs': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'total_to_pay': dict({
+        'amount': Decimal('11.02'),
+        'currency': 'EUR',
+      }),
+    }),
+  })
+# ---
+# name: test_queries[order_id_as_text]
+  dict({
+    'customer_id': '12345',
+    'delivery_date': '2026-12-20T00:00:00.000Z',
+    'fulfilment_data': dict({
+      'display_address': dict({
+        'addition': 'A',
+        'city': 'Voorbeeldstad',
+        'house_number': '12',
+        'postal_code': '1234AB',
+        'street': 'Voorbeeldstraat',
+      }),
+      'end_time': '2026-12-20T18:00:00.000Z',
+      'reservation_id': 'res-1234567',
+      'start_time': '2026-12-20T17:00:00.000Z',
+      'store': dict({
+        'location': dict({
+          'address': dict({
+            'addition': None,
+            'city': 'Voorbeeldstad',
+            'house_number': '1',
+            'postal_code': '1234CD',
+            'street': 'Marktplein',
+          }),
+        }),
+        'name': 'Jumbo Voorbeeldstad Marktplein',
+        'store_id': '3605',
+      }),
+      'store_id': '3605',
+    }),
+    'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+    'has_age_restricted_items': False,
+    'items': list([
+      dict({
+        'details': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/305425PAK.png',
+          'in_assortment': None,
+          'link': '/producten/jumbo-halfvolle-melk-1l-305425PAK',
+          'price': dict({
+            'price': 129,
+            'price_per_unit': dict({
+              'price': 129,
+              'unit': 'l',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'sku': '305425PAK',
+          'subtitle': '1 l',
+          'title': 'Jumbo Halfvolle Melk 1L',
+        }),
+        'line_number': 1,
+        'line_price_ex_discount': dict({
+          'amount': Decimal('2.58'),
+          'currency': 'EUR',
+        }),
+        'line_price_inc_discount': dict({
+          'amount': Decimal('2.58'),
+          'currency': 'EUR',
+        }),
+        'ordered_quantity': 2.0,
+        'picked_quantity': None,
+        'quantity': 2.0,
+        'sku': '305425PAK',
+        'substitution': None,
+        'unit': 'pieces',
+      }),
+      dict({
+        'details': None,
+        'line_number': 2,
+        'line_price_ex_discount': dict({
+          'amount': Decimal('3.49'),
+          'currency': 'EUR',
+        }),
+        'line_price_inc_discount': dict({
+          'amount': Decimal('2.99'),
+          'currency': 'EUR',
+        }),
+        'ordered_quantity': 1.0,
+        'picked_quantity': 1.0,
+        'quantity': 1.0,
+        'sku': '498518PAK',
+        'substitution': dict({
+          'substitute_for': '498517PAK',
+          'substituted_by': None,
+        }),
+        'unit': 'pieces',
+      }),
+    ]),
+    'order_id': '1234567',
+    'payment_link': dict({
+      'is_authorized': False,
+      'url': 'https://www.jumbo.com/betalen/1234567',
+    }),
+    'payment_method': 'PIN_AT_DOOR',
+    'progress': dict({
+      'collected_time': None,
+      'cutoff_time': '2026-12-19T22:00:00.000Z',
+      'order_channel': 'MOBILE_WEB',
+      'status': <OrderStatus.ON_HOLD_FOR_UPDATE_APPROVAL: 'ON_HOLD_FOR_UPDATE_APPROVAL'>,
+    }),
+    'progress_helpers': dict({
+      'has_passed_cutoff_time': False,
+      'is_cancelled': False,
+      'is_closed': False,
+      'is_completed': False,
+      'is_editable': True,
+      'is_ready_for_delivery': False,
+    }),
+    'totals': dict({
+      'deposit': dict({
+        'total_deposit': dict({
+          'amount': Decimal('0.00'),
+          'currency': 'EUR',
+        }),
+      }),
+      'discounts': dict({
+        'total_discounts': dict({
+          'amount': Decimal('0.50'),
+          'currency': 'EUR',
+        }),
+      }),
+      'item_total': dict({
+        'amount': Decimal('5.57'),
+        'currency': 'EUR',
+      }),
+      'shipping_costs': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'total_to_pay': dict({
+        'amount': Decimal('11.02'),
+        'currency': 'EUR',
+      }),
+    }),
+  })
+# ---
+# name: test_queries[orders_and_receipts]
+  dict({
+    'online_orders': dict({
+      'has_next': False,
+      'has_previous': False,
+      'orders': list([
+        dict({
+          'creation_time': '2026-12-10T09:30:00.000Z',
+          'customer_id': '12345',
+          'delivery_address': dict({
+            'addition': 'A',
+            'city': 'Voorbeeldstad',
+            'house_number': '12',
+            'postal_code': '1234AB',
+            'street': 'Voorbeeldstraat',
+          }),
+          'delivery_date': '2026-12-5T00:00:00.000Z',
+          'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+          'order_id': '1234500',
+          'reservation': dict({
+            'cutoff_date_time': '2026-12-4T22:00:00.000Z',
+            'end_date_time': '2026-12-5T18:00:00.000Z',
+            'start_date_time': '2026-12-5T17:00:00.000Z',
+          }),
+          'reservation_id': 'res-1234500',
+          'status': <OrderStatus.COMPLETED: 'COMPLETED'>,
+          'total_to_pay': dict({
+            'amount': Decimal('61.20'),
+            'currency': 'EUR',
+          }),
+        }),
+      ]),
+      'page': 0,
+      'page_count': 1,
+      'total_count': 1,
+      'total_pages': 1,
+    }),
+    'store_receipts': dict({
+      'current_page': 0,
+      'page_size': 10,
+      'receipts': list([
+        dict({
+          'point_balance': 120.0,
+          'purchase_end_on': '2026-12-12T14:03:11.000Z',
+          'receipt_source': <ReceiptSource.CASHIER: 'CASHIER'>,
+          'store': dict({
+            'location': None,
+            'name': 'Jumbo Voorbeeldstad Marktplein',
+            'store_id': '3605',
+          }),
+          'transaction_id': 'tx-0001',
+        }),
+        dict({
+          'point_balance': None,
+          'purchase_end_on': '2026-12-05T18:00:00.000Z',
+          'receipt_source': <ReceiptSource.ONLINE: 'ONLINE'>,
+          'store': None,
+          'transaction_id': 'tx-0002',
+        }),
+      ]),
+      'total_results': 2,
+    }),
+  })
+# ---
+# name: test_queries[orders_and_receipts_page_without_results]
+  dict({
+    'online_orders': None,
+    'store_receipts': None,
+  })
+# ---
+# name: test_queries[orders_open]
+  dict({
+    'has_next': False,
+    'has_previous': False,
+    'orders': list([
+      dict({
+        'creation_time': '2026-12-10T09:30:00.000Z',
+        'customer_id': '12345',
+        'delivery_address': dict({
+          'addition': 'A',
+          'city': 'Voorbeeldstad',
+          'house_number': '12',
+          'postal_code': '1234AB',
+          'street': 'Voorbeeldstraat',
+        }),
+        'delivery_date': '2026-12-20T00:00:00.000Z',
+        'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+        'order_id': '1234567',
+        'reservation': dict({
+          'cutoff_date_time': '2026-12-19T22:00:00.000Z',
+          'end_date_time': '2026-12-20T18:00:00.000Z',
+          'start_date_time': '2026-12-20T17:00:00.000Z',
+        }),
+        'reservation_id': 'res-1234567',
+        'status': <OrderStatus.OPEN: 'OPEN'>,
+        'total_to_pay': dict({
+          'amount': Decimal('54.31'),
+          'currency': 'EUR',
+        }),
+      }),
+      dict({
+        'creation_time': '2026-12-10T09:30:00.000Z',
+        'customer_id': '12345',
+        'delivery_address': dict({
+          'addition': 'A',
+          'city': 'Voorbeeldstad',
+          'house_number': '12',
+          'postal_code': '1234AB',
+          'street': 'Voorbeeldstraat',
+        }),
+        'delivery_date': '2026-12-27T00:00:00.000Z',
+        'fulfilment_type': <FulfilmentType.COLLECTION: 'COLLECTION'>,
+        'order_id': '1234568',
+        'reservation': dict({
+          'cutoff_date_time': '2026-12-26T22:00:00.000Z',
+          'end_date_time': '2026-12-27T18:00:00.000Z',
+          'start_date_time': '2026-12-27T17:00:00.000Z',
+        }),
+        'reservation_id': 'res-1234568',
+        'status': <OrderStatus.OPEN: 'OPEN'>,
+        'total_to_pay': dict({
+          'amount': Decimal('12.00'),
+          'currency': 'EUR',
+        }),
+      }),
+    ]),
+    'page': 0,
+    'page_count': 2,
+    'total_count': 2,
+    'total_pages': 1,
+  })
+# ---
+# name: test_queries[orders_processing]
+  dict({
+    'has_next': False,
+    'has_previous': False,
+    'orders': list([
+      dict({
+        'creation_time': '2026-12-10T09:30:00.000Z',
+        'customer_id': '12345',
+        'delivery_address': dict({
+          'addition': 'A',
+          'city': 'Voorbeeldstad',
+          'house_number': '12',
+          'postal_code': '1234AB',
+          'street': 'Voorbeeldstraat',
+        }),
+        'delivery_date': '2026-12-20T00:00:00.000Z',
+        'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+        'order_id': '1234567',
+        'reservation': dict({
+          'cutoff_date_time': '2026-12-19T22:00:00.000Z',
+          'end_date_time': '2026-12-20T18:00:00.000Z',
+          'start_date_time': '2026-12-20T17:00:00.000Z',
+        }),
+        'reservation_id': 'res-1234567',
+        'status': <OrderStatus.OPEN: 'OPEN'>,
+        'total_to_pay': dict({
+          'amount': Decimal('54.31'),
+          'currency': 'EUR',
+        }),
+      }),
+      dict({
+        'creation_time': '2026-12-10T09:30:00.000Z',
+        'customer_id': '12345',
+        'delivery_address': dict({
+          'addition': 'A',
+          'city': 'Voorbeeldstad',
+          'house_number': '12',
+          'postal_code': '1234AB',
+          'street': 'Voorbeeldstraat',
+        }),
+        'delivery_date': '2026-12-27T00:00:00.000Z',
+        'fulfilment_type': <FulfilmentType.COLLECTION: 'COLLECTION'>,
+        'order_id': '1234568',
+        'reservation': dict({
+          'cutoff_date_time': '2026-12-26T22:00:00.000Z',
+          'end_date_time': '2026-12-27T18:00:00.000Z',
+          'start_date_time': '2026-12-27T17:00:00.000Z',
+        }),
+        'reservation_id': 'res-1234568',
+        'status': <OrderStatus.OPEN: 'OPEN'>,
+        'total_to_pay': dict({
+          'amount': Decimal('12.00'),
+          'currency': 'EUR',
+        }),
+      }),
+    ]),
+    'page': 0,
+    'page_count': 2,
+    'total_count': 2,
+    'total_pages': 1,
+  })
+# ---
+# name: test_queries[receipt]
+  dict({
+    'customer_details': dict({
+      'customer_id': '12345',
+      'loyalty_card': dict({
+        'number': '2610000000000',
+      }),
+    }),
+    'purchase_end_on': '2026-12-12T14:03:11.000Z',
+    'receipt_image': dict({
+      'image': '{"documents": [{"documents": [{"printSections": [{"textObjects": [{"text": "JUMBO VOORBEELDSTAD"}]}]}]}]}',
+      'receipt_points': dict({
+        'earned': 12.0,
+        'new_balance': 120.0,
+        'old_balance': 108.0,
+        'redeemed': 0.0,
+      }),
+      'type': 'JSON',
+    }),
+    'receipt_source': <ReceiptSource.CASHIER: 'CASHIER'>,
+    'store': dict({
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'Voorbeeldstad',
+          'house_number': '1',
+          'postal_code': '1234CD',
+          'street': 'Marktplein',
+        }),
+      }),
+      'name': 'Jumbo Voorbeeldstad Marktplein',
+      'store_id': None,
+    }),
+  })
+# ---
+# name: test_queries[reserved_delivery_periods]
+  dict({
+    'confirmed': list([
+      dict({
+        'cutoff_date_time': '2026-12-19T22:00:00.000Z',
+        'delivery_period_id': None,
+        'end_date_time': '2026-12-20T18:00:00.000Z',
+        'expiration_date_time': None,
+        'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+        'order_id': '1234567',
+        'price_ex_discount': None,
+        'price_inc_discount': None,
+        'reservation_id': 'res-1234567',
+        'shipping_costs': None,
+        'source': 'CHECKOUT',
+        'start_date_time': '2026-12-20T17:00:00.000Z',
+        'store_sap_id': '3605',
+      }),
+    ]),
+    'open': list([
+      dict({
+        'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+        'delivery_period_id': None,
+        'end_date_time': '2026-12-23T18:00:00.000Z',
+        'expiration_date_time': '2026-12-17T15:00:00.000Z',
+        'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+        'order_id': None,
+        'price_ex_discount': None,
+        'price_inc_discount': None,
+        'reservation_id': 'res-open',
+        'shipping_costs': None,
+        'source': 'CHECKOUT',
+        'start_date_time': '2026-12-23T17:00:00.000Z',
+        'store_sap_id': '3605',
+      }),
+    ]),
+  })
+# ---

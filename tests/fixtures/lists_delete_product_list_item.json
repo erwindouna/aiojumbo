@@ -1,0 +1,10 @@
+{
+  "data": {
+    "deleteProductListItemBySku": {
+      "id": "list-1",
+      "productsCount": 1,
+      "title": "Weekboodschappen",
+      "type": "CUSTOMER"
+    }
+  }
+}

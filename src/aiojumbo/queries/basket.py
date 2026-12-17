@@ -1,20 +1,6 @@
-"""GraphQL documents for the Jumbo API."""
+"""GraphQL documents for the Jumbo basket."""
 
-_PRODUCT_FIELDS = """
-  sku
-  title
-  brand
-  subtitle: packSizeDisplay
-  image
-  link
-  inAssortment
-  assortmentEligibility { orderable orderabilityStatus }
-  availability { availability isAvailable label reason }
-  price { price promoPrice pricePerUnit { price unit } }
-  quantityDetails { minAmount maxAmount stepAmount defaultAmount }
-"""
-
-_BASKET_FRAGMENT = """
+BASKET_FRAGMENT = """
 fragment BasketFields on Basket {
   id
   type
@@ -53,29 +39,16 @@ fragment BasketFields on Basket {
 }
 """
 
-_BASKET_VARIABLES = "$voucherCodes: [String!], $shippingCosts: MoneyTypeInput, $orderChannel: OrderChannel!, $customerId: String"
+BASKET_VARIABLES = "$voucherCodes: [String!], $shippingCosts: MoneyTypeInput, $orderChannel: OrderChannel!, $customerId: String"
 
-_BASKET_OR_ERROR = """
+BASKET_OR_ERROR = """
     ... on Basket { ...BasketFields }
     ... on Error { reason errorMessage }
 """
 
-SEARCH_PRODUCTS = (
-    """
-query SearchProductsByKeyword($input: ProductSearchInput!) {
-  searchProducts(input: $input) {
-    count
-    products {"""
-    + _PRODUCT_FIELDS
-    + """    }
-  }
-}
-"""
-)
-
 ACTIVE_BASKET = (
     "query ActiveBasket("
-    + _BASKET_VARIABLES
+    + BASKET_VARIABLES
     + """) {
   activeBasket {
     ... on ActiveBasketResult { basket { ...BasketFields } }
@@ -83,41 +56,49 @@ ACTIVE_BASKET = (
   }
 }
 """
-    + _BASKET_FRAGMENT
+    + BASKET_FRAGMENT
 )
 
 ADD_BASKET_LINES = (
     "mutation AddBasketItems($input: AddBasketLinesInput!, "
-    + _BASKET_VARIABLES
+    + BASKET_VARIABLES
     + """) {
   addBasketLines(input: $input) {"""
-    + _BASKET_OR_ERROR
+    + BASKET_OR_ERROR
     + """  }
 }
 """
-    + _BASKET_FRAGMENT
+    + BASKET_FRAGMENT
 )
 
 UPDATE_BASKET_LINE = (
     "mutation UpdateBasketItem($input: UpdateBasketLineQuantityInput!, "
-    + _BASKET_VARIABLES
+    + BASKET_VARIABLES
     + """) {
   updateBasketLineQuantity(input: $input) {"""
-    + _BASKET_OR_ERROR
+    + BASKET_OR_ERROR
     + """  }
 }
 """
-    + _BASKET_FRAGMENT
+    + BASKET_FRAGMENT
 )
 
 REMOVE_BASKET_LINES = (
     "mutation RemoveBasketItems($input: RemoveBasketLinesInput!, "
-    + _BASKET_VARIABLES
+    + BASKET_VARIABLES
     + """) {
   removeBasketLines(input: $input) {"""
-    + _BASKET_OR_ERROR
+    + BASKET_OR_ERROR
     + """  }
 }
 """
-    + _BASKET_FRAGMENT
+    + BASKET_FRAGMENT
 )
+
+EMPTY_BASKET = """mutation EmptyBasket($type: BasketType!) {
+  emptyBasket(type: $type) {
+    ... on EmptyBasket { succeeded }
+    ... on Error { reason errorMessage }
+  }
+}
+"""

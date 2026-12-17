@@ -1,0 +1,50 @@
+{
+  "data": {
+    "editableOrders": {
+      "orders": [
+        {
+          "orderId": 1234567,
+          "customerId": "12345",
+          "deliveryDate": "2026-12-20T00:00:00.000Z",
+          "fulfilmentType": "HOME_DELIVERY",
+          "status": "OPEN",
+          "deliveryAddress": {
+            "street": "Voorbeeldstraat",
+            "postalCode": "1234AB",
+            "houseNumber": "12",
+            "addition": "A",
+            "city": "Voorbeeldstad"
+          },
+          "reservation": {
+            "cutoffDateTime": "2026-12-19T22:00:00.000Z",
+            "startDateTime": "2026-12-20T17:00:00.000Z",
+            "endDateTime": "2026-12-20T18:00:00.000Z"
+          }
+        }
+      ]
+    },
+    "processingOrders": {
+      "orders": [
+        {
+          "orderId": 1234560,
+          "customerId": "12345",
+          "deliveryDate": "2026-12-18T00:00:00.000Z",
+          "fulfilmentType": "HOME_DELIVERY",
+          "status": "READY_FOR_DELIVERY",
+          "deliveryAddress": {
+            "street": "Voorbeeldstraat",
+            "postalCode": "1234AB",
+            "houseNumber": "12",
+            "addition": "A",
+            "city": "Voorbeeldstad"
+          },
+          "reservation": {
+            "cutoffDateTime": "2026-12-17T22:00:00.000Z",
+            "startDateTime": "2026-12-18T17:00:00.000Z",
+            "endDateTime": "2026-12-18T18:00:00.000Z"
+          }
+        }
+      ]
+    }
+  }
+}

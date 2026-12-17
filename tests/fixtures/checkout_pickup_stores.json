@@ -1,0 +1,21 @@
+{
+  "data": {
+    "storesByCoordinates": {
+      "stores": [
+        {
+          "distance": 0.8,
+          "storeId": "3605",
+          "name": "Jumbo Voorbeeldstad Marktplein",
+          "location": {
+            "address": {
+              "houseNumber": "1",
+              "postalCode": "1234CD",
+              "street": "Marktplein",
+              "city": "Voorbeeldstad"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -46,22 +46,22 @@
       "calculation": {
         "totals": {
           "itemTotal": {
-            "amount": 970,
+            "amount": "9.70",
             "currency": "EUR"
           },
           "totalToPay": {
-            "amount": 970,
+            "amount": "9.70",
             "currency": "EUR"
           },
           "discounts": {
             "totalDiscounts": {
-              "amount": 0,
+              "amount": "0.00",
               "currency": "EUR"
             }
           },
           "deposit": {
             "totalDeposit": {
-              "amount": 0,
+              "amount": "0.00",
               "currency": "EUR"
             }
           }
@@ -70,14 +70,14 @@
           "homeDelivery": {
             "isReached": false,
             "minimumOrderValue": {
-              "amount": 5000,
+              "amount": "50.00",
               "currency": "EUR"
             }
           },
           "collection": {
             "isReached": false,
             "minimumOrderValue": {
-              "amount": 3500,
+              "amount": "35.00",
               "currency": "EUR"
             }
           }

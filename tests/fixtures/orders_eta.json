@@ -1,0 +1,13 @@
+{
+  "data": {
+    "getEtaDeliveryWindow": {
+      "__typename": "EtaDeliveryWindowResponseSuccess",
+      "estimatedDeliveryWindow": {
+        "startDateTime": "2026-12-18T17:10:00.000Z",
+        "endDateTime": "2026-12-18T17:40:00.000Z"
+      },
+      "numberOfStopsAhead": 3,
+      "state": "SEE_YOU_SOON"
+    }
+  }
+}

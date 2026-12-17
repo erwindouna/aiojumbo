@@ -1,0 +1,79 @@
+{
+  "data": {
+    "customerLists": {
+      "items": [
+        {
+          "id": "list-1",
+          "productsCount": 2,
+          "title": "Weekboodschappen",
+          "type": "CUSTOMER",
+          "userID": "12345",
+          "followersCount": 0,
+          "description": null,
+          "author": {
+            "name": "Test"
+          },
+          "items": [
+            {
+              "product": {
+                "sku": "305425PAK",
+                "title": "Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L",
+                "image": "https://example.com/305425PAK.png"
+              }
+            },
+            {
+              "product": {
+                "sku": "498518PAK",
+                "title": "Jumbo Volkoren Brood Heel",
+                "image": "https://example.com/498518PAK.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "list-2",
+          "productsCount": 0,
+          "title": "Feestje",
+          "type": "CUSTOMER",
+          "userID": "12345",
+          "followersCount": 0,
+          "description": null,
+          "author": {
+            "name": "Test"
+          },
+          "items": []
+        }
+      ],
+      "total": 2
+    },
+    "favouriteLists": {
+      "items": [
+        {
+          "id": "list-fav",
+          "productsCount": 1,
+          "title": "Favorieten",
+          "type": "FAVORITE",
+          "userID": "12345",
+          "followersCount": 0,
+          "description": null,
+          "author": {
+            "name": "Test"
+          },
+          "items": [
+            {
+              "product": {
+                "sku": "305425PAK",
+                "title": "Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L",
+                "image": "https://example.com/305425PAK.png"
+              }
+            }
+          ]
+        }
+      ],
+      "total": 1
+    },
+    "followingLists": {
+      "total": 0
+    }
+  }
+}

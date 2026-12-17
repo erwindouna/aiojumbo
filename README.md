@@ -19,13 +19,20 @@ Asynchronous Python client for the Jumbo supermarket.
 
 ## About
 
-An asynchronous Python client for the API behind the [Jumbo](https://www.jumbo.com/) app, built for a Home Assistant integration. It can:
+An asynchronous Python client for the API behind the [Jumbo](https://www.jumbo.com/) app, built for a Home Assistant integration.
 
-- search products by keyword or barcode, without a login
-- read the basket of a Jumbo account
-- add products to the basket, change quantities and remove products
+| Area | Examples |
+| --- | --- |
+| Products | search with paging, sorting and facets, lookup by SKU or barcode (EAN), product details, search suggestions; no login needed |
+| Basket | read the basket with totals and minimum order value, add products, change quantities, remove products, empty the basket |
+| Lists | your product lists, previously bought products, the in-store shopping list |
+| Orders | open and past orders, delivery time, store receipts, available and reserved delivery periods |
+| Checkout | address, delivery or pickup, store, delivery period, voucher codes, place an order |
+| Changing orders | cancel an order, change its products, its delivery period or its voucher codes |
+| Customer | name, email, addresses, favourite store, loyalty profile, personal promotions |
+| Account | change name, phone number, addresses, delivery note, email, communication and dietary preferences, favourite store |
 
-This is not an official Jumbo API. It can change or stop working at any time, and it is meant for your own account only.
+This is not an official Jumbo API. It can change or stop working at any time, and it is meant for your own account only. Placing an order is a real order: Jumbo's checkout has no payment step, you pay on delivery or at pickup.
 
 ## Installation
 
