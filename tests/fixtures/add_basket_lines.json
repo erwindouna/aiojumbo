@@ -1,0 +1,88 @@
+{
+  "data": {
+    "addBasketLines": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "type": "ECOMMERCE",
+      "totalProductCount": 2,
+      "lines": [
+        {
+          "id": "line-1",
+          "sku": "305425PAK",
+          "quantity": 2,
+          "details": {
+            "sku": "305425PAK",
+            "title": "Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L",
+            "brand": "Jumbo",
+            "subtitle": "6 x 1 L",
+            "image": null,
+            "link": "/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 485,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 81,
+                "unit": "l"
+              }
+            },
+            "quantityDetails": {
+              "maxAmount": 99.0,
+              "minAmount": 1.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        }
+      ],
+      "calculation": {
+        "totals": {
+          "itemTotal": {
+            "amount": 970,
+            "currency": "EUR"
+          },
+          "totalToPay": {
+            "amount": 970,
+            "currency": "EUR"
+          },
+          "discounts": {
+            "totalDiscounts": {
+              "amount": 0,
+              "currency": "EUR"
+            }
+          },
+          "deposit": {
+            "totalDeposit": {
+              "amount": 0,
+              "currency": "EUR"
+            }
+          }
+        },
+        "checkoutMinimumOrderValue": {
+          "homeDelivery": {
+            "isReached": false,
+            "minimumOrderValue": {
+              "amount": 5000,
+              "currency": "EUR"
+            }
+          },
+          "collection": {
+            "isReached": false,
+            "minimumOrderValue": {
+              "amount": 3500,
+              "currency": "EUR"
+            }
+          }
+        }
+      }
+    }
+  }
+}

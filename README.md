@@ -1,0 +1,205 @@
+<!-- PROJECT SHIELDS -->
+
+[![GitHub Release][releases-shield]][releases]
+[![Python Versions][python-versions-shield]][pypi]
+![Project Stage][project-stage-shield]
+![Project Maintenance][maintenance-shield]
+[![License][license-shield]](LICENSE)
+
+[![GitHub Activity][commits-shield]][commits-url]
+[![PyPi Downloads][downloads-shield]][downloads-url]
+[![GitHub Last Commit][last-commit-shield]][commits-url]
+[![Open in Dev Containers][devcontainer-shield]][devcontainer]
+
+[![Build Status][build-shield]][build-url]
+[![Typing Status][typing-shield]][typing-url]
+[![Code Coverage][codecov-shield]][codecov-url]
+
+Asynchronous Python client for the Jumbo supermarket.
+
+## About
+
+An asynchronous Python client for the API behind the [Jumbo](https://www.jumbo.com/) app, built for a Home Assistant integration. It can:
+
+- search products by keyword or barcode, without a login
+- read the basket of a Jumbo account
+- add products to the basket, change quantities and remove products
+
+This is not an official Jumbo API. It can change or stop working at any time, and it is meant for your own account only.
+
+## Installation
+
+```bash
+pip install aiojumbo
+```
+
+## Logging in
+
+Jumbo has no login with only an email address and a password for other apps. You log in once in a browser; after that the client keeps the session alive.
+
+```python
+import asyncio
+
+from aiohttp import ClientSession
+
+from aiojumbo import async_request_tokens, create_authorization_request
+
+
+async def main() -> None:
+    """Log in once and print the tokens to store."""
+    request = create_authorization_request()
+    print(f"Open this address in a browser and log in:\n{request.url}")
+    redirect = input("Paste the jumbo://callbacks/login?code=... address the login ended on: ")
+    async with ClientSession() as session:
+        tokens = await async_request_tokens(session, request, redirect)
+    print(tokens.to_json())
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
+```
+
+The login ends on an address that starts with `jumbo://`, which only the Jumbo app can open. A desktop browser shows an error instead; the address is in the developer tools of the browser (network or console tab).
+
+Jumbo replaces the refresh token every time it is used. Pass a `token_update_callback` and store the tokens it receives, otherwise the next start has to log in again.
+
+## Example
+
+```python
+import asyncio
+
+from aiojumbo import Jumbo, Tokens
+
+
+async def store_tokens(tokens: Tokens) -> None:
+    """Store the tokens after a refresh."""
+
+
+async def main() -> None:
+    """Add a product to the basket."""
+    tokens = Tokens.from_json(...)
+    async with Jumbo(tokens, token_update_callback=store_tokens) as jumbo:
+        product = await jumbo.find_product("halfvolle melk")
+        if product is None:
+            return
+        basket = await jumbo.set_basket_quantity(product.sku, 2)
+        for line in basket.lines:
+            print(line.quantity, line.details.title if line.details else line.sku)
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
+```
+
+Prices are in cents. `Jumbo()` without tokens can only search products.
+
+## Contributing
+
+This is an active open-source project. We are always open to people who want to
+use the code or contribute to it.
+
+We've set up a separate document for our
+[contribution guidelines](CONTRIBUTING.md).
+
+Thank you for being involved! :heart_eyes:
+
+## Setting up development environment
+
+The simplest way to begin is by utilizing the [Dev Container][devcontainer]
+feature of Visual Studio Code or by opening a CodeSpace directly on GitHub.
+By clicking the button below you immediately start a Dev Container in Visual Studio Code.
+
+[![Open in Dev Containers][devcontainer-shield]][devcontainer]
+
+This Python project relies on [UV][uv] as its dependency manager,
+providing comprehensive management and control over project dependencies.
+
+### Installation
+
+Install all packages, including all development requirements:
+
+```bash
+uv sync --all-groups && prek install
+```
+
+_UV creates by default an virtual environment where it installs all necessary pip packages_.
+
+### Pre-commit
+
+This repository uses the [pre-commit][pre-commit] framework, all changes
+are linted and tested with each commit. To setup the pre-commit check, run:
+
+```bash
+uv run prek install
+```
+
+And to run all checks and tests manually, use the following command:
+
+```bash
+uv run prek run --all-files
+```
+
+### Testing
+
+It uses [pytest](https://docs.pytest.org/en/stable/) as the test framework. To run the tests:
+
+```bash
+uv run pytest
+```
+
+To update the [syrupy](https://github.com/tophat/syrupy) snapshot tests:
+
+```bash
+uv run pytest --snapshot-update
+```
+
+## License
+
+MIT License
+
+Copyright (c) 2026 Erwin Douna
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+<!-- LINKS FROM PLATFORM -->
+
+<!-- MARKDOWN LINKS & IMAGES -->
+
+[build-shield]: https://github.com/erwindouna/aiojumbo/actions/workflows/tests.yaml/badge.svg
+[build-url]: https://github.com/erwindouna/aiojumbo/actions/workflows/tests.yaml
+[codecov-shield]: https://codecov.io/gh/erwindouna/aiojumbo/branch/main/graph/badge.svg?token=TOKEN
+[codecov-url]: https://codecov.io/gh/erwindouna/aiojumbo
+[commits-shield]: https://img.shields.io/github/commit-activity/y/erwindouna/aiojumbo.svg
+[commits-url]: https://github.com/erwindouna/aiojumbo/commits/main
+[devcontainer-shield]: https://img.shields.io/static/v1?label=Dev%20Containers&message=Open&color=blue&logo=visualstudiocode
+[devcontainer]: https://vscode.dev/redirect?url=vscode://ms-vscode-remote.remote-containers/cloneInVolume?url=https://github.com/erwindouna/aiojumbo
+[downloads-shield]: https://img.shields.io/pypi/dm/aiojumbo
+[downloads-url]: https://pypistats.org/packages/aiojumbo
+[last-commit-shield]: https://img.shields.io/github/last-commit/erwindouna/aiojumbo.svg
+[license-shield]: https://img.shields.io/github/license/erwindouna/aiojumbo.svg
+[project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
+[maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
+[pypi]: https://pypi.org/project/aiojumbo/
+[python-versions-shield]: https://img.shields.io/pypi/pyversions/aiojumbo
+[releases-shield]: https://img.shields.io/github/release/erwindouna/aiojumbo.svg
+[releases]: https://github.com/erwindouna/aiojumbo/releases
+[typing-shield]: https://github.com/erwindouna/aiojumbo/actions/workflows/typing.yaml/badge.svg
+[typing-url]: https://github.com/erwindouna/aiojumbo/actions/workflows/typing.yaml
+[uv]: https://docs.astral.sh/uv/
+[pre-commit]: https://pre-commit.com

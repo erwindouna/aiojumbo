@@ -1,0 +1,50 @@
+{
+  "data": {
+    "removeBasketLines": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "type": "ECOMMERCE",
+      "totalProductCount": 0,
+      "lines": [],
+      "calculation": {
+        "totals": {
+          "itemTotal": {
+            "amount": 970,
+            "currency": "EUR"
+          },
+          "totalToPay": {
+            "amount": 970,
+            "currency": "EUR"
+          },
+          "discounts": {
+            "totalDiscounts": {
+              "amount": 0,
+              "currency": "EUR"
+            }
+          },
+          "deposit": {
+            "totalDeposit": {
+              "amount": 0,
+              "currency": "EUR"
+            }
+          }
+        },
+        "checkoutMinimumOrderValue": {
+          "homeDelivery": {
+            "isReached": false,
+            "minimumOrderValue": {
+              "amount": 5000,
+              "currency": "EUR"
+            }
+          },
+          "collection": {
+            "isReached": false,
+            "minimumOrderValue": {
+              "amount": 3500,
+              "currency": "EUR"
+            }
+          }
+        }
+      }
+    }
+  }
+}

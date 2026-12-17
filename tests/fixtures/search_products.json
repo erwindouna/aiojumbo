@@ -1,0 +1,141 @@
+{
+  "data": {
+    "searchProducts": {
+      "count": 40,
+      "products": [
+        {
+          "sku": "305425PAK",
+          "title": "Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L",
+          "brand": "Jumbo",
+          "subtitle": "6 x 1 L",
+          "link": "/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK",
+          "inAssortment": true,
+          "assortmentEligibility": {
+            "orderable": true,
+            "orderabilityStatus": "ORDERABLE"
+          },
+          "availability": {
+            "availability": "AVAILABLE",
+            "isAvailable": true,
+            "label": null,
+            "reason": null
+          },
+          "price": {
+            "price": 485,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 81,
+              "unit": "l"
+            }
+          },
+          "quantityDetails": {
+            "maxAmount": 99.0,
+            "minAmount": 1.0,
+            "stepAmount": 1.0,
+            "defaultAmount": 1.0
+          },
+          "image": null
+        },
+        {
+          "sku": "498518PAK",
+          "title": "Jumbo Verse Halfvolle Melk 1 L",
+          "brand": "Jumbo",
+          "subtitle": "1 L",
+          "link": "/producten/jumbo-verse-halfvolle-melk-1-l-498518PAK",
+          "inAssortment": true,
+          "assortmentEligibility": {
+            "orderable": true,
+            "orderabilityStatus": "ORDERABLE"
+          },
+          "availability": {
+            "availability": "AVAILABLE",
+            "isAvailable": true,
+            "label": null,
+            "reason": null
+          },
+          "price": {
+            "price": 129,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 129,
+              "unit": "l"
+            }
+          },
+          "quantityDetails": {
+            "maxAmount": 99.0,
+            "minAmount": 1.0,
+            "stepAmount": 1.0,
+            "defaultAmount": 1.0
+          },
+          "image": null
+        },
+        {
+          "sku": "47868DSL",
+          "title": "Arla Bio Halfvolle Melk 1 L",
+          "brand": "Arla",
+          "subtitle": "6 x 1 L",
+          "link": "/producten/arla-bio-halfvolle-melk-1-l-47868DSL",
+          "inAssortment": true,
+          "assortmentEligibility": {
+            "orderable": true,
+            "orderabilityStatus": "ORDERABLE"
+          },
+          "availability": {
+            "availability": "AVAILABLE",
+            "isAvailable": true,
+            "label": null,
+            "reason": null
+          },
+          "price": {
+            "price": 1129,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 188,
+              "unit": "l"
+            }
+          },
+          "quantityDetails": {
+            "maxAmount": 99.0,
+            "minAmount": 1.0,
+            "stepAmount": 1.0,
+            "defaultAmount": 1.0
+          },
+          "image": null
+        },
+        {
+          "sku": "771364CAN",
+          "title": "Jumbo Halfvolle Melk 2 L",
+          "brand": "Jumbo",
+          "subtitle": "2 L",
+          "link": "/producten/jumbo-halfvolle-melk-2-l-771364CAN",
+          "inAssortment": true,
+          "assortmentEligibility": {
+            "orderable": true,
+            "orderabilityStatus": "ORDERABLE"
+          },
+          "availability": {
+            "availability": "AVAILABLE",
+            "isAvailable": true,
+            "label": null,
+            "reason": null
+          },
+          "price": {
+            "price": 199,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 100,
+              "unit": "l"
+            }
+          },
+          "quantityDetails": {
+            "maxAmount": 99.0,
+            "minAmount": 1.0,
+            "stepAmount": 1.0,
+            "defaultAmount": 1.0
+          },
+          "image": null
+        }
+      ]
+    }
+  }
+}
