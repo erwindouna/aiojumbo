@@ -13,7 +13,7 @@ from yarl import URL
 
 from aiojumbo.const import AUDIENCE, AUTH_URL, AUTHORIZE_PATH, CLIENT_ID, CUSTOMER_ID_CLAIM, OAUTH_PATH, REDIRECT_URI, SCOPE, USER_AGENT
 from aiojumbo.exceptions import JumboAuthenticationError, JumboConnectionError, JumboResponseError, JumboTimeoutError
-from aiojumbo.models import AuthorizationRequest, Tokens
+from aiojumbo.models.auth import AuthorizationRequest, Tokens
 
 
 def _urlsafe(data: bytes) -> str:

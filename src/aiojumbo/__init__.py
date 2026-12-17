@@ -10,10 +10,8 @@ from .exceptions import (
     JumboTimeoutError,
 )
 from .jumbo import Jumbo
-from .models import (
-    AssortmentEligibility,
-    AuthorizationRequest,
-    Availability,
+from .models.auth import AuthorizationRequest, Tokens
+from .models.basket import (
     Basket,
     BasketCalculation,
     BasketDeposit,
@@ -23,14 +21,9 @@ from .models import (
     BasketType,
     CheckoutMinimumOrderValue,
     MinimumOrderValue,
-    Money,
-    Price,
-    PricePerUnit,
-    Product,
-    QuantityDetails,
-    SearchResult,
-    Tokens,
 )
+from .models.common import Money
+from .models.products import AssortmentEligibility, Availability, Price, PricePerUnit, Product, QuantityDetails, SearchResult
 
 __all__ = [
     "AssortmentEligibility",

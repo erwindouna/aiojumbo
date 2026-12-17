@@ -1,18 +1,4 @@
-"""GraphQL documents for the Jumbo API."""
-
-_PRODUCT_FIELDS = """
-  sku
-  title
-  brand
-  subtitle: packSizeDisplay
-  image
-  link
-  inAssortment
-  assortmentEligibility { orderable orderabilityStatus }
-  availability { availability isAvailable label reason }
-  price { price promoPrice pricePerUnit { price unit } }
-  quantityDetails { minAmount maxAmount stepAmount defaultAmount }
-"""
+"""GraphQL documents for the Jumbo basket."""
 
 _BASKET_FRAGMENT = """
 fragment BasketFields on Basket {
@@ -59,19 +45,6 @@ _BASKET_OR_ERROR = """
     ... on Basket { ...BasketFields }
     ... on Error { reason errorMessage }
 """
-
-SEARCH_PRODUCTS = (
-    """
-query SearchProductsByKeyword($input: ProductSearchInput!) {
-  searchProducts(input: $input) {
-    count
-    products {"""
-    + _PRODUCT_FIELDS
-    + """    }
-  }
-}
-"""
-)
 
 ACTIVE_BASKET = (
     "query ActiveBasket("

@@ -24,7 +24,7 @@ def print_basket(basket: Basket) -> None:
     for line in basket.lines:
         print(f"{line.quantity:g} x {line.details.title if line.details else line.sku} [{line.sku}] (line {line.id})")
     totals = basket.calculation.totals if basket.calculation else None
-    print(f"{len(basket.lines)} lines, to pay: {totals.total_to_pay if totals else 'unknown'}")
+    print(f"{len(basket.lines)} lines, to pay: {totals.total_to_pay.amount if totals and totals.total_to_pay else 'unknown'}")
 
 
 async def run(args: argparse.Namespace) -> None:
