@@ -1,0 +1,61 @@
+{
+  "data": {
+    "checkoutOrderDeliveryPeriods": [
+      {
+        "date": "2026-12-23",
+        "hasAvailableDeliveryPeriods": true,
+        "highestPrice": {
+          "amount": "6.95",
+          "currency": "EUR"
+        },
+        "lowestPrice": {
+          "amount": "3.95",
+          "currency": "EUR"
+        },
+        "deliveryPeriods": [
+          {
+            "available": true,
+            "priceExDiscount": {
+              "amount": "3.95",
+              "currency": "EUR"
+            },
+            "priceIncDiscount": {
+              "amount": "3.95",
+              "currency": "EUR"
+            },
+            "startDateTime": "2026-12-23T10:00:00.000Z",
+            "endDateTime": "2026-12-23T11:00:00.000Z",
+            "cutoffDateTime": "2026-12-22T22:00:00.000Z",
+            "tags": [
+              "CHEAPEST"
+            ],
+            "primaryTag": "CHEAPEST"
+          },
+          {
+            "available": false,
+            "priceExDiscount": {
+              "amount": "6.95",
+              "currency": "EUR"
+            },
+            "priceIncDiscount": {
+              "amount": "6.95",
+              "currency": "EUR"
+            },
+            "startDateTime": "2026-12-23T17:00:00.000Z",
+            "endDateTime": "2026-12-23T18:00:00.000Z",
+            "cutoffDateTime": "2026-12-22T22:00:00.000Z",
+            "tags": [],
+            "primaryTag": null
+          }
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "hasAvailableDeliveryPeriods": false,
+        "highestPrice": null,
+        "lowestPrice": null,
+        "deliveryPeriods": []
+      }
+    ]
+  }
+}

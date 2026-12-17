@@ -1,0 +1,63 @@
+{
+  "data": {
+    "storeReceipts": {
+      "totalResults": 2,
+      "pageSize": 10,
+      "currentPage": 0,
+      "receipts": [
+        {
+          "transactionId": "tx-0001",
+          "purchaseEndOn": "2026-12-12T14:03:11.000Z",
+          "receiptSource": "CASHIER",
+          "store": {
+            "storeId": "3605",
+            "name": "Jumbo Voorbeeldstad Marktplein"
+          },
+          "pointBalance": 120
+        },
+        {
+          "transactionId": "tx-0002",
+          "purchaseEndOn": "2026-12-05T18:00:00.000Z",
+          "receiptSource": "ONLINE",
+          "store": null,
+          "pointBalance": null
+        }
+      ]
+    },
+    "onlineOrders": {
+      "orders": [
+        {
+          "orderId": 1234500,
+          "customerId": "12345",
+          "deliveryDate": "2026-12-5T00:00:00.000Z",
+          "deliveryAddress": {
+            "street": "Voorbeeldstraat",
+            "postalCode": "1234AB",
+            "houseNumber": "12",
+            "addition": "A",
+            "city": "Voorbeeldstad"
+          },
+          "reservationId": "res-1234500",
+          "reservation": {
+            "cutoffDateTime": "2026-12-4T22:00:00.000Z",
+            "startDateTime": "2026-12-5T17:00:00.000Z",
+            "endDateTime": "2026-12-5T18:00:00.000Z"
+          },
+          "creationTime": "2026-12-10T09:30:00.000Z",
+          "fulfilmentType": "HOME_DELIVERY",
+          "status": "COMPLETED",
+          "totalToPay": {
+            "amount": "61.20",
+            "currency": "EUR"
+          }
+        }
+      ],
+      "totalCount": 1,
+      "pageCount": 1,
+      "page": 0,
+      "totalPages": 1,
+      "hasNext": false,
+      "hasPrevious": false
+    }
+  }
+}

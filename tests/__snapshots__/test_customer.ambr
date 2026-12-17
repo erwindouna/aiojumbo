@@ -1,0 +1,89 @@
+# serializer version: 1
+# name: test_customer[customer]
+  dict({
+    'contact_information': dict({
+      'addresses': list([
+        dict({
+          'addition': None,
+          'city': 'Teststad',
+          'country': 'NL',
+          'house_number': '1',
+          'postal_code': '1234AB',
+          'street': 'Voorbeeldstraat',
+          'type_code': <AddressType.DELIVERY: 'DELIVERY'>,
+        }),
+      ]),
+      'email': 'test@example.com',
+      'name': dict({
+        'first_name': 'Test',
+        'last_name': 'Tester',
+        'middle_name': 'van',
+      }),
+    }),
+    'customer_preference': dict({
+      'communication': dict({
+        'delivery_note': 'Bel twee keer',
+      }),
+      'store': dict({
+        'home_store': dict({
+          'city': 'Teststad',
+          'complex_number': '33001',
+          'name': 'Jumbo Teststad Voorbeeldplein',
+        }),
+      }),
+    }),
+  })
+# ---
+# name: test_customer[profile]
+  dict({
+    'customer_id': '12345',
+    'email': 'test@example.com',
+    'loyalty_card': dict({
+      'number': '2600000000000',
+    }),
+    'name': dict({
+      'given_name': 'Test',
+    }),
+    'type': 'B2C',
+  })
+# ---
+# name: test_customer[promotions]
+  list([
+    dict({
+      'active': True,
+      'can_be_redeemed': True,
+      'description': 'Korting op alle zuivel.',
+      'employee_promotion': False,
+      'euros_discount': None,
+      'expiration_date': '2026-12-20',
+      'extra_money_amount': None,
+      'id': 'promo-1',
+      'minimum_spent': 1.0,
+      'packing_state': <PackingState.UNPACKED: 'UNPACKED'>,
+      'percentage_discount': 10.0,
+      'personalized_end_date': None,
+      'personalized_start_date': None,
+      'spend_type': 'PRODUCT',
+      'start_date': '2026-12-14',
+      'title': '10% korting op zuivel',
+    }),
+    dict({
+      'active': False,
+      'can_be_redeemed': False,
+      'description': None,
+      'employee_promotion': False,
+      'euros_discount': 2.5,
+      'expiration_date': '2026-12-27',
+      'extra_money_amount': None,
+      'id': 'promo-2',
+      'minimum_spent': None,
+      'packing_state': <PackingState.PACKED: 'PACKED'>,
+      'percentage_discount': None,
+      'personalized_end_date': None,
+      'personalized_start_date': None,
+      'spend_type': None,
+      'start_date': '2026-12-14',
+      'title': 'Verrassing',
+    }),
+  ])
+# ---

@@ -1,0 +1,7 @@
+{
+  "data": {
+    "getEtaDeliveryWindow": {
+      "__typename": "EtaDeliveryWindowError"
+    }
+  }
+}

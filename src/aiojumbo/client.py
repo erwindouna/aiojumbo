@@ -64,10 +64,25 @@ class JumboClient:
                     await self._token_update_callback(self.tokens)
             return self.tokens.access_token
 
-    async def _graphql(self, domain: str, operation: str, query: str, variables: dict[str, Any], *, authenticated: bool) -> dict[str, Any]:
+    async def _graphql(
+        self,
+        domain: str,
+        operation: str,
+        query: str,
+        variables: dict[str, Any],
+        *,
+        authenticated: bool,
+        extra_headers: dict[str, str] | None = None,
+    ) -> dict[str, Any]:
         """Run a GraphQL operation and return its data."""
         source = f"{CLIENT_NAME}-{domain}"
-        headers = {"User-Agent": USER_AGENT, "apollographql-client-name": source, "apollographql-client-version": CLIENT_VERSION, "x-source": source}
+        headers = {
+            "User-Agent": USER_AGENT,
+            "apollographql-client-name": source,
+            "apollographql-client-version": CLIENT_VERSION,
+            "x-source": source,
+            **(extra_headers or {}),
+        }
         if authenticated:
             headers["Authorization"] = f"Bearer {await self._access_token()}"
 
@@ -99,7 +114,7 @@ class JumboClient:
             raise JumboResponseError(msg) from err
         if result.get("errors") or not isinstance(result.get("data"), dict):
             msg = f"Jumbo answered {operation} with errors: {result.get('errors')}"
-            raise JumboResponseError(msg)
+            raise JumboResponseError(msg, errors=result.get("errors"))
         data: dict[str, Any] = result["data"]
         return data
 

@@ -1,0 +1,50 @@
+{
+  "data": {
+    "products": [
+      {
+        "sku": "305425PAK",
+        "title": "Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L",
+        "subtitle": "6 x 1 L",
+        "image": "https://example.com/305425PAK.png",
+        "link": "/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK",
+        "assortmentEligibility": {
+          "orderable": true
+        },
+        "availability": {
+          "availability": "AVAILABLE",
+          "isAvailable": true,
+          "reason": null
+        },
+        "price": {
+          "price": 485,
+          "promoPrice": null,
+          "pricePerUnit": {
+            "price": 81,
+            "unit": "l"
+          }
+        },
+        "quantityDetails": {
+          "minAmount": 1.0,
+          "maxAmount": 99.0,
+          "stepAmount": 1.0,
+          "defaultAmount": 1.0
+        }
+      },
+      {
+        "sku": "000000XXX",
+        "title": "__MISSING__PRODUCT__",
+        "subtitle": null,
+        "image": null,
+        "link": null,
+        "assortmentEligibility": null,
+        "availability": {
+          "availability": "UNAVAILABLE",
+          "isAvailable": false,
+          "reason": "DELISTED"
+        },
+        "price": null,
+        "quantityDetails": null
+      }
+    ]
+  }
+}

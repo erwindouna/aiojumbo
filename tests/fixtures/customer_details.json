@@ -1,0 +1,37 @@
+{
+  "data": {
+    "customer": {
+      "contactInformation": {
+        "name": {
+          "firstName": "Test",
+          "middleName": "van",
+          "lastName": "Tester"
+        },
+        "email": "test@example.com",
+        "addresses": [
+          {
+            "houseNumber": "1",
+            "addition": null,
+            "postalCode": "1234AB",
+            "street": "Voorbeeldstraat",
+            "typeCode": "DELIVERY",
+            "city": "Teststad",
+            "country": "NL"
+          }
+        ]
+      },
+      "customerPreference": {
+        "communication": {
+          "deliveryNote": "Bel twee keer"
+        },
+        "store": {
+          "homeStore": {
+            "complexNumber": "33001",
+            "name": "Jumbo Teststad Voorbeeldplein",
+            "city": "Teststad"
+          }
+        }
+      }
+    }
+  }
+}

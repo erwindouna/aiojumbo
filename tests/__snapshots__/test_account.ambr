@@ -1,0 +1,42 @@
+# serializer version: 1
+# name: test_get_dietary_preferences
+  dict({
+    'active': True,
+    'no_celery': False,
+    'no_crustacean': False,
+    'no_egg': False,
+    'no_fish': False,
+    'no_gluten': True,
+    'no_lactose': False,
+    'no_lupin': False,
+    'no_milk': False,
+    'no_molluscs': False,
+    'no_mustard': False,
+    'no_peanut': True,
+    'no_sesame': False,
+    'no_soy': False,
+    'no_sulphites': False,
+    'no_treenut': False,
+    'no_wheat': False,
+  })
+# ---
+# name: test_search_address
+  list([
+    dict({
+      'addition': None,
+      'city': 'Voorbeeldstad',
+      'house_number': 12,
+      'latitude': 52.1,
+      'longitude': 5.1,
+      'postal_code': '1234AB',
+      'street': 'Voorbeeldstraat',
+    }),
+  ])
+# ---
+# name: test_set_favorite_store
+  dict({
+    'city': 'Voorbeeldstad',
+    'complex_number': '33010',
+    'name': 'Jumbo Voorbeeldstad Dorpsstraat',
+  })
+# ---

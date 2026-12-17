@@ -12,3 +12,10 @@ class Money(DataClassORJSONMixin):
 
     amount: Decimal
     currency: str | None = None
+
+
+@dataclass(kw_only=True)
+class LoyaltyCard(DataClassORJSONMixin):
+    """Loyalty card (Jumbo Extra's) of a customer."""
+
+    number: str | None = None

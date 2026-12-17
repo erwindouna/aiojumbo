@@ -32,7 +32,7 @@ async def run(args: argparse.Namespace) -> None:
     tokens = Tokens.from_json(TOKEN_FILE.read_bytes()) if TOKEN_FILE.exists() else None
     async with Jumbo(tokens, token_update_callback=store_tokens) as jumbo:
         if args.command == "search":
-            result = await jumbo.search_products(" ".join(args.terms))
+            result = await jumbo.search(" ".join(args.terms), limit=10)
             for product in result.products:
                 price = product.price.price / 100 if product.price else 0
                 print(f"{product.sku:12} {price:7.2f}  {product.title} ({product.subtitle})")

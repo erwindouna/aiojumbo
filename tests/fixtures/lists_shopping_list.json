@@ -1,0 +1,21 @@
+{
+  "data": {
+    "shoppingList": {
+      "items": [
+        {
+          "completed": false,
+          "id": "sl-1",
+          "term": "bakpapier",
+          "sku": null
+        },
+        {
+          "completed": true,
+          "id": "sl-2",
+          "term": null,
+          "sku": "305425PAK"
+        }
+      ],
+      "isActive": true
+    }
+  }
+}

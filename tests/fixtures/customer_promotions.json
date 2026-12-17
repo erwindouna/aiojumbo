@@ -1,0 +1,42 @@
+{
+  "data": {
+    "getCustomerPromotions": [
+      {
+        "id": "promo-1",
+        "title": "10% korting op zuivel",
+        "description": "Korting op alle zuivel.",
+        "active": true,
+        "canBeRedeemed": true,
+        "employeePromotion": false,
+        "packingState": "UNPACKED",
+        "spendType": "PRODUCT",
+        "startDate": "2026-12-14",
+        "expirationDate": "2026-12-20",
+        "personalizedStartDate": null,
+        "personalizedEndDate": null,
+        "minimumSpent": 1,
+        "percentageDiscount": 10,
+        "eurosDiscount": null,
+        "extraMoneyAmount": null
+      },
+      {
+        "id": "promo-2",
+        "title": "Verrassing",
+        "description": null,
+        "active": false,
+        "canBeRedeemed": false,
+        "employeePromotion": false,
+        "packingState": "PACKED",
+        "spendType": null,
+        "startDate": "2026-12-14",
+        "expirationDate": "2026-12-27",
+        "personalizedStartDate": null,
+        "personalizedEndDate": null,
+        "minimumSpent": null,
+        "percentageDiscount": null,
+        "eurosDiscount": 2.5,
+        "extraMoneyAmount": null
+      }
+    ]
+  }
+}

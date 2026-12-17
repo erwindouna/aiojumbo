@@ -71,11 +71,3 @@ class Product(DataClassORJSONMixin):
     def orderable(self) -> bool:
         """Return whether the product can be added to the basket."""
         return self.assortment_eligibility is not None and self.assortment_eligibility.orderable is True
-
-
-@dataclass(kw_only=True)
-class SearchResult(DataClassORJSONMixin):
-    """Result of a product search."""
-
-    count: int
-    products: list[Product] = field(default_factory=list)

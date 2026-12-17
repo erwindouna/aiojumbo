@@ -1,0 +1,14 @@
+{
+  "data": {
+    "editShoppingListItems": {
+      "items": [
+        {
+          "completed": false,
+          "id": "sl-1",
+          "term": "bakpapier",
+          "sku": null
+        }
+      ]
+    }
+  }
+}

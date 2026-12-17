@@ -1,0 +1,18 @@
+{
+  "data": {
+    "checkoutStores": [
+      {
+        "sapStoreID": "3605",
+        "addressName": "Jumbo Voorbeeldstad Marktplein",
+        "distance": 1.2,
+        "address": {
+          "street": "Marktplein",
+          "houseNumber": "1",
+          "city": "Voorbeeldstad",
+          "addition": null,
+          "postalCode": "1234CD"
+        }
+      }
+    ]
+  }
+}

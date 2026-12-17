@@ -1,0 +1,104 @@
+{
+  "data": {
+    "addProductListItem": {
+      "id": "list-1",
+      "type": "CUSTOMER",
+      "title": "Weekboodschappen",
+      "description": "Elke week",
+      "userID": "12345",
+      "author": {
+        "name": "Test"
+      },
+      "items": [
+        {
+          "id": "item-1",
+          "sku": "305425PAK",
+          "orderIndex": 0,
+          "product": {
+            "sku": "305425PAK",
+            "title": "Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L",
+            "brand": "Jumbo",
+            "subtitle": "6 x 1 L",
+            "image": "https://example.com/305425PAK.png",
+            "link": "/producten/305425PAK",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 485,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 81,
+                "unit": "l"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          },
+          "quantity": {
+            "amount": 2,
+            "unit": "pieces"
+          }
+        },
+        {
+          "id": "item-2",
+          "sku": "498518PAK",
+          "orderIndex": 1,
+          "product": {
+            "sku": "498518PAK",
+            "title": "Jumbo Volkoren Brood Heel",
+            "brand": "Jumbo",
+            "subtitle": "800 g",
+            "image": "https://example.com/498518PAK.png",
+            "link": "/producten/498518PAK",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 199,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 81,
+                "unit": "l"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          },
+          "quantity": {
+            "amount": 1,
+            "unit": "pieces"
+          }
+        }
+      ],
+      "labels": [],
+      "isFollowedByMe": false,
+      "followersCount": 0,
+      "isPublic": false,
+      "hasReachedProductLimit": false,
+      "productsCount": 2
+    }
+  }
+}

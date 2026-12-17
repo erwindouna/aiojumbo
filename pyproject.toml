@@ -140,6 +140,7 @@ max-line-length = 88
 max-attributes = 20
 max-args = 8
 max-positional-arguments = 8
+max-parents = 15
 
 [tool.pytest.ini_options]
 addopts = "--cov=aiojumbo"

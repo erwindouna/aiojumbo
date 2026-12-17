@@ -1,0 +1,15 @@
+{
+  "data": {
+    "getProfile": {
+      "customerId": "12345",
+      "type": "B2C",
+      "name": {
+        "givenName": "Test"
+      },
+      "email": "test@example.com",
+      "loyaltyCard": {
+        "number": "2600000000000"
+      }
+    }
+  }
+}

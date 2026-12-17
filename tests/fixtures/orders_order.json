@@ -1,0 +1,153 @@
+{
+  "data": {
+    "order": {
+      "orderId": 1234567,
+      "customerId": "12345",
+      "deliveryDate": "2026-12-20T00:00:00.000Z",
+      "fulfilmentType": "HOME_DELIVERY",
+      "hasAgeRestrictedItems": false,
+      "paymentLink": {
+        "url": "https://www.jumbo.com/betalen/1234567",
+        "isAuthorized": false
+      },
+      "fulfilmentData": {
+        "reservationId": "res-1234567",
+        "startTime": "2026-12-20T17:00:00.000Z",
+        "endTime": "2026-12-20T18:00:00.000Z",
+        "storeId": "3605",
+        "storeV2": {
+          "storeId": "3605",
+          "name": "Jumbo Voorbeeldstad Marktplein",
+          "location": {
+            "address": {
+              "houseNumber": "1",
+              "postalCode": "1234CD",
+              "street": "Marktplein",
+              "city": "Voorbeeldstad"
+            }
+          }
+        },
+        "displayAddress": {
+          "street": "Voorbeeldstraat",
+          "postalCode": "1234AB",
+          "houseNumber": "12",
+          "addition": "A",
+          "city": "Voorbeeldstad"
+        }
+      },
+      "paymentMethod": "PIN_AT_DOOR",
+      "items": [
+        {
+          "lineNumber": 1,
+          "sku": "305425PAK",
+          "quantity": 2,
+          "orderedQuantity": 2,
+          "pickedQuantity": null,
+          "unit": "pieces",
+          "linePriceExDiscount": {
+            "amount": "2.58",
+            "currency": "EUR"
+          },
+          "linePriceIncDiscount": {
+            "amount": "2.58",
+            "currency": "EUR"
+          },
+          "substitution": null,
+          "details": {
+            "sku": "305425PAK",
+            "title": "Jumbo Halfvolle Melk 1L",
+            "brand": "Jumbo",
+            "subtitle": "1 l",
+            "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/305425PAK.png",
+            "link": "/producten/jumbo-halfvolle-melk-1l-305425PAK",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 129,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 129,
+                "unit": "l"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1,
+              "maxAmount": 99,
+              "stepAmount": 1,
+              "defaultAmount": 1
+            }
+          }
+        },
+        {
+          "lineNumber": 2,
+          "sku": "498518PAK",
+          "quantity": 1,
+          "orderedQuantity": 1,
+          "pickedQuantity": 1,
+          "unit": "pieces",
+          "linePriceExDiscount": {
+            "amount": "3.49",
+            "currency": "EUR"
+          },
+          "linePriceIncDiscount": {
+            "amount": "2.99",
+            "currency": "EUR"
+          },
+          "substitution": {
+            "substitutedBy": null,
+            "substituteFor": "498517PAK"
+          },
+          "details": null
+        }
+      ],
+      "progress": {
+        "orderChannel": "MOBILE_WEB",
+        "cutoffTime": "2026-12-19T22:00:00.000Z",
+        "status": "ON_HOLD_FOR_UPDATE_APPROVAL",
+        "collectedTime": null
+      },
+      "progressHelpers": {
+        "hasPassedCutoffTime": false,
+        "isCancelled": false,
+        "isCompleted": false,
+        "isClosed": false,
+        "isEditable": true,
+        "isReadyForDelivery": false
+      },
+      "calculatedTotals": {
+        "totalToPay": {
+          "amount": "11.02",
+          "currency": "EUR"
+        },
+        "shippingCosts": {
+          "amount": "5.95",
+          "currency": "EUR"
+        },
+        "itemTotal": {
+          "amount": "5.57",
+          "currency": "EUR"
+        },
+        "deposit": {
+          "totalDeposit": {
+            "amount": "0.00",
+            "currency": "EUR"
+          }
+        },
+        "discounts": {
+          "totalDiscounts": {
+            "amount": "0.50",
+            "currency": "EUR"
+          }
+        }
+      }
+    }
+  }
+}

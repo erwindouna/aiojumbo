@@ -1,0 +1,509 @@
+# serializer version: 1
+# name: test_operations[address]
+  dict({
+    'addition': 'A',
+    'city': 'Voorbeeldstad',
+    'house_number': '12',
+    'postal_code': '1234AB',
+    'street': 'Voorbeeldstraat',
+  })
+# ---
+# name: test_operations[address_without_addition]
+  dict({
+    'addition': 'A',
+    'city': 'Voorbeeldstad',
+    'house_number': '12',
+    'postal_code': '1234AB',
+    'street': 'Voorbeeldstraat',
+  })
+# ---
+# name: test_operations[cancel]
+  None
+# ---
+# name: test_operations[delete_session]
+  True
+# ---
+# name: test_operations[discard_amendment]
+  None
+# ---
+# name: test_operations[fulfilment_type]
+  <FulfilmentType.COLLECTION: 'COLLECTION'>
+# ---
+# name: test_operations[no_order_session]
+  None
+# ---
+# name: test_operations[no_stores]
+  list([
+  ])
+# ---
+# name: test_operations[order_add_vouchers]
+  '1234567'
+# ---
+# name: test_operations[order_delivery_periods]
+  list([
+    dict({
+      'date': '2026-12-23',
+      'delivery_periods': list([
+        dict({
+          'available': True,
+          'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+          'end_date_time': '2026-12-23T11:00:00.000Z',
+          'price_ex_discount': dict({
+            'amount': Decimal('3.95'),
+            'currency': 'EUR',
+          }),
+          'price_inc_discount': dict({
+            'amount': Decimal('3.95'),
+            'currency': 'EUR',
+          }),
+          'primary_tag': 'CHEAPEST',
+          'start_date_time': '2026-12-23T10:00:00.000Z',
+          'tags': list([
+            'CHEAPEST',
+          ]),
+        }),
+        dict({
+          'available': False,
+          'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+          'end_date_time': '2026-12-23T18:00:00.000Z',
+          'price_ex_discount': dict({
+            'amount': Decimal('6.95'),
+            'currency': 'EUR',
+          }),
+          'price_inc_discount': dict({
+            'amount': Decimal('6.95'),
+            'currency': 'EUR',
+          }),
+          'primary_tag': None,
+          'start_date_time': '2026-12-23T17:00:00.000Z',
+          'tags': list([
+          ]),
+        }),
+      ]),
+      'has_available_delivery_periods': True,
+      'highest_price': dict({
+        'amount': Decimal('6.95'),
+        'currency': 'EUR',
+      }),
+      'lowest_price': dict({
+        'amount': Decimal('3.95'),
+        'currency': 'EUR',
+      }),
+    }),
+    dict({
+      'date': '2026-12-24',
+      'delivery_periods': list([
+      ]),
+      'has_available_delivery_periods': False,
+      'highest_price': None,
+      'lowest_price': None,
+    }),
+  ])
+# ---
+# name: test_operations[order_remove_vouchers]
+  '1234567'
+# ---
+# name: test_operations[order_reserve]
+  dict({
+    'collection_store': None,
+    'delivery_period': dict({
+      'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+      'delivery_period_id': 'period-23-17',
+      'end_date_time': '2026-12-23T18:00:00.000Z',
+      'expiration_date_time': '2026-12-17T15:00:00.000Z',
+      'fulfilment_type': None,
+      'order_id': None,
+      'price_ex_discount': dict({
+        'amount': Decimal('6.95'),
+        'currency': 'EUR',
+      }),
+      'price_inc_discount': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'reservation_id': 'res-open',
+      'shipping_costs': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'source': None,
+      'start_date_time': '2026-12-23T17:00:00.000Z',
+      'store_sap_id': None,
+    }),
+    'home_delivery_store': dict({
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'Voorbeeldstad',
+          'house_number': '1',
+          'postal_code': '1234CD',
+          'street': 'Marktplein',
+        }),
+      }),
+      'name': 'Jumbo Voorbeeldstad Marktplein',
+      'store_id': '3605',
+    }),
+  })
+# ---
+# name: test_operations[order_session]
+  dict({
+    'collection_store': None,
+    'delivery_period': dict({
+      'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+      'delivery_period_id': 'period-23-17',
+      'end_date_time': '2026-12-23T18:00:00.000Z',
+      'expiration_date_time': '2026-12-17T15:00:00.000Z',
+      'fulfilment_type': None,
+      'order_id': None,
+      'price_ex_discount': dict({
+        'amount': Decimal('6.95'),
+        'currency': 'EUR',
+      }),
+      'price_inc_discount': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'reservation_id': 'res-open',
+      'shipping_costs': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'source': None,
+      'start_date_time': '2026-12-23T17:00:00.000Z',
+      'store_sap_id': None,
+    }),
+    'home_delivery_store': dict({
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'Voorbeeldstad',
+          'house_number': '1',
+          'postal_code': '1234CD',
+          'street': 'Marktplein',
+        }),
+      }),
+      'name': 'Jumbo Voorbeeldstad Marktplein',
+      'store_id': '3605',
+    }),
+  })
+# ---
+# name: test_operations[order_store]
+  dict({
+    'collection_store': None,
+    'delivery_period': None,
+    'home_delivery_store': dict({
+      'location': None,
+      'name': None,
+      'store_id': '3605',
+    }),
+  })
+# ---
+# name: test_operations[pickup_stores]
+  list([
+    dict({
+      'distance': 0.8,
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'Voorbeeldstad',
+          'house_number': '1',
+          'postal_code': '1234CD',
+          'street': 'Marktplein',
+        }),
+      }),
+      'name': 'Jumbo Voorbeeldstad Marktplein',
+      'store_id': '3605',
+    }),
+  ])
+# ---
+# name: test_operations[place_order]
+  dict({
+    'delivery_period': dict({
+      'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+      'delivery_period_id': 'period-23-17',
+      'end_date_time': '2026-12-23T18:00:00.000Z',
+      'expiration_date_time': '2026-12-17T15:00:00.000Z',
+      'fulfilment_type': None,
+      'order_id': None,
+      'price_ex_discount': dict({
+        'amount': Decimal('6.95'),
+        'currency': 'EUR',
+      }),
+      'price_inc_discount': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'reservation_id': 'res-open',
+      'shipping_costs': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'source': None,
+      'start_date_time': '2026-12-23T17:00:00.000Z',
+      'store_sap_id': None,
+    }),
+    'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+    'order_id': '1234567',
+    'store': dict({
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'Voorbeeldstad',
+          'house_number': '1',
+          'postal_code': '1234CD',
+          'street': 'Marktplein',
+        }),
+      }),
+      'name': 'Jumbo Voorbeeldstad Marktplein',
+      'store_id': '3605',
+    }),
+  })
+# ---
+# name: test_operations[postal_code]
+  True
+# ---
+# name: test_operations[prereserved]
+  dict({
+    'collection_store': None,
+    'customer_id': '12345',
+    'delivery_address': dict({
+      'addition': 'A',
+      'city': 'Voorbeeldstad',
+      'house_number': '12',
+      'postal_code': '1234AB',
+      'street': 'Voorbeeldstraat',
+    }),
+    'delivery_period': dict({
+      'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+      'delivery_period_id': 'period-23-17',
+      'end_date_time': '2026-12-23T18:00:00.000Z',
+      'expiration_date_time': '2026-12-17T15:00:00.000Z',
+      'fulfilment_type': None,
+      'order_id': None,
+      'price_ex_discount': dict({
+        'amount': Decimal('6.95'),
+        'currency': 'EUR',
+      }),
+      'price_inc_discount': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'reservation_id': 'res-open',
+      'shipping_costs': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'source': None,
+      'start_date_time': '2026-12-23T17:00:00.000Z',
+      'store_sap_id': None,
+    }),
+    'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+    'home_delivery_store': dict({
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'Voorbeeldstad',
+          'house_number': '1',
+          'postal_code': '1234CD',
+          'street': 'Marktplein',
+        }),
+      }),
+      'name': 'Jumbo Voorbeeldstad Marktplein',
+      'store_id': '3605',
+    }),
+    'voucher_codes': list([
+    ]),
+  })
+# ---
+# name: test_operations[remove_vouchers]
+  list([
+    'OLD',
+  ])
+# ---
+# name: test_operations[reserve]
+  dict({
+    'collection_store': None,
+    'customer_id': '12345',
+    'delivery_address': dict({
+      'addition': 'A',
+      'city': 'Voorbeeldstad',
+      'house_number': '12',
+      'postal_code': '1234AB',
+      'street': 'Voorbeeldstraat',
+    }),
+    'delivery_period': dict({
+      'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+      'delivery_period_id': 'period-23-17',
+      'end_date_time': '2026-12-23T18:00:00.000Z',
+      'expiration_date_time': '2026-12-17T15:00:00.000Z',
+      'fulfilment_type': None,
+      'order_id': None,
+      'price_ex_discount': dict({
+        'amount': Decimal('6.95'),
+        'currency': 'EUR',
+      }),
+      'price_inc_discount': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'reservation_id': 'res-open',
+      'shipping_costs': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'source': None,
+      'start_date_time': '2026-12-23T17:00:00.000Z',
+      'store_sap_id': None,
+    }),
+    'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+    'home_delivery_store': dict({
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'Voorbeeldstad',
+          'house_number': '1',
+          'postal_code': '1234CD',
+          'street': 'Marktplein',
+        }),
+      }),
+      'name': 'Jumbo Voorbeeldstad Marktplein',
+      'store_id': '3605',
+    }),
+    'voucher_codes': list([
+    ]),
+  })
+# ---
+# name: test_operations[retrieve_session]
+  dict({
+    'collection_store': None,
+    'customer_id': '12345',
+    'delivery_address': dict({
+      'addition': 'A',
+      'city': 'Voorbeeldstad',
+      'house_number': '12',
+      'postal_code': '1234AB',
+      'street': 'Voorbeeldstraat',
+    }),
+    'delivery_period': dict({
+      'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+      'delivery_period_id': 'period-23-17',
+      'end_date_time': '2026-12-23T18:00:00.000Z',
+      'expiration_date_time': '2026-12-17T15:00:00.000Z',
+      'fulfilment_type': None,
+      'order_id': None,
+      'price_ex_discount': dict({
+        'amount': Decimal('6.95'),
+        'currency': 'EUR',
+      }),
+      'price_inc_discount': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'reservation_id': 'res-open',
+      'shipping_costs': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'source': None,
+      'start_date_time': '2026-12-23T17:00:00.000Z',
+      'store_sap_id': None,
+    }),
+    'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+    'home_delivery_store': dict({
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'Voorbeeldstad',
+          'house_number': '1',
+          'postal_code': '1234CD',
+          'street': 'Marktplein',
+        }),
+      }),
+      'name': 'Jumbo Voorbeeldstad Marktplein',
+      'store_id': '3605',
+    }),
+    'voucher_codes': list([
+    ]),
+  })
+# ---
+# name: test_operations[save_amendment]
+  None
+# ---
+# name: test_operations[save_vouchers]
+  list([
+    'OLD',
+    'CODE',
+  ])
+# ---
+# name: test_operations[store]
+  dict({
+    'collection_store': None,
+    'customer_id': '12345',
+    'delivery_address': dict({
+      'addition': 'A',
+      'city': 'Voorbeeldstad',
+      'house_number': '12',
+      'postal_code': '1234AB',
+      'street': 'Voorbeeldstraat',
+    }),
+    'delivery_period': dict({
+      'cutoff_date_time': '2026-12-22T22:00:00.000Z',
+      'delivery_period_id': 'period-23-17',
+      'end_date_time': '2026-12-23T18:00:00.000Z',
+      'expiration_date_time': '2026-12-17T15:00:00.000Z',
+      'fulfilment_type': None,
+      'order_id': None,
+      'price_ex_discount': dict({
+        'amount': Decimal('6.95'),
+        'currency': 'EUR',
+      }),
+      'price_inc_discount': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'reservation_id': 'res-open',
+      'shipping_costs': dict({
+        'amount': Decimal('5.95'),
+        'currency': 'EUR',
+      }),
+      'source': None,
+      'start_date_time': '2026-12-23T17:00:00.000Z',
+      'store_sap_id': None,
+    }),
+    'fulfilment_type': <FulfilmentType.HOME_DELIVERY: 'HOME_DELIVERY'>,
+    'home_delivery_store': dict({
+      'location': dict({
+        'address': dict({
+          'addition': None,
+          'city': 'Voorbeeldstad',
+          'house_number': '1',
+          'postal_code': '1234CD',
+          'street': 'Marktplein',
+        }),
+      }),
+      'name': 'Jumbo Voorbeeldstad Marktplein',
+      'store_id': '3605',
+    }),
+    'voucher_codes': list([
+    ]),
+  })
+# ---
+# name: test_operations[stores]
+  list([
+    dict({
+      'address': dict({
+        'addition': None,
+        'city': 'Voorbeeldstad',
+        'house_number': '1',
+        'postal_code': '1234CD',
+        'street': 'Marktplein',
+      }),
+      'address_name': 'Jumbo Voorbeeldstad Marktplein',
+      'distance': 1.2,
+      'sap_store_id': '3605',
+    }),
+  ])
+# ---
+# name: test_operations[update_order]
+  '1234567'
+# ---

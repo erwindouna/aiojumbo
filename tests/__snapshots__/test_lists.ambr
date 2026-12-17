@@ -1,0 +1,617 @@
+# serializer version: 1
+# name: test_lists[add_product_list_item]
+  dict({
+    'author': dict({
+      'name': 'Test',
+    }),
+    'description': 'Elke week',
+    'followers_count': 0,
+    'has_reached_product_limit': False,
+    'id': 'list-1',
+    'is_followed_by_me': False,
+    'is_public': False,
+    'items': list([
+      dict({
+        'id': 'item-1',
+        'order_index': 0,
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'image': 'https://example.com/305425PAK.png',
+          'in_assortment': None,
+          'link': '/producten/305425PAK',
+          'price': dict({
+            'price': 485,
+            'price_per_unit': dict({
+              'price': 81,
+              'unit': 'l',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'sku': '305425PAK',
+          'subtitle': '6 x 1 L',
+          'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
+        }),
+        'quantity': dict({
+          'amount': 2.0,
+          'unit': 'pieces',
+        }),
+        'sku': '305425PAK',
+      }),
+      dict({
+        'id': 'item-2',
+        'order_index': 1,
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'image': 'https://example.com/498518PAK.png',
+          'in_assortment': None,
+          'link': '/producten/498518PAK',
+          'price': dict({
+            'price': 199,
+            'price_per_unit': dict({
+              'price': 81,
+              'unit': 'l',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'sku': '498518PAK',
+          'subtitle': '800 g',
+          'title': 'Jumbo Volkoren Brood Heel',
+        }),
+        'quantity': dict({
+          'amount': 1.0,
+          'unit': 'pieces',
+        }),
+        'sku': '498518PAK',
+      }),
+    ]),
+    'labels': list([
+    ]),
+    'products_count': 2,
+    'sort_options': None,
+    'title': 'Weekboodschappen',
+    'type': 'CUSTOMER',
+    'user_id': '12345',
+  })
+# ---
+# name: test_lists[add_shopping_list_sku]
+  list([
+    dict({
+      'completed': False,
+      'id': 'sl-1',
+      'sku': None,
+      'term': 'bakpapier',
+    }),
+  ])
+# ---
+# name: test_lists[add_shopping_list_term]
+  list([
+    dict({
+      'completed': False,
+      'id': 'sl-1',
+      'sku': None,
+      'term': 'bakpapier',
+    }),
+  ])
+# ---
+# name: test_lists[create_product_list]
+  'list-3'
+# ---
+# name: test_lists[delete_product_list]
+  None
+# ---
+# name: test_lists[get_earlier_bought_products]
+  dict({
+    'products': list([
+      dict({
+        'assortment_eligibility': dict({
+          'orderability_status': 'ORDERABLE',
+          'orderable': True,
+        }),
+        'availability': dict({
+          'availability': 'AVAILABLE',
+          'is_available': True,
+          'label': None,
+          'reason': None,
+        }),
+        'brand': 'Jumbo',
+        'image': 'https://example.com/305425PAK.png',
+        'in_assortment': True,
+        'link': '/producten/305425PAK',
+        'price': dict({
+          'price': 485,
+          'price_per_unit': dict({
+            'price': 81,
+            'unit': 'l',
+          }),
+          'promo_price': None,
+        }),
+        'quantity_details': dict({
+          'default_amount': 1.0,
+          'max_amount': 99.0,
+          'min_amount': 1.0,
+          'step_amount': 1.0,
+        }),
+        'sku': '305425PAK',
+        'subtitle': '6 x 1 L',
+        'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
+      }),
+      dict({
+        'assortment_eligibility': dict({
+          'orderability_status': 'ORDERABLE',
+          'orderable': True,
+        }),
+        'availability': dict({
+          'availability': 'AVAILABLE',
+          'is_available': True,
+          'label': None,
+          'reason': None,
+        }),
+        'brand': 'Jumbo',
+        'image': 'https://example.com/498518PAK.png',
+        'in_assortment': True,
+        'link': '/producten/498518PAK',
+        'price': dict({
+          'price': 199,
+          'price_per_unit': dict({
+            'price': 81,
+            'unit': 'l',
+          }),
+          'promo_price': None,
+        }),
+        'quantity_details': dict({
+          'default_amount': 1.0,
+          'max_amount': 99.0,
+          'min_amount': 1.0,
+          'step_amount': 1.0,
+        }),
+        'sku': '498518PAK',
+        'subtitle': '800 g',
+        'title': 'Jumbo Volkoren Brood Heel',
+      }),
+    ]),
+    'products_count': 2,
+    'sort_options': list([
+      'timesBought',
+      'lastTimeBought',
+      'category',
+    ]),
+  })
+# ---
+# name: test_lists[get_product_list]
+  dict({
+    'author': dict({
+      'name': 'Test',
+    }),
+    'description': 'Elke week',
+    'followers_count': 0,
+    'has_reached_product_limit': False,
+    'id': 'list-1',
+    'is_followed_by_me': False,
+    'is_public': False,
+    'items': list([
+      dict({
+        'id': 'item-1',
+        'order_index': 0,
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'image': 'https://example.com/305425PAK.png',
+          'in_assortment': None,
+          'link': '/producten/305425PAK',
+          'price': dict({
+            'price': 485,
+            'price_per_unit': dict({
+              'price': 81,
+              'unit': 'l',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'sku': '305425PAK',
+          'subtitle': '6 x 1 L',
+          'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
+        }),
+        'quantity': dict({
+          'amount': 2.0,
+          'unit': 'pieces',
+        }),
+        'sku': '305425PAK',
+      }),
+      dict({
+        'id': 'item-2',
+        'order_index': 1,
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'image': 'https://example.com/498518PAK.png',
+          'in_assortment': None,
+          'link': '/producten/498518PAK',
+          'price': dict({
+            'price': 199,
+            'price_per_unit': dict({
+              'price': 81,
+              'unit': 'l',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'sku': '498518PAK',
+          'subtitle': '800 g',
+          'title': 'Jumbo Volkoren Brood Heel',
+        }),
+        'quantity': dict({
+          'amount': 1.0,
+          'unit': 'pieces',
+        }),
+        'sku': '498518PAK',
+      }),
+    ]),
+    'labels': list([
+    ]),
+    'products_count': 2,
+    'sort_options': list([
+      'lastAdded',
+      'category',
+    ]),
+    'title': 'Weekboodschappen',
+    'type': 'CUSTOMER',
+    'user_id': '12345',
+  })
+# ---
+# name: test_lists[get_product_list_sorted_next_page]
+  dict({
+    'author': dict({
+      'name': 'Test',
+    }),
+    'description': 'Elke week',
+    'followers_count': 0,
+    'has_reached_product_limit': False,
+    'id': 'list-1',
+    'is_followed_by_me': False,
+    'is_public': False,
+    'items': list([
+      dict({
+        'id': 'item-1',
+        'order_index': 0,
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'image': 'https://example.com/305425PAK.png',
+          'in_assortment': None,
+          'link': '/producten/305425PAK',
+          'price': dict({
+            'price': 485,
+            'price_per_unit': dict({
+              'price': 81,
+              'unit': 'l',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'sku': '305425PAK',
+          'subtitle': '6 x 1 L',
+          'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
+        }),
+        'quantity': dict({
+          'amount': 2.0,
+          'unit': 'pieces',
+        }),
+        'sku': '305425PAK',
+      }),
+      dict({
+        'id': 'item-2',
+        'order_index': 1,
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'image': 'https://example.com/498518PAK.png',
+          'in_assortment': None,
+          'link': '/producten/498518PAK',
+          'price': dict({
+            'price': 199,
+            'price_per_unit': dict({
+              'price': 81,
+              'unit': 'l',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'sku': '498518PAK',
+          'subtitle': '800 g',
+          'title': 'Jumbo Volkoren Brood Heel',
+        }),
+        'quantity': dict({
+          'amount': 1.0,
+          'unit': 'pieces',
+        }),
+        'sku': '498518PAK',
+      }),
+    ]),
+    'labels': list([
+    ]),
+    'products_count': 2,
+    'sort_options': list([
+      'lastAdded',
+      'category',
+    ]),
+    'title': 'Weekboodschappen',
+    'type': 'CUSTOMER',
+    'user_id': '12345',
+  })
+# ---
+# name: test_lists[get_product_lists]
+  dict({
+    'customer_lists': dict({
+      'items': list([
+        dict({
+          'author': dict({
+            'name': 'Test',
+          }),
+          'description': None,
+          'followers_count': 0,
+          'has_reached_product_limit': None,
+          'id': 'list-1',
+          'is_followed_by_me': None,
+          'is_public': None,
+          'items': list([
+            dict({
+              'id': None,
+              'order_index': None,
+              'product': dict({
+                'assortment_eligibility': None,
+                'availability': None,
+                'brand': None,
+                'image': 'https://example.com/305425PAK.png',
+                'in_assortment': None,
+                'link': None,
+                'price': None,
+                'quantity_details': None,
+                'sku': '305425PAK',
+                'subtitle': None,
+                'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
+              }),
+              'quantity': None,
+              'sku': None,
+            }),
+            dict({
+              'id': None,
+              'order_index': None,
+              'product': dict({
+                'assortment_eligibility': None,
+                'availability': None,
+                'brand': None,
+                'image': 'https://example.com/498518PAK.png',
+                'in_assortment': None,
+                'link': None,
+                'price': None,
+                'quantity_details': None,
+                'sku': '498518PAK',
+                'subtitle': None,
+                'title': 'Jumbo Volkoren Brood Heel',
+              }),
+              'quantity': None,
+              'sku': None,
+            }),
+          ]),
+          'labels': None,
+          'products_count': 2,
+          'sort_options': None,
+          'title': 'Weekboodschappen',
+          'type': 'CUSTOMER',
+          'user_id': '12345',
+        }),
+        dict({
+          'author': dict({
+            'name': 'Test',
+          }),
+          'description': None,
+          'followers_count': 0,
+          'has_reached_product_limit': None,
+          'id': 'list-2',
+          'is_followed_by_me': None,
+          'is_public': None,
+          'items': list([
+          ]),
+          'labels': None,
+          'products_count': 0,
+          'sort_options': None,
+          'title': 'Feestje',
+          'type': 'CUSTOMER',
+          'user_id': '12345',
+        }),
+      ]),
+      'total': 2,
+    }),
+    'favourite_lists': dict({
+      'items': list([
+        dict({
+          'author': dict({
+            'name': 'Test',
+          }),
+          'description': None,
+          'followers_count': 0,
+          'has_reached_product_limit': None,
+          'id': 'list-fav',
+          'is_followed_by_me': None,
+          'is_public': None,
+          'items': list([
+            dict({
+              'id': None,
+              'order_index': None,
+              'product': dict({
+                'assortment_eligibility': None,
+                'availability': None,
+                'brand': None,
+                'image': 'https://example.com/305425PAK.png',
+                'in_assortment': None,
+                'link': None,
+                'price': None,
+                'quantity_details': None,
+                'sku': '305425PAK',
+                'subtitle': None,
+                'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
+              }),
+              'quantity': None,
+              'sku': None,
+            }),
+          ]),
+          'labels': None,
+          'products_count': 1,
+          'sort_options': None,
+          'title': 'Favorieten',
+          'type': 'FAVORITE',
+          'user_id': '12345',
+        }),
+      ]),
+      'total': 1,
+    }),
+    'following_lists': dict({
+      'total': 0,
+    }),
+  })
+# ---
+# name: test_lists[get_shopping_list]
+  dict({
+    'is_active': True,
+    'items': list([
+      dict({
+        'completed': False,
+        'id': 'sl-1',
+        'sku': None,
+        'term': 'bakpapier',
+      }),
+      dict({
+        'completed': True,
+        'id': 'sl-2',
+        'sku': '305425PAK',
+        'term': None,
+      }),
+    ]),
+  })
+# ---
+# name: test_lists[remove_product_list_item]
+  dict({
+    'author': None,
+    'description': None,
+    'followers_count': None,
+    'has_reached_product_limit': None,
+    'id': 'list-1',
+    'is_followed_by_me': None,
+    'is_public': None,
+    'items': list([
+    ]),
+    'labels': None,
+    'products_count': 1,
+    'sort_options': None,
+    'title': 'Weekboodschappen',
+    'type': 'CUSTOMER',
+    'user_id': None,
+  })
+# ---
+# name: test_lists[remove_shopping_list_items]
+  list([
+    'sl-1',
+    'sl-2',
+  ])
+# ---
+# name: test_lists[toggle_shopping_list]
+  True
+# ---
+# name: test_lists[update_shopping_list_item]
+  list([
+    dict({
+      'completed': False,
+      'id': 'sl-1',
+      'sku': None,
+      'term': 'bakpapier',
+    }),
+  ])
+# ---

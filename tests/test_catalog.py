@@ -1,0 +1,121 @@
+"""Tests for the product catalog."""
+
+from typing import Any
+
+import pytest
+from aiohttp.web import Request, Response
+from aresponses import ResponsesMockServer
+from syrupy.assertion import SnapshotAssertion
+
+from aiojumbo.endpoints.catalog import CatalogMixin
+from aiojumbo.models.catalog import ProductSort, SearchType
+
+from . import load_fixtures
+
+HOST = "www.jumbo.com"
+PATH = "/api/graphql"
+SKU = "305425PAK"
+
+
+def _json(text: str) -> Response:
+    return Response(status=200, content_type="application/json", text=text)
+
+
+def _capture(requests: list[dict[str, Any]], fixture: str) -> Any:
+    async def handler(request: Request) -> Response:
+        requests.append({"headers": dict(request.headers), "body": await request.json()})
+        return _json(load_fixtures(fixture))
+
+    return handler
+
+
+@pytest.mark.parametrize(
+    ("method", "kwargs", "fixture", "domain", "operation", "variables"),
+    [
+        pytest.param(
+            "get_products", {"skus": [SKU, "000000XXX"]}, "catalog_products.json", "product", "Products", {"skus": [SKU, "000000XXX"]}, id="products"
+        ),
+        pytest.param("get_product", {"sku": SKU}, "catalog_product_detail.json", "product", "productDetail", {"sku": SKU}, id="product"),
+        pytest.param(
+            "get_search_suggestions",
+            {"terms": "melk"},
+            "catalog_search_suggestions.json",
+            "search",
+            "SearchSuggestions",
+            {"input": {"searchTerms": "melk", "bloomreachCookieId": "", "currentUrl": "", "previousUrl": ""}},
+            id="suggestions",
+        ),
+        pytest.param(
+            "search",
+            {"terms": "melk"},
+            "catalog_search.json",
+            "search",
+            "SearchProducts",
+            {"input": {"searchType": "keyword", "searchTerms": "melk", "offSet": 0}},
+            id="search",
+        ),
+        pytest.param(
+            "search",
+            {
+                "terms": "producten",
+                "search_type": SearchType.CATEGORY,
+                "offset": 24,
+                "limit": 25,
+                "sort": ProductSort.PRICE_ASC,
+                "friendly_url": "zuivel-eieren-boter/melk",
+            },
+            "catalog_search.json",
+            "search",
+            "SearchProducts",
+            {
+                "input": {
+                    "searchType": "category",
+                    "searchTerms": "producten",
+                    "offSet": 24,
+                    "limit": 25,
+                    "sort": "PRICE_ASC",
+                    "friendlyUrl": "zuivel-eieren-boter/melk",
+                }
+            },
+            id="search_page",
+        ),
+    ],
+)
+async def test_catalog(
+    aresponses: ResponsesMockServer,
+    snapshot: SnapshotAssertion,
+    method: str,
+    kwargs: dict[str, Any],
+    fixture: str,
+    domain: str,
+    operation: str,
+    variables: dict[str, Any],
+) -> None:
+    """Test the catalog works without a login."""
+    requests: list[dict[str, Any]] = []
+    aresponses.add(HOST, PATH, "POST", _capture(requests, fixture))
+    async with CatalogMixin() as client:
+        result = await getattr(client, method)(**kwargs)
+
+    assert result == snapshot
+    assert requests[0]["body"]["operationName"] == operation
+    assert requests[0]["body"]["variables"] == variables
+    assert requests[0]["headers"]["x-source"] == f"JUMBO_MOBILE-{domain}"
+    assert "Authorization" not in requests[0]["headers"]
+    assert "@client" not in requests[0]["body"]["query"]
+
+
+async def test_get_products_skips_unknown(aresponses: ResponsesMockServer) -> None:
+    """Test the placeholder Jumbo returns for an unknown SKU is left out."""
+    aresponses.add(HOST, PATH, "POST", _json(load_fixtures("catalog_products.json")))
+    async with CatalogMixin() as client:
+        products = await client.get_products([SKU, "000000XXX"])
+
+    assert [product.sku for product in products] == [SKU]
+
+
+async def test_get_product_unknown(aresponses: ResponsesMockServer) -> None:
+    """Test a product that does not exist."""
+    aresponses.add(HOST, PATH, "POST", _json('{"data": {"product": null}}'))
+    async with CatalogMixin() as client:
+        assert await client.get_product("000000XXX") is None

@@ -1,0 +1,84 @@
+{
+  "data": {
+    "productListV2": {
+      "productsCount": 2,
+      "sortOptions": [
+        "timesBought",
+        "lastTimeBought",
+        "category"
+      ],
+      "items": [
+        {
+          "product": {
+            "sku": "305425PAK",
+            "title": "Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L",
+            "brand": "Jumbo",
+            "subtitle": "6 x 1 L",
+            "image": "https://example.com/305425PAK.png",
+            "link": "/producten/305425PAK",
+            "inAssortment": true,
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 485,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 81,
+                "unit": "l"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        },
+        {
+          "product": {
+            "sku": "498518PAK",
+            "title": "Jumbo Volkoren Brood Heel",
+            "brand": "Jumbo",
+            "subtitle": "800 g",
+            "image": "https://example.com/498518PAK.png",
+            "link": "/producten/498518PAK",
+            "inAssortment": true,
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 199,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 81,
+                "unit": "l"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        }
+      ]
+    }
+  }
+}
