@@ -11,7 +11,7 @@ import orjson
 from aiohttp import ClientError, ClientSession, ClientTimeout
 from yarl import URL
 
-from aiojumbo.const import AUDIENCE, AUTH_URL, AUTHORIZE_PATH, CLIENT_ID, CUSTOMER_ID_CLAIM, OAUTH_PATH, REDIRECT_URI, SCOPE
+from aiojumbo.const import AUDIENCE, AUTH_URL, AUTHORIZE_PATH, CLIENT_ID, CUSTOMER_ID_CLAIM, OAUTH_PATH, REDIRECT_URI, SCOPE, USER_AGENT
 from aiojumbo.exceptions import JumboAuthenticationError, JumboConnectionError, JumboResponseError, JumboTimeoutError
 from aiojumbo.models import AuthorizationRequest, Tokens
 
@@ -77,7 +77,10 @@ async def _request_tokens(session: ClientSession, form: dict[str, str], *, reque
     url = URL(AUTH_URL) / OAUTH_PATH.removeprefix("/")
     try:
         response = await session.post(
-            url, data={"client_id": CLIENT_ID, "redirect_uri": REDIRECT_URI, **form}, timeout=ClientTimeout(total=request_timeout)
+            url,
+            headers={"User-Agent": USER_AGENT},
+            data={"client_id": CLIENT_ID, "redirect_uri": REDIRECT_URI, **form},
+            timeout=ClientTimeout(total=request_timeout),
         )
         body = await response.text()
     except TimeoutError as err:

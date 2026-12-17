@@ -9,7 +9,7 @@ from aiohttp import ClientError, ClientSession, ClientTimeout
 
 from aiojumbo import queries
 from aiojumbo.auth import async_refresh_tokens
-from aiojumbo.const import CLIENT_NAME, CLIENT_VERSION, GRAPHQL_URL, ORDER_CHANNEL, TOKEN_EXPIRY_MARGIN
+from aiojumbo.const import CLIENT_NAME, CLIENT_VERSION, GRAPHQL_URL, ORDER_CHANNEL, TOKEN_EXPIRY_MARGIN, USER_AGENT
 from aiojumbo.exceptions import JumboAuthenticationError, JumboBasketError, JumboConnectionError, JumboResponseError, JumboTimeoutError
 from aiojumbo.models import Basket, BasketType, Product, SearchResult, Tokens
 
@@ -67,7 +67,7 @@ class Jumbo:
     async def _graphql(self, domain: str, operation: str, query: str, variables: dict[str, Any], *, authenticated: bool) -> dict[str, Any]:
         """Run a GraphQL operation and return its data."""
         source = f"{CLIENT_NAME}-{domain}"
-        headers = {"apollographql-client-name": source, "apollographql-client-version": CLIENT_VERSION, "x-source": source}
+        headers = {"User-Agent": USER_AGENT, "apollographql-client-name": source, "apollographql-client-version": CLIENT_VERSION, "x-source": source}
         if authenticated:
             headers["Authorization"] = f"Bearer {await self._access_token()}"
 
