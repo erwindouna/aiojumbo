@@ -162,9 +162,13 @@ class FulfilmentData(DataClassORJSONMixin):
 
 @dataclass(kw_only=True)
 class OrderSubstitution(DataClassORJSONMixin):
-    """Replacement of a product that was not available."""
+    """Replacement of a product that was not available.
 
-    substituted_by: str | None = field(default=None, metadata=field_options(alias="substitutedBy"))
+    On the line of the product that was not available, `substituted_by` holds the SKUs
+    that replace it; on the line of a replacement, `substitute_for` holds the SKU it replaces.
+    """
+
+    substituted_by: list[str] | None = field(default=None, metadata=field_options(alias="substitutedBy"))
     substitute_for: str | None = field(default=None, metadata=field_options(alias="substituteFor"))
 
 
