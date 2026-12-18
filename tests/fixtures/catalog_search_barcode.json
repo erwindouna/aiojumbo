@@ -1,0 +1,119 @@
+{
+  "data": {
+    "searchProducts": {
+      "start": 0,
+      "count": 1,
+      "sortOptions": [
+        {
+          "text": "Populariteit",
+          "friendlyUrl": "?searchType=keyword&searchTerms=8711715880154&sort=rankA+desc",
+          "selected": false
+        },
+        {
+          "text": "Prijs (laag-hoog)",
+          "friendlyUrl": "?searchType=keyword&searchTerms=8711715880154&sort=price+asc",
+          "selected": false
+        },
+        {
+          "text": "Prijs (hoog-laag)",
+          "friendlyUrl": "?searchType=keyword&searchTerms=8711715880154&sort=price+desc",
+          "selected": false
+        },
+        {
+          "text": "Prijs per eenheid (laag-hoog)",
+          "friendlyUrl": "?searchType=keyword&searchTerms=8711715880154&sort=pricePerWeightMeasure+asc",
+          "selected": false
+        }
+      ],
+      "facets": [
+        {
+          "key": "category",
+          "displayName": "Categorieën",
+          "multiSelect": false,
+          "values": [
+            {
+              "id": "SG8",
+              "name": "Zuivel, boter en eieren",
+              "count": 2,
+              "friendlyUrl": "zuivel,-boter-en-eieren/?searchType=keyword&searchTerms=8711715880154",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "key": "Merken",
+          "displayName": "Merken",
+          "multiSelect": true,
+          "values": [
+            {
+              "id": "Jumbo",
+              "name": "Jumbo",
+              "count": 1,
+              "friendlyUrl": "jumbo/?searchType=keyword&searchTerms=8711715880154",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "key": "Aanbiedingen",
+          "displayName": "Aanbiedingen",
+          "multiSelect": true,
+          "values": [
+            {
+              "id": "Alle aanbiedingen",
+              "name": "Alle aanbiedingen",
+              "count": 0,
+              "friendlyUrl": "alle-aanbiedingen/?searchType=keyword&searchTerms=8711715880154",
+              "selected": false
+            },
+            {
+              "id": "Korting op je bezorging",
+              "name": "Korting op je bezorging",
+              "count": 0,
+              "friendlyUrl": "?searchType=keyword&searchTerms=8711715880154&filters=Aanbiedingen:Korting op je bezorging",
+              "selected": false
+            }
+          ]
+        }
+      ],
+      "products": [
+        {
+          "sku": "305425PAK",
+          "title": "Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L",
+          "brand": "Jumbo",
+          "ean": "8711715880154",
+          "subtitle": "6 x 1 L",
+          "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/10082023_1691676462617_1691676504930_8711715880154_1.png",
+          "link": "/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK",
+          "inAssortment": true,
+          "rootCategory": "Zuivel, boter en eieren",
+          "assortmentEligibility": {
+            "orderable": true,
+            "orderabilityStatus": "ORDERABLE"
+          },
+          "availability": {
+            "availability": "AVAILABLE",
+            "isAvailable": true,
+            "label": null,
+            "reason": null
+          },
+          "price": {
+            "price": 485,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 81,
+              "unit": "l"
+            }
+          },
+          "quantityDetails": {
+            "minAmount": 1.0,
+            "maxAmount": 99.0,
+            "stepAmount": 1.0,
+            "defaultAmount": 1.0
+          },
+          "promotions": []
+        }
+      ]
+    }
+  }
+}

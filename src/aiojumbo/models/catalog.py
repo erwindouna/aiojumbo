@@ -45,7 +45,6 @@ class NutriScore(DataClassORJSONMixin):
 class ProductDetail(Product):
     """A product with its descriptive details."""
 
-    ean: str | None = None
     canonical_url: str | None = field(default=None, metadata=field_options(alias="canonicalUrl"))
     description: str | None = None
     ingredients: list[str] | None = None

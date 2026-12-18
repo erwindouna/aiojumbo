@@ -108,6 +108,7 @@ class Product(DataClassORJSONMixin):
     sku: str
     title: str
     brand: str | None = None
+    ean: str | None = None
     subtitle: str | None = None
     image: str | None = None
     link: str | None = None

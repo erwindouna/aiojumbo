@@ -113,6 +113,24 @@ async with Jumbo(tokens) as jumbo:
 
 `get_products` returns the `root_category` (the department, such as "Zuivel, boter en eieren") and the full category path in `categories` of each product, for example to sort a shopping list by department. `basket_lines()` turns the ingredients of a recipe into basket lines the way the app does; ingredients without an orderable product are left out. `promotions` of a product hold the promotion labels (`text`, such as "1+1 gratis"), its start and end and the maximum quantity; `price.promo_price` is only set for a promotion with a fixed lower price. `get_product_alternatives` returns what Jumbo suggests instead of a product, and `swap_basket_line` replaces the product of a basket line by one of them. The scripts in [examples](examples) log in once and then show or change the basket from the command line.
 
+### Stores and barcodes
+
+```python
+from datetime import date
+
+async with Jumbo() as jumbo:
+    stores = await jumbo.search_stores(52.0907, 5.1214, distance=5)
+    store = await jumbo.get_store(stores.stores[0].store_id)
+    if store is not None:
+        today = store.for_date(date.today())
+        print(store.name, "closed" if today.closed else f"{today.opens_at:%H:%M}-{today.closes_at:%H:%M}", today.reason or "")
+    product = await jumbo.get_product_by_barcode("8711715880154")
+```
+
+Stores work without a login. `search_stores` returns the supermarkets near a location, nearest first, with their `distance` in kilometres; pass `location_types` for pick-up points. `get_store_by_slug` takes the page of a store on jumbo.com. `for_date` gives the opening hours of a day as local times (Europe/Amsterdam), including holiday hours: `special` and `reason` (such as "Kerstavond") are set when they differ from the regular hours, and `is_open_at` tells whether the store is open at a moment. With a login, `get_favorite_store_id` returns the id of the favourite store, when Jumbo has it.
+
+`get_product_by_barcode` finds a product by its EAN-13, EAN-8, UPC-A or GTIN-14 barcode, the way the scanner in the app does; check `orderable` before adding it to the basket.
+
 ## Contributing
 
 This is an active open-source project. We are always open to people who want to

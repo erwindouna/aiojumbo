@@ -21,6 +21,7 @@ PRODUCT_CARD_FIELDS = f"""
     sku
     title
     brand
+    ean
     subtitle: packSizeDisplay
     image
     link

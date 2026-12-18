@@ -16,6 +16,16 @@ query CustomerDetails($customerId: ID!) {
 }
 """
 
+FAVORITE_STORE_ID = """
+query CustomerFavoriteStore($customerId: ID!) {
+  customer(id: $customerId) {
+    customerPreference {
+      store { acquiringStore { sapId } }
+    }
+  }
+}
+"""
+
 GET_PROFILE = """
 query GetProfile {
   getProfile {

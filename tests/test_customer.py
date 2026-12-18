@@ -29,6 +29,14 @@ def _capture(requests: list[dict[str, Any]], fixture: str) -> Any:
     return handler
 
 
+def _capture_text(requests: list[dict[str, Any]], text: str) -> Any:
+    async def handler(request: Request) -> Response:
+        requests.append({"headers": dict(request.headers), "body": await request.json()})
+        return _json(text)
+
+    return handler
+
+
 @pytest.mark.parametrize(
     ("method", "fixture", "domain", "operation", "variables"),
     [
@@ -104,7 +112,29 @@ async def test_no_promotions(aresponses: ResponsesMockServer, tokens: Tokens) ->
         assert await client.get_promotions() == []
 
 
-@pytest.mark.parametrize("method", ["get_customer", "get_profile", "get_promotions"])
+@pytest.mark.parametrize(
+    ("response", "store_id"),
+    [
+        pytest.param('{"customerPreference": {"store": {"acquiringStore": {"sapId": "4735"}}}}', "4735", id="known"),
+        pytest.param('{"customerPreference": {"store": {"acquiringStore": {"sapId": ""}}}}', None, id="empty"),
+        pytest.param('{"customerPreference": {"store": {"acquiringStore": null}}}', None, id="no_store"),
+        pytest.param('{"customerPreference": null}', None, id="no_preference"),
+        pytest.param("null", None, id="no_customer"),
+    ],
+)
+async def test_get_favorite_store_id(aresponses: ResponsesMockServer, tokens: Tokens, response: str, store_id: str | None) -> None:
+    """Test reading the store id of the favourite store."""
+    requests: list[dict[str, Any]] = []
+    aresponses.add(HOST, PATH, "POST", _capture_text(requests, f'{{"data": {{"customer": {response}}}}}'))
+    async with ClientSession() as session, CustomerMixin(tokens, session=session) as client:
+        assert await client.get_favorite_store_id() == store_id
+
+    assert requests[0]["body"]["operationName"] == "CustomerFavoriteStore"
+    assert requests[0]["body"]["variables"] == {"customerId": "12345"}
+    assert requests[0]["headers"]["Authorization"] == "Bearer access"
+
+
+@pytest.mark.parametrize("method", ["get_customer", "get_favorite_store_id", "get_profile", "get_promotions"])
 async def test_not_logged_in(method: str) -> None:
     """Test the customer needs a login."""
     async with CustomerMixin() as client:
