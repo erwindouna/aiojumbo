@@ -1,0 +1,50 @@
+{
+  "data": {
+    "searchRecipes": {
+      "count": 79,
+      "start": 0,
+      "items": [
+        {
+          "id": "1001020",
+          "title": "No-bake lasagne",
+          "time": 25,
+          "fullImageUrl": "https://recipe-service.prod.cloud.jumbo.com/recipes/1001020/No-bake-lasagne_1001020-0_560x560",
+          "link": "/recepten/no-bake-lasagne-1001020",
+          "author": {
+            "name": "wat eten we"
+          },
+          "rating": {
+            "count": 56,
+            "value": 3
+          },
+          "cookingTip": " Serveer met brood.\n<br><strong>Tip!</strong> Voor een frisse touch rasp wat citroenschil over de lasagne.",
+          "course": "hoofdgerecht",
+          "dishType": "ovenschotel",
+          "calories": 0,
+          "numberOfPersons": 4,
+          "numberOfIngredients": 10
+        },
+        {
+          "id": "506082",
+          "title": "Lasagne met courgette en ricotta",
+          "time": 50,
+          "fullImageUrl": "https://static-images.jumbo.com/product_images/Recipe_506082-01_560x560_2.jpg",
+          "link": "/recepten/lasagne-met-courgette-en-ricotta-506082",
+          "author": {
+            "name": "magazine"
+          },
+          "rating": {
+            "count": 8,
+            "value": 4
+          },
+          "cookingTip": "",
+          "course": "hoofdgerecht",
+          "dishType": "vegetarisch",
+          "calories": 464,
+          "numberOfPersons": 4,
+          "numberOfIngredients": 8
+        }
+      ]
+    }
+  }
+}

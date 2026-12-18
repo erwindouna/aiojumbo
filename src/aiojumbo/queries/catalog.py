@@ -2,6 +2,23 @@
 
 _PRICE_FIELDS = "price { price promoPrice pricePerUnit { price unit } }"
 _QUANTITY_FIELDS = "quantityDetails { minAmount maxAmount stepAmount defaultAmount }"
+_CATEGORY_FIELDS = "rootCategory categories { id name path }"
+
+# Product fields of a product card, as the app shows them in search results, alternatives and recipes
+PRODUCT_CARD_FIELDS = f"""
+    sku
+    title
+    brand
+    subtitle: packSizeDisplay
+    image
+    link
+    inAssortment
+    rootCategory
+    assortmentEligibility {{ orderable orderabilityStatus }}
+    availability {{ availability isAvailable label reason }}
+    {_PRICE_FIELDS}
+    {_QUANTITY_FIELDS}
+"""
 
 PRODUCTS = f"""
 query Products($skus: [String!]!) {{
@@ -15,6 +32,18 @@ query Products($skus: [String!]!) {{
     availability {{ availability isAvailable reason }}
     {_PRICE_FIELDS}
     {_QUANTITY_FIELDS}
+    {_CATEGORY_FIELDS}
+  }}
+}}
+"""
+
+PRODUCT_ALTERNATIVES = f"""
+query GetProductAlternatives($sku: String!) {{
+  product(sku: $sku) {{
+    alternatives {{
+      {PRODUCT_CARD_FIELDS}
+      categories {{ id name path }}
+    }}
   }}
 }}
 """
@@ -29,8 +58,7 @@ query productDetail($sku: String!) {{
     image
     link
     ean
-    rootCategory
-    categories {{ id name path }}
+    {_CATEGORY_FIELDS}
     canonicalUrl
     description
     ingredients
@@ -73,17 +101,7 @@ query SearchProducts($input: ProductSearchInput!) {{
       values {{ id name count friendlyUrl selected }}
     }}
     products {{
-      sku
-      title
-      brand
-      subtitle: packSizeDisplay
-      image
-      link
-      inAssortment
-      assortmentEligibility {{ orderable orderabilityStatus }}
-      availability {{ availability isAvailable label reason }}
-      {_PRICE_FIELDS}
-      {_QUANTITY_FIELDS}
+      {PRODUCT_CARD_FIELDS}
     }}
   }}
 }}

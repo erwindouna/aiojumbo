@@ -21,6 +21,16 @@ class CatalogMixin(JumboClient):
         data = await self._graphql("product", "productDetail", queries.PRODUCT_DETAIL, {"sku": sku}, authenticated=False)
         return ProductDetail.from_dict(data["product"]) if data["product"] else None
 
+    async def get_product_alternatives(self, sku: str) -> list[Product]:
+        """Return the products Jumbo suggests instead of a product, for example when it is not available.
+
+        Returns an empty list for an unknown SKU.
+        """
+        data = await self._graphql("product", "GetProductAlternatives", queries.PRODUCT_ALTERNATIVES, {"sku": sku}, authenticated=False)
+        if data["product"] is None:
+            return []
+        return [Product.from_dict(product) for product in data["product"]["alternatives"] or []]
+
     async def get_search_suggestions(self, terms: str) -> SearchSuggestions:
         """Return suggested search terms and brands for the start of a search term."""
         data = await self._graphql(

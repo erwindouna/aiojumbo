@@ -27,15 +27,6 @@ class ProductSort(StrEnum):
 
 
 @dataclass(kw_only=True)
-class ProductCategory(DataClassORJSONMixin):
-    """A category a product is in."""
-
-    id: str | None = None
-    name: str | None = None
-    path: str | None = None
-
-
-@dataclass(kw_only=True)
 class ProductAllergens(DataClassORJSONMixin):
     """Allergens of a product."""
 
@@ -55,8 +46,6 @@ class ProductDetail(Product):
     """A product with its descriptive details."""
 
     ean: str | None = None
-    root_category: str | None = field(default=None, metadata=field_options(alias="rootCategory"))
-    categories: list[ProductCategory] | None = None
     canonical_url: str | None = field(default=None, metadata=field_options(alias="canonicalUrl"))
     description: str | None = None
     ingredients: list[str] | None = None

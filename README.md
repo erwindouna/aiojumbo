@@ -22,8 +22,9 @@ An asynchronous Python client for the API behind the [Jumbo](https://www.jumbo.c
 
 | Area | Examples |
 | --- | --- |
-| Products | search with paging, sorting and facets, lookup by SKU or barcode (EAN), product details, search suggestions; no login needed |
-| Basket | read the basket with totals and minimum order value, add one or several products at once, change quantities, remove products, empty the basket |
+| Products | search with paging, sorting and facets, lookup by SKU or barcode (EAN), product details, alternatives for a product, category (department) of a product, search suggestions; no login needed |
+| Recipes | search recipes, a recipe for a number of portions with its ingredients and the products linked to them; no login needed |
+| Basket | read the basket with totals and minimum order value, add one or several products at once, change quantities, swap a product for another one, remove products, empty the basket |
 | Lists | your product lists, previously bought products and a search within them, the in-store shopping list |
 | Orders | open and past orders, delivery time, store receipts, available and reserved delivery periods |
 | Checkout | address, delivery or pickup, store, delivery period, voucher codes, place an order |
@@ -97,7 +98,20 @@ if __name__ == "__main__":
     asyncio.run(main())
 ```
 
-Prices are in cents. `Jumbo()` without tokens can only search products. The scripts in [examples](examples) log in once and then show or change the basket from the command line.
+Prices are in cents. `Jumbo()` without tokens can only search products and recipes.
+
+### Recipes and departments
+
+```python
+async with Jumbo(tokens) as jumbo:
+    recipe = await jumbo.get_recipe("506082", portions=2)
+    if recipe is not None:
+        await jumbo.add_basket_lines(recipe.basket_lines())
+    products = await jumbo.get_products(["305425PAK", "82080NET"])
+    by_department = sorted(products, key=lambda product: product.root_category or "")
+```
+
+`get_products` returns the `root_category` (the department, such as "Zuivel, boter en eieren") and the full category path in `categories` of each product, for example to sort a shopping list by department. `basket_lines()` turns the ingredients of a recipe into basket lines the way the app does; ingredients without an orderable product are left out. `get_product_alternatives` returns what Jumbo suggests instead of a product, and `swap_basket_line` replaces the product of a basket line by one of them. The scripts in [examples](examples) log in once and then show or change the basket from the command line.
 
 ## Contributing
 

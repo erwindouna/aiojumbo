@@ -1,4 +1,110 @@
 # serializer version: 1
+# name: test_catalog[alternatives]
+  list([
+    dict({
+      'assortment_eligibility': dict({
+        'orderability_status': 'ORDERABLE',
+        'orderable': True,
+      }),
+      'availability': dict({
+        'availability': 'AVAILABLE',
+        'is_available': True,
+        'label': None,
+        'reason': None,
+      }),
+      'brand': 'Merkloos',
+      'categories': list([
+        dict({
+          'id': 'SG8',
+          'name': 'Zuivel, boter en eieren',
+          'path': '/producten/zuivel,-boter-en-eieren/',
+        }),
+        dict({
+          'id': 'SG8HG1_1',
+          'name': 'Verse melk',
+          'path': '/producten/zuivel,-boter-en-eieren/verse-melk/',
+        }),
+        dict({
+          'id': '1460967906576',
+          'name': 'Halfvolle melk',
+          'path': '/producten/zuivel,-boter-en-eieren/verse-melk/halfvolle-melk/',
+        }),
+      ]),
+      'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058724578_1789058732239_8717228611773_596.png',
+      'in_assortment': True,
+      'link': '/producten/halfvolle-melk-1-l-751918PAK',
+      'price': dict({
+        'price': 75,
+        'price_per_unit': dict({
+          'price': 75,
+          'unit': 'l',
+        }),
+        'promo_price': None,
+      }),
+      'quantity_details': dict({
+        'default_amount': 1.0,
+        'max_amount': 99.0,
+        'min_amount': 1.0,
+        'step_amount': 1.0,
+      }),
+      'root_category': 'Zuivel, boter en eieren',
+      'sku': '751918PAK',
+      'subtitle': '1 L',
+      'title': 'Halfvolle Melk 1 L',
+    }),
+    dict({
+      'assortment_eligibility': dict({
+        'orderability_status': 'ORDERABLE',
+        'orderable': True,
+      }),
+      'availability': dict({
+        'availability': 'AVAILABLE',
+        'is_available': True,
+        'label': None,
+        'reason': None,
+      }),
+      'brand': 'Jumbo',
+      'categories': list([
+        dict({
+          'id': 'SG8',
+          'name': 'Zuivel, boter en eieren',
+          'path': '/producten/zuivel,-boter-en-eieren/',
+        }),
+        dict({
+          'id': 'SG8HG1_1',
+          'name': 'Verse melk',
+          'path': '/producten/zuivel,-boter-en-eieren/verse-melk/',
+        }),
+        dict({
+          'id': '1460967906576',
+          'name': 'Halfvolle melk',
+          'path': '/producten/zuivel,-boter-en-eieren/verse-melk/halfvolle-melk/',
+        }),
+      ]),
+      'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/31032026_1774978373001_1774978383147_8717228611483_596.png',
+      'in_assortment': True,
+      'link': '/producten/jumbo-halfvolle-melk-1,5-l-753536PAK',
+      'price': dict({
+        'price': 179,
+        'price_per_unit': dict({
+          'price': 119,
+          'unit': 'l',
+        }),
+        'promo_price': None,
+      }),
+      'quantity_details': dict({
+        'default_amount': 1.0,
+        'max_amount': 99.0,
+        'min_amount': 1.0,
+        'step_amount': 1.0,
+      }),
+      'root_category': 'Zuivel, boter en eieren',
+      'sku': '753536PAK',
+      'subtitle': '1.5 L',
+      'title': 'Jumbo Halfvolle Melk 1,5 L',
+    }),
+  ])
+# ---
 # name: test_catalog[product]
   dict({
     'alcohol_by_volume': None,
@@ -84,6 +190,23 @@
         'reason': None,
       }),
       'brand': None,
+      'categories': list([
+        dict({
+          'id': 'SG8',
+          'name': 'Zuivel, boter en eieren',
+          'path': '/producten/zuivel,-boter-en-eieren/',
+        }),
+        dict({
+          'id': 'SG8HG7_1',
+          'name': 'Houdbare melk en chocolademelk',
+          'path': '/producten/zuivel,-boter-en-eieren/houdbare-melk-en-chocolademelk/',
+        }),
+        dict({
+          'id': '1461066920499',
+          'name': 'Halfvolle melk',
+          'path': '/producten/zuivel,-boter-en-eieren/houdbare-melk-en-chocolademelk/halfvolle-melk/',
+        }),
+      ]),
       'image': 'https://example.com/305425PAK.png',
       'in_assortment': None,
       'link': '/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK',
@@ -101,6 +224,7 @@
         'min_amount': 1.0,
         'step_amount': 1.0,
       }),
+      'root_category': 'Zuivel, boter en eieren',
       'sku': '305425PAK',
       'subtitle': '6 x 1 L',
       'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
@@ -139,6 +263,7 @@
           'reason': None,
         }),
         'brand': 'Jumbo',
+        'categories': None,
         'image': None,
         'in_assortment': True,
         'link': '/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK',
@@ -156,6 +281,7 @@
           'min_amount': 1.0,
           'step_amount': 1.0,
         }),
+        'root_category': 'Zuivel, boter en eieren',
         'sku': '305425PAK',
         'subtitle': '6 x 1 L',
         'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
@@ -208,6 +334,7 @@
           'reason': None,
         }),
         'brand': 'Jumbo',
+        'categories': None,
         'image': None,
         'in_assortment': True,
         'link': '/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK',
@@ -225,6 +352,7 @@
           'min_amount': 1.0,
           'step_amount': 1.0,
         }),
+        'root_category': 'Zuivel, boter en eieren',
         'sku': '305425PAK',
         'subtitle': '6 x 1 L',
         'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',

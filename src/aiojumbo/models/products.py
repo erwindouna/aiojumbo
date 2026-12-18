@@ -52,6 +52,15 @@ class QuantityDetails(DataClassORJSONMixin):
 
 
 @dataclass(kw_only=True)
+class ProductCategory(DataClassORJSONMixin):
+    """A category a product is in."""
+
+    id: str | None = None
+    name: str | None = None
+    path: str | None = None
+
+
+@dataclass(kw_only=True)
 class Product(DataClassORJSONMixin):
     """A product."""
 
@@ -66,6 +75,8 @@ class Product(DataClassORJSONMixin):
     availability: Availability | None = None
     price: Price | None = None
     quantity_details: QuantityDetails | None = field(default=None, metadata=field_options(alias="quantityDetails"))
+    root_category: str | None = field(default=None, metadata=field_options(alias="rootCategory"))
+    categories: list[ProductCategory] | None = None
 
     @property
     def orderable(self) -> bool:

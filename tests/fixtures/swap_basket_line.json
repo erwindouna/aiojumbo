@@ -1,0 +1,88 @@
+{
+  "data": {
+    "swapBasketLine": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "type": "ECOMMERCE",
+      "totalProductCount": 3,
+      "lines": [
+        {
+          "id": "line-1",
+          "sku": "751918PAK",
+          "quantity": 1,
+          "details": {
+            "sku": "751918PAK",
+            "title": "Halfvolle Melk 1 L",
+            "brand": "Merkloos",
+            "subtitle": "1 L",
+            "image": null,
+            "link": "/producten/halfvolle-melk-1-l-751918PAK",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 75,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 75,
+                "unit": "l"
+              }
+            },
+            "quantityDetails": {
+              "maxAmount": 99.0,
+              "minAmount": 1.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        }
+      ],
+      "calculation": {
+        "totals": {
+          "itemTotal": {
+            "amount": "9.70",
+            "currency": "EUR"
+          },
+          "totalToPay": {
+            "amount": "9.70",
+            "currency": "EUR"
+          },
+          "discounts": {
+            "totalDiscounts": {
+              "amount": "0.00",
+              "currency": "EUR"
+            }
+          },
+          "deposit": {
+            "totalDeposit": {
+              "amount": "0.00",
+              "currency": "EUR"
+            }
+          }
+        },
+        "checkoutMinimumOrderValue": {
+          "homeDelivery": {
+            "isReached": false,
+            "minimumOrderValue": {
+              "amount": "50.00",
+              "currency": "EUR"
+            }
+          },
+          "collection": {
+            "isReached": false,
+            "minimumOrderValue": {
+              "amount": "35.00",
+              "currency": "EUR"
+            }
+          }
+        }
+      }
+    }
+  }
+}

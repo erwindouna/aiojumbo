@@ -110,6 +110,14 @@ async def test_get_basket(aresponses: ResponsesMockServer, jumbo_client: Jumbo, 
             {"ids": ["line-1"], "type": "ECOMMERCE"},
             id="remove",
         ),
+        pytest.param(
+            "swap_basket_line",
+            ("line-1", "751918PAK"),
+            "swap_basket_line.json",
+            "SwapBasketItem",
+            {"lineId": "line-1", "newItem": {"sku": "751918PAK", "quantity": 1}, "type": "ECOMMERCE"},
+            id="swap",
+        ),
     ],
 )
 async def test_basket_mutations(
@@ -174,6 +182,7 @@ async def test_set_basket_quantity_nothing_to_remove(aresponses: ResponsesMockSe
     [
         pytest.param("get_basket", (), "activeBasket", id="get"),
         pytest.param("add_to_basket", (SKU,), "addBasketLines", id="add"),
+        pytest.param("swap_basket_line", ("line-1", SKU), "swapBasketLine", id="swap"),
     ],
 )
 async def test_basket_error(aresponses: ResponsesMockServer, jumbo_client: Jumbo, method: str, args: tuple[Any, ...], field: str) -> None:

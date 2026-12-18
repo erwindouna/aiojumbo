@@ -1,0 +1,110 @@
+{
+  "data": {
+    "product": {
+      "alternatives": [
+        {
+          "sku": "751918PAK",
+          "title": "Halfvolle Melk 1 L",
+          "brand": "Merkloos",
+          "subtitle": "1 L",
+          "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058724578_1789058732239_8717228611773_596.png",
+          "link": "/producten/halfvolle-melk-1-l-751918PAK",
+          "inAssortment": true,
+          "rootCategory": "Zuivel, boter en eieren",
+          "assortmentEligibility": {
+            "orderable": true,
+            "orderabilityStatus": "ORDERABLE"
+          },
+          "availability": {
+            "availability": "AVAILABLE",
+            "isAvailable": true,
+            "label": null,
+            "reason": null
+          },
+          "price": {
+            "price": 75,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 75,
+              "unit": "l"
+            }
+          },
+          "quantityDetails": {
+            "minAmount": 1.0,
+            "maxAmount": 99.0,
+            "stepAmount": 1.0,
+            "defaultAmount": 1.0
+          },
+          "categories": [
+            {
+              "id": "SG8",
+              "name": "Zuivel, boter en eieren",
+              "path": "/producten/zuivel,-boter-en-eieren/"
+            },
+            {
+              "id": "SG8HG1_1",
+              "name": "Verse melk",
+              "path": "/producten/zuivel,-boter-en-eieren/verse-melk/"
+            },
+            {
+              "id": "1460967906576",
+              "name": "Halfvolle melk",
+              "path": "/producten/zuivel,-boter-en-eieren/verse-melk/halfvolle-melk/"
+            }
+          ]
+        },
+        {
+          "sku": "753536PAK",
+          "title": "Jumbo Halfvolle Melk 1,5 L",
+          "brand": "Jumbo",
+          "subtitle": "1.5 L",
+          "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/31032026_1774978373001_1774978383147_8717228611483_596.png",
+          "link": "/producten/jumbo-halfvolle-melk-1,5-l-753536PAK",
+          "inAssortment": true,
+          "rootCategory": "Zuivel, boter en eieren",
+          "assortmentEligibility": {
+            "orderable": true,
+            "orderabilityStatus": "ORDERABLE"
+          },
+          "availability": {
+            "availability": "AVAILABLE",
+            "isAvailable": true,
+            "label": null,
+            "reason": null
+          },
+          "price": {
+            "price": 179,
+            "promoPrice": null,
+            "pricePerUnit": {
+              "price": 119,
+              "unit": "l"
+            }
+          },
+          "quantityDetails": {
+            "minAmount": 1.0,
+            "maxAmount": 99.0,
+            "stepAmount": 1.0,
+            "defaultAmount": 1.0
+          },
+          "categories": [
+            {
+              "id": "SG8",
+              "name": "Zuivel, boter en eieren",
+              "path": "/producten/zuivel,-boter-en-eieren/"
+            },
+            {
+              "id": "SG8HG1_1",
+              "name": "Verse melk",
+              "path": "/producten/zuivel,-boter-en-eieren/verse-melk/"
+            },
+            {
+              "id": "1460967906576",
+              "name": "Halfvolle melk",
+              "path": "/producten/zuivel,-boter-en-eieren/verse-melk/halfvolle-melk/"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

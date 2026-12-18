@@ -1,0 +1,849 @@
+# serializer version: 1
+# name: test_recipes[recipe]
+  dict({
+    'author': dict({
+      'name': 'magazine',
+    }),
+    'calories': 464,
+    'cooking_time': 50,
+    'cooking_tip': '',
+    'course': 'hoofdgerecht',
+    'description': 'Met deze overheerlijke lasagne met courgette en ricotta waan je jezelf zo in de Italiaanse keuken. Dunne plakjes courgette, heerlijke ricotta en smaakvolle tomatensaus, gegarneerd met cheddar, maken deze lasagne perfect voor elk diner. Geschikt voor 4 personen.',
+    'dish_type': 'vegetarisch',
+    'id': '506082',
+    'image': 'https://static-images.jumbo.com/product_images/Recipe_506082-01_560x560_2.jpg',
+    'ingredients': list([
+      dict({
+        'amount': '2 tenen',
+        'name': 'knoflook',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/82080NET-1692280619842.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-knoflook-100-g-82080NET',
+          'price': dict({
+            'price': 119,
+            'price_per_unit': dict({
+              'price': 1190,
+              'unit': 'kg',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Aardappelen, groente en fruit',
+          'sku': '82080NET',
+          'subtitle': None,
+          'title': 'Jumbo Knoflook 100 g',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '1 el',
+        'name': 'milde olijfolie',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/09082023_1691589353956_1691589363813_8718452541157_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-olijfolie-mild-1-l-418264FLS',
+          'price': dict({
+            'price': 799,
+            'price_per_unit': dict({
+              'price': 799,
+              'unit': 'l',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Conserven, soepen, sauzen, oliën',
+          'sku': '418264FLS',
+          'subtitle': '1 L',
+          'title': 'Jumbo Olijfolie Mild 1 L',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '250 g',
+        'name': 'passata',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/17022026_1771338830912_1771338836267_8718452504435_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-tomaten-gezeefd-passata-500-g-723887PAK',
+          'price': dict({
+            'price': 58,
+            'price_per_unit': dict({
+              'price': 116,
+              'unit': 'kg',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Wereldkeukens, kruiden, pasta en rijst',
+          'sku': '723887PAK',
+          'subtitle': '500 g',
+          'title': 'Jumbo Tomaten Gezeefd Passata 500 g',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '1',
+        'name': 'courgettes',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/12122024_1734014722570_1734014725364_25003017_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-courgette-302245STK',
+          'price': dict({
+            'price': 79,
+            'price_per_unit': dict({
+              'price': 79,
+              'unit': 'pieces',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Aardappelen, groente en fruit',
+          'sku': '302245STK',
+          'subtitle': None,
+          'title': 'Jumbo Courgette',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '36 g',
+        'name': 'cheddar (stukje)',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/17102025_1760704398069_1760704405592_8718452967728_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-cheddar-red-kaas-50-ca-125-g-711295STK',
+          'price': dict({
+            'price': 200,
+            'price_per_unit': dict({
+              'price': 1600,
+              'unit': 'kg',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Vleeswaren, kaas en tapas',
+          'sku': '711295STK',
+          'subtitle': '0.129 kg',
+          'title': 'Jumbo Cheddar Red Kaas 50+ ca. 125 g',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '125 g',
+        'name': 'Ricotta',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058483953_1789058492234_8718452797745_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-ricotta-fris-mild-250-g-630264BKR',
+          'price': dict({
+            'price': 199,
+            'price_per_unit': dict({
+              'price': 796,
+              'unit': 'kg',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Vleeswaren, kaas en tapas',
+          'sku': '630264BKR',
+          'subtitle': '250 g',
+          'title': 'Jumbo Ricotta Fris & Mild 250 g ',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '125 g',
+        'name': 'verse lasagnebladen',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': "Jumbo's",
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058662397_1789058665052_8718452916566_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-s-verse-eierpasta-lasagnebladen-250-g-223009ZK',
+          'price': dict({
+            'price': 249,
+            'price_per_unit': dict({
+              'price': 996,
+              'unit': 'kg',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Wereldkeukens, kruiden, pasta en rijst',
+          'sku': '223009ZK',
+          'subtitle': '250 g',
+          'title': "Jumbo's Verse Eierpasta Lasagnebladen 250 g",
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '0.5',
+        'name': 'ovenschaal (20 x 30 cm)',
+        'product': None,
+        'product_quantity': None,
+      }),
+    ]),
+    'instructions': list([
+      'Verwarm de oven voor tot 200 °C. Vet de ovenschaal in.',
+      'Snijd de knoflook fijn. Verhit de olie in een grote koekenpan of hapjespan en fruit op laag vuur de knoflook 2 min. Voeg de passata toe en verwarm 3 min. Zet het vuur uit.',
+      'Maak linten van de courgette met een dunschiller. Rasp de cheddar en meng met de ricotta.',
+      'Verdeel 2 el tomatensaus over de bodem van de schaal. Verdeel er 3 lasagnebladen over. Verdeel er 1/5 van de tomatensaus, 1/5 deel van de courgetteplakjes en 1/5 van de ricotta over. Herhaal tot alles op is.',
+      'Bak in 30 min. gaar in de oven.',
+    ]),
+    'kitchen_utensils': list([
+      dict({
+        'name': 'ovenschaal (20 x 30 cm)',
+      }),
+    ]),
+    'labels': list([
+      dict({
+        'label': 'pasta',
+        'relative_url': '/recepten/pasta',
+      }),
+      dict({
+        'label': 'courgette',
+        'relative_url': '/recepten/groente/courgette',
+      }),
+      dict({
+        'label': 'ricotta',
+        'relative_url': '/recepten/pasta/lasagne/ricotta',
+      }),
+    ]),
+    'link': '/recepten/lasagne-met-courgette-en-ricotta-506082',
+    'number_of_ingredients': None,
+    'number_of_persons': 2,
+    'nutritions': list([
+      dict({
+        'name': 'Energie',
+        'quantity': 464.0,
+        'unit': 'kcal',
+      }),
+      dict({
+        'name': 'Koolhydraten',
+        'quantity': 49.0,
+        'unit': 'g',
+      }),
+      dict({
+        'name': 'Eiwitten',
+        'quantity': 20.0,
+        'unit': 'g',
+      }),
+      dict({
+        'name': 'Vet',
+        'quantity': 20.0,
+        'unit': 'g',
+      }),
+    ]),
+    'rating': dict({
+      'count': 8,
+      'value': 4.0,
+    }),
+    'title': 'Lasagne met courgette en ricotta',
+  })
+# ---
+# name: test_recipes[recipe_portions]
+  dict({
+    'author': dict({
+      'name': 'magazine',
+    }),
+    'calories': 464,
+    'cooking_time': 50,
+    'cooking_tip': '',
+    'course': 'hoofdgerecht',
+    'description': 'Met deze overheerlijke lasagne met courgette en ricotta waan je jezelf zo in de Italiaanse keuken. Dunne plakjes courgette, heerlijke ricotta en smaakvolle tomatensaus, gegarneerd met cheddar, maken deze lasagne perfect voor elk diner. Geschikt voor 4 personen.',
+    'dish_type': 'vegetarisch',
+    'id': '506082',
+    'image': 'https://static-images.jumbo.com/product_images/Recipe_506082-01_560x560_2.jpg',
+    'ingredients': list([
+      dict({
+        'amount': '2 tenen',
+        'name': 'knoflook',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/82080NET-1692280619842.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-knoflook-100-g-82080NET',
+          'price': dict({
+            'price': 119,
+            'price_per_unit': dict({
+              'price': 1190,
+              'unit': 'kg',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Aardappelen, groente en fruit',
+          'sku': '82080NET',
+          'subtitle': None,
+          'title': 'Jumbo Knoflook 100 g',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '1 el',
+        'name': 'milde olijfolie',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/09082023_1691589353956_1691589363813_8718452541157_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-olijfolie-mild-1-l-418264FLS',
+          'price': dict({
+            'price': 799,
+            'price_per_unit': dict({
+              'price': 799,
+              'unit': 'l',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Conserven, soepen, sauzen, oliën',
+          'sku': '418264FLS',
+          'subtitle': '1 L',
+          'title': 'Jumbo Olijfolie Mild 1 L',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '250 g',
+        'name': 'passata',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/17022026_1771338830912_1771338836267_8718452504435_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-tomaten-gezeefd-passata-500-g-723887PAK',
+          'price': dict({
+            'price': 58,
+            'price_per_unit': dict({
+              'price': 116,
+              'unit': 'kg',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Wereldkeukens, kruiden, pasta en rijst',
+          'sku': '723887PAK',
+          'subtitle': '500 g',
+          'title': 'Jumbo Tomaten Gezeefd Passata 500 g',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '1',
+        'name': 'courgettes',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/12122024_1734014722570_1734014725364_25003017_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-courgette-302245STK',
+          'price': dict({
+            'price': 79,
+            'price_per_unit': dict({
+              'price': 79,
+              'unit': 'pieces',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Aardappelen, groente en fruit',
+          'sku': '302245STK',
+          'subtitle': None,
+          'title': 'Jumbo Courgette',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '36 g',
+        'name': 'cheddar (stukje)',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/17102025_1760704398069_1760704405592_8718452967728_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-cheddar-red-kaas-50-ca-125-g-711295STK',
+          'price': dict({
+            'price': 200,
+            'price_per_unit': dict({
+              'price': 1600,
+              'unit': 'kg',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Vleeswaren, kaas en tapas',
+          'sku': '711295STK',
+          'subtitle': '0.129 kg',
+          'title': 'Jumbo Cheddar Red Kaas 50+ ca. 125 g',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '125 g',
+        'name': 'Ricotta',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': 'Jumbo',
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058483953_1789058492234_8718452797745_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-ricotta-fris-mild-250-g-630264BKR',
+          'price': dict({
+            'price': 199,
+            'price_per_unit': dict({
+              'price': 796,
+              'unit': 'kg',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Vleeswaren, kaas en tapas',
+          'sku': '630264BKR',
+          'subtitle': '250 g',
+          'title': 'Jumbo Ricotta Fris & Mild 250 g ',
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '125 g',
+        'name': 'verse lasagnebladen',
+        'product': dict({
+          'assortment_eligibility': dict({
+            'orderability_status': 'ORDERABLE',
+            'orderable': True,
+          }),
+          'availability': dict({
+            'availability': 'AVAILABLE',
+            'is_available': True,
+            'label': None,
+            'reason': None,
+          }),
+          'brand': "Jumbo's",
+          'categories': None,
+          'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058662397_1789058665052_8718452916566_1.png',
+          'in_assortment': True,
+          'link': '/producten/jumbo-s-verse-eierpasta-lasagnebladen-250-g-223009ZK',
+          'price': dict({
+            'price': 249,
+            'price_per_unit': dict({
+              'price': 996,
+              'unit': 'kg',
+            }),
+            'promo_price': None,
+          }),
+          'quantity_details': dict({
+            'default_amount': 1.0,
+            'max_amount': 99.0,
+            'min_amount': 1.0,
+            'step_amount': 1.0,
+          }),
+          'root_category': 'Wereldkeukens, kruiden, pasta en rijst',
+          'sku': '223009ZK',
+          'subtitle': '250 g',
+          'title': "Jumbo's Verse Eierpasta Lasagnebladen 250 g",
+        }),
+        'product_quantity': dict({
+          'amount': 1,
+        }),
+      }),
+      dict({
+        'amount': '0.5',
+        'name': 'ovenschaal (20 x 30 cm)',
+        'product': None,
+        'product_quantity': None,
+      }),
+    ]),
+    'instructions': list([
+      'Verwarm de oven voor tot 200 °C. Vet de ovenschaal in.',
+      'Snijd de knoflook fijn. Verhit de olie in een grote koekenpan of hapjespan en fruit op laag vuur de knoflook 2 min. Voeg de passata toe en verwarm 3 min. Zet het vuur uit.',
+      'Maak linten van de courgette met een dunschiller. Rasp de cheddar en meng met de ricotta.',
+      'Verdeel 2 el tomatensaus over de bodem van de schaal. Verdeel er 3 lasagnebladen over. Verdeel er 1/5 van de tomatensaus, 1/5 deel van de courgetteplakjes en 1/5 van de ricotta over. Herhaal tot alles op is.',
+      'Bak in 30 min. gaar in de oven.',
+    ]),
+    'kitchen_utensils': list([
+      dict({
+        'name': 'ovenschaal (20 x 30 cm)',
+      }),
+    ]),
+    'labels': list([
+      dict({
+        'label': 'pasta',
+        'relative_url': '/recepten/pasta',
+      }),
+      dict({
+        'label': 'courgette',
+        'relative_url': '/recepten/groente/courgette',
+      }),
+      dict({
+        'label': 'ricotta',
+        'relative_url': '/recepten/pasta/lasagne/ricotta',
+      }),
+    ]),
+    'link': '/recepten/lasagne-met-courgette-en-ricotta-506082',
+    'number_of_ingredients': None,
+    'number_of_persons': 2,
+    'nutritions': list([
+      dict({
+        'name': 'Energie',
+        'quantity': 464.0,
+        'unit': 'kcal',
+      }),
+      dict({
+        'name': 'Koolhydraten',
+        'quantity': 49.0,
+        'unit': 'g',
+      }),
+      dict({
+        'name': 'Eiwitten',
+        'quantity': 20.0,
+        'unit': 'g',
+      }),
+      dict({
+        'name': 'Vet',
+        'quantity': 20.0,
+        'unit': 'g',
+      }),
+    ]),
+    'rating': dict({
+      'count': 8,
+      'value': 4.0,
+    }),
+    'title': 'Lasagne met courgette en ricotta',
+  })
+# ---
+# name: test_recipes[search]
+  dict({
+    'count': 79,
+    'recipes': list([
+      dict({
+        'author': dict({
+          'name': 'wat eten we',
+        }),
+        'calories': 0,
+        'cooking_time': 25,
+        'cooking_tip': '''
+           Serveer met brood.
+          <br><strong>Tip!</strong> Voor een frisse touch rasp wat citroenschil over de lasagne.
+        ''',
+        'course': 'hoofdgerecht',
+        'dish_type': 'ovenschotel',
+        'id': '1001020',
+        'image': 'https://recipe-service.prod.cloud.jumbo.com/recipes/1001020/No-bake-lasagne_1001020-0_560x560',
+        'link': '/recepten/no-bake-lasagne-1001020',
+        'number_of_ingredients': 10,
+        'number_of_persons': 4,
+        'rating': dict({
+          'count': 56,
+          'value': 3.0,
+        }),
+        'title': 'No-bake lasagne',
+      }),
+      dict({
+        'author': dict({
+          'name': 'magazine',
+        }),
+        'calories': 464,
+        'cooking_time': 50,
+        'cooking_tip': '',
+        'course': 'hoofdgerecht',
+        'dish_type': 'vegetarisch',
+        'id': '506082',
+        'image': 'https://static-images.jumbo.com/product_images/Recipe_506082-01_560x560_2.jpg',
+        'link': '/recepten/lasagne-met-courgette-en-ricotta-506082',
+        'number_of_ingredients': 8,
+        'number_of_persons': 4,
+        'rating': dict({
+          'count': 8,
+          'value': 4.0,
+        }),
+        'title': 'Lasagne met courgette en ricotta',
+      }),
+    ]),
+    'start': 0,
+  })
+# ---
+# name: test_recipes[search_page]
+  dict({
+    'count': 79,
+    'recipes': list([
+      dict({
+        'author': dict({
+          'name': 'wat eten we',
+        }),
+        'calories': 0,
+        'cooking_time': 25,
+        'cooking_tip': '''
+           Serveer met brood.
+          <br><strong>Tip!</strong> Voor een frisse touch rasp wat citroenschil over de lasagne.
+        ''',
+        'course': 'hoofdgerecht',
+        'dish_type': 'ovenschotel',
+        'id': '1001020',
+        'image': 'https://recipe-service.prod.cloud.jumbo.com/recipes/1001020/No-bake-lasagne_1001020-0_560x560',
+        'link': '/recepten/no-bake-lasagne-1001020',
+        'number_of_ingredients': 10,
+        'number_of_persons': 4,
+        'rating': dict({
+          'count': 56,
+          'value': 3.0,
+        }),
+        'title': 'No-bake lasagne',
+      }),
+      dict({
+        'author': dict({
+          'name': 'magazine',
+        }),
+        'calories': 464,
+        'cooking_time': 50,
+        'cooking_tip': '',
+        'course': 'hoofdgerecht',
+        'dish_type': 'vegetarisch',
+        'id': '506082',
+        'image': 'https://static-images.jumbo.com/product_images/Recipe_506082-01_560x560_2.jpg',
+        'link': '/recepten/lasagne-met-courgette-en-ricotta-506082',
+        'number_of_ingredients': 8,
+        'number_of_persons': 4,
+        'rating': dict({
+          'count': 8,
+          'value': 4.0,
+        }),
+        'title': 'Lasagne met courgette en ricotta',
+      }),
+    ]),
+    'start': 0,
+  })
+# ---
