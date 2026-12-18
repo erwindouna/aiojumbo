@@ -66,7 +66,25 @@ class CatalogMixin(JumboClient):
         data = await self._graphql("search", "SearchProducts", queries.SEARCH_PRODUCTS, {"input": search_input}, authenticated=False)
         return ProductSearch.from_dict(data["searchProducts"])
 
+    async def get_product_by_barcode(self, barcode: str) -> Product | None:
+        """Return the product with a barcode (EAN-13, EAN-8, UPC-A or GTIN-14), or None when Jumbo does not sell it.
+
+        Like the scanner of the app this searches with the barcode as keyword, which only finds exact barcodes. The product may not be
+        orderable; check `orderable` before adding it to the basket.
+        """
+        ean = "".join(barcode.split())
+        if not ean.isdigit():
+            msg = f"Not a barcode: {barcode}"
+            raise ValueError(msg)
+        # Jumbo knows EAN-13 and EAN-8; UPC-A is an EAN-13 with a leading zero and GTIN-14 adds one more
+        if len(ean) == 12:
+            ean = f"0{ean}"
+        elif len(ean) == 14 and ean.startswith("0"):
+            ean = ean[1:]
+        products = (await self.search(ean)).products
+        return next((product for product in products if product.ean == ean), products[0] if products else None)
+
     async def find_product(self, terms: str) -> Product | None:
-        """Return the first product for a keyword or barcode (EAN) that can be ordered."""
+        """Return the first product for a keyword that can be ordered; use `get_product_by_barcode` for a barcode."""
         result = await self.search(terms)
         return next((product for product in result.products if product.orderable), None)

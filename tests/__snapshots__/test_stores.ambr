@@ -1,0 +1,499 @@
+# serializer version: 1
+# name: test_stores[search]
+  dict({
+    'page': 0,
+    'stores': list([
+      dict({
+        'commerce': dict({
+          'collection': dict({
+            'available': False,
+          }),
+          'home_delivery': dict({
+            'available': True,
+          }),
+          'in_store': dict({
+            'available': True,
+          }),
+        }),
+        'complex_number': '32285',
+        'contact': None,
+        'distance': 0.43,
+        'facilities': dict({
+          'cooking_studio': False,
+          'dry_cleaning': False,
+          'flowers': True,
+          'kitchen': False,
+          'liquor_service': False,
+          'location_type': <StoreLocationType.SUPERMARKET: 'SUPERMARKET'>,
+          'parking': 'NO_INFO',
+          'pharmacy': False,
+          'photo_service': False,
+          'pick_up_type': 'NONE',
+          'post_office': False,
+          'self_checkout': False,
+          'self_scan': True,
+          'wifi': True,
+        }),
+        'location': dict({
+          'address': dict({
+            'addition': None,
+            'city': 'UTRECHT',
+            'house_number': '6',
+            'postal_code': '3511LC',
+            'street': 'Rijnkade',
+          }),
+          'latitude': 52.089467,
+          'longitude': 5.115441,
+        }),
+        'name': 'Jumbo Utrecht Rijnkade',
+        'opening_hours': dict({
+          'exceptions': list([
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 20, 20, 0, tzinfo=datetime.timezone.utc),
+              'reason': 'Aanloop feestdagen',
+              'starts_on': datetime.datetime(2026, 12, 20, 9, 0, tzinfo=datetime.timezone.utc),
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 24, 18, 0, tzinfo=datetime.timezone.utc),
+              'reason': 'Kerstavond',
+              'starts_on': datetime.datetime(2026, 12, 24, 7, 0, tzinfo=datetime.timezone.utc),
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 24, 23, 1, tzinfo=datetime.timezone.utc),
+              'reason': '1e Kerstdag',
+              'starts_on': None,
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 26, 20, 0, tzinfo=datetime.timezone.utc),
+              'reason': '2e Kerstdag',
+              'starts_on': datetime.datetime(2026, 12, 26, 9, 0, tzinfo=datetime.timezone.utc),
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 27, 20, 0, tzinfo=datetime.timezone.utc),
+              'reason': 'Aanloop feestdagen',
+              'starts_on': datetime.datetime(2026, 12, 27, 9, 0, tzinfo=datetime.timezone.utc),
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 31, 18, 0, tzinfo=datetime.timezone.utc),
+              'reason': 'Oudjaarsdag',
+              'starts_on': datetime.datetime(2026, 12, 31, 7, 0, tzinfo=datetime.timezone.utc),
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 31, 23, 1, tzinfo=datetime.timezone.utc),
+              'reason': 'Nieuwjaarsdag',
+              'starts_on': None,
+            }),
+            dict({
+              'ends_on': datetime.datetime(2027, 1, 3, 20, 0, tzinfo=datetime.timezone.utc),
+              'reason': 'Feestdagen',
+              'starts_on': datetime.datetime(2027, 1, 3, 9, 0, tzinfo=datetime.timezone.utc),
+            }),
+          ]),
+          'friday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+          'monday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+          'saturday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+          'sunday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '09:00:00.000Z',
+          }),
+          'thursday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+          'tuesday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+          'wednesday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+        }),
+        'store_id': '4735',
+        'website_url': 'https://www.jumbo.com/winkel/utrecht/jumbo-utrecht-rijnkade',
+      }),
+    ]),
+    'total_count': 26,
+    'total_pages': 9,
+  })
+# ---
+# name: test_stores[search_page]
+  dict({
+    'page': 0,
+    'stores': list([
+      dict({
+        'commerce': dict({
+          'collection': dict({
+            'available': False,
+          }),
+          'home_delivery': dict({
+            'available': True,
+          }),
+          'in_store': dict({
+            'available': True,
+          }),
+        }),
+        'complex_number': '32285',
+        'contact': None,
+        'distance': 0.43,
+        'facilities': dict({
+          'cooking_studio': False,
+          'dry_cleaning': False,
+          'flowers': True,
+          'kitchen': False,
+          'liquor_service': False,
+          'location_type': <StoreLocationType.SUPERMARKET: 'SUPERMARKET'>,
+          'parking': 'NO_INFO',
+          'pharmacy': False,
+          'photo_service': False,
+          'pick_up_type': 'NONE',
+          'post_office': False,
+          'self_checkout': False,
+          'self_scan': True,
+          'wifi': True,
+        }),
+        'location': dict({
+          'address': dict({
+            'addition': None,
+            'city': 'UTRECHT',
+            'house_number': '6',
+            'postal_code': '3511LC',
+            'street': 'Rijnkade',
+          }),
+          'latitude': 52.089467,
+          'longitude': 5.115441,
+        }),
+        'name': 'Jumbo Utrecht Rijnkade',
+        'opening_hours': dict({
+          'exceptions': list([
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 20, 20, 0, tzinfo=datetime.timezone.utc),
+              'reason': 'Aanloop feestdagen',
+              'starts_on': datetime.datetime(2026, 12, 20, 9, 0, tzinfo=datetime.timezone.utc),
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 24, 18, 0, tzinfo=datetime.timezone.utc),
+              'reason': 'Kerstavond',
+              'starts_on': datetime.datetime(2026, 12, 24, 7, 0, tzinfo=datetime.timezone.utc),
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 24, 23, 1, tzinfo=datetime.timezone.utc),
+              'reason': '1e Kerstdag',
+              'starts_on': None,
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 26, 20, 0, tzinfo=datetime.timezone.utc),
+              'reason': '2e Kerstdag',
+              'starts_on': datetime.datetime(2026, 12, 26, 9, 0, tzinfo=datetime.timezone.utc),
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 27, 20, 0, tzinfo=datetime.timezone.utc),
+              'reason': 'Aanloop feestdagen',
+              'starts_on': datetime.datetime(2026, 12, 27, 9, 0, tzinfo=datetime.timezone.utc),
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 31, 18, 0, tzinfo=datetime.timezone.utc),
+              'reason': 'Oudjaarsdag',
+              'starts_on': datetime.datetime(2026, 12, 31, 7, 0, tzinfo=datetime.timezone.utc),
+            }),
+            dict({
+              'ends_on': datetime.datetime(2026, 12, 31, 23, 1, tzinfo=datetime.timezone.utc),
+              'reason': 'Nieuwjaarsdag',
+              'starts_on': None,
+            }),
+            dict({
+              'ends_on': datetime.datetime(2027, 1, 3, 20, 0, tzinfo=datetime.timezone.utc),
+              'reason': 'Feestdagen',
+              'starts_on': datetime.datetime(2027, 1, 3, 9, 0, tzinfo=datetime.timezone.utc),
+            }),
+          ]),
+          'friday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+          'monday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+          'saturday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+          'sunday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '09:00:00.000Z',
+          }),
+          'thursday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+          'tuesday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+          'wednesday': dict({
+            'closes_at': '20:00:00.000Z',
+            'opens_at': '07:00:00.000Z',
+          }),
+        }),
+        'store_id': '4735',
+        'website_url': 'https://www.jumbo.com/winkel/utrecht/jumbo-utrecht-rijnkade',
+      }),
+    ]),
+    'total_count': 26,
+    'total_pages': 9,
+  })
+# ---
+# name: test_stores[slug]
+  dict({
+    'commerce': dict({
+      'collection': dict({
+        'available': False,
+      }),
+      'home_delivery': dict({
+        'available': True,
+      }),
+      'in_store': dict({
+        'available': True,
+      }),
+    }),
+    'complex_number': '32285',
+    'contact': dict({
+      'phone_number': '0302027460',
+    }),
+    'distance': None,
+    'facilities': dict({
+      'cooking_studio': False,
+      'dry_cleaning': False,
+      'flowers': True,
+      'kitchen': False,
+      'liquor_service': False,
+      'location_type': <StoreLocationType.SUPERMARKET: 'SUPERMARKET'>,
+      'parking': 'NO_INFO',
+      'pharmacy': False,
+      'photo_service': False,
+      'pick_up_type': 'NONE',
+      'post_office': False,
+      'self_checkout': False,
+      'self_scan': True,
+      'wifi': True,
+    }),
+    'location': dict({
+      'address': dict({
+        'addition': None,
+        'city': 'UTRECHT',
+        'house_number': '6',
+        'postal_code': '3511LC',
+        'street': 'Rijnkade',
+      }),
+      'latitude': 52.089467,
+      'longitude': 5.115441,
+    }),
+    'name': 'Jumbo Utrecht Rijnkade',
+    'opening_hours': dict({
+      'exceptions': list([
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 20, 20, 0, tzinfo=datetime.timezone.utc),
+          'reason': 'Aanloop feestdagen',
+          'starts_on': datetime.datetime(2026, 12, 20, 9, 0, tzinfo=datetime.timezone.utc),
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 24, 18, 0, tzinfo=datetime.timezone.utc),
+          'reason': 'Kerstavond',
+          'starts_on': datetime.datetime(2026, 12, 24, 7, 0, tzinfo=datetime.timezone.utc),
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 24, 23, 1, tzinfo=datetime.timezone.utc),
+          'reason': '1e Kerstdag',
+          'starts_on': None,
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 26, 20, 0, tzinfo=datetime.timezone.utc),
+          'reason': '2e Kerstdag',
+          'starts_on': datetime.datetime(2026, 12, 26, 9, 0, tzinfo=datetime.timezone.utc),
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 27, 20, 0, tzinfo=datetime.timezone.utc),
+          'reason': 'Aanloop feestdagen',
+          'starts_on': datetime.datetime(2026, 12, 27, 9, 0, tzinfo=datetime.timezone.utc),
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 31, 18, 0, tzinfo=datetime.timezone.utc),
+          'reason': 'Oudjaarsdag',
+          'starts_on': datetime.datetime(2026, 12, 31, 7, 0, tzinfo=datetime.timezone.utc),
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 31, 23, 1, tzinfo=datetime.timezone.utc),
+          'reason': 'Nieuwjaarsdag',
+          'starts_on': None,
+        }),
+        dict({
+          'ends_on': datetime.datetime(2027, 1, 3, 20, 0, tzinfo=datetime.timezone.utc),
+          'reason': 'Feestdagen',
+          'starts_on': datetime.datetime(2027, 1, 3, 9, 0, tzinfo=datetime.timezone.utc),
+        }),
+      ]),
+      'friday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+      'monday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+      'saturday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+      'sunday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '09:00:00.000Z',
+      }),
+      'thursday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+      'tuesday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+      'wednesday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+    }),
+    'store_id': '4735',
+    'website_url': 'https://www.jumbo.com/winkel/utrecht/jumbo-utrecht-rijnkade',
+  })
+# ---
+# name: test_stores[store]
+  dict({
+    'commerce': dict({
+      'collection': dict({
+        'available': False,
+      }),
+      'home_delivery': dict({
+        'available': True,
+      }),
+      'in_store': dict({
+        'available': True,
+      }),
+    }),
+    'complex_number': '32285',
+    'contact': dict({
+      'phone_number': '0302027460',
+    }),
+    'distance': None,
+    'facilities': dict({
+      'cooking_studio': False,
+      'dry_cleaning': False,
+      'flowers': True,
+      'kitchen': False,
+      'liquor_service': False,
+      'location_type': <StoreLocationType.SUPERMARKET: 'SUPERMARKET'>,
+      'parking': 'NO_INFO',
+      'pharmacy': False,
+      'photo_service': False,
+      'pick_up_type': 'NONE',
+      'post_office': False,
+      'self_checkout': False,
+      'self_scan': True,
+      'wifi': True,
+    }),
+    'location': dict({
+      'address': dict({
+        'addition': None,
+        'city': 'UTRECHT',
+        'house_number': '6',
+        'postal_code': '3511LC',
+        'street': 'Rijnkade',
+      }),
+      'latitude': 52.089467,
+      'longitude': 5.115441,
+    }),
+    'name': 'Jumbo Utrecht Rijnkade',
+    'opening_hours': dict({
+      'exceptions': list([
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 20, 20, 0, tzinfo=datetime.timezone.utc),
+          'reason': 'Aanloop feestdagen',
+          'starts_on': datetime.datetime(2026, 12, 20, 9, 0, tzinfo=datetime.timezone.utc),
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 24, 18, 0, tzinfo=datetime.timezone.utc),
+          'reason': 'Kerstavond',
+          'starts_on': datetime.datetime(2026, 12, 24, 7, 0, tzinfo=datetime.timezone.utc),
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 24, 23, 1, tzinfo=datetime.timezone.utc),
+          'reason': '1e Kerstdag',
+          'starts_on': None,
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 26, 20, 0, tzinfo=datetime.timezone.utc),
+          'reason': '2e Kerstdag',
+          'starts_on': datetime.datetime(2026, 12, 26, 9, 0, tzinfo=datetime.timezone.utc),
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 27, 20, 0, tzinfo=datetime.timezone.utc),
+          'reason': 'Aanloop feestdagen',
+          'starts_on': datetime.datetime(2026, 12, 27, 9, 0, tzinfo=datetime.timezone.utc),
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 31, 18, 0, tzinfo=datetime.timezone.utc),
+          'reason': 'Oudjaarsdag',
+          'starts_on': datetime.datetime(2026, 12, 31, 7, 0, tzinfo=datetime.timezone.utc),
+        }),
+        dict({
+          'ends_on': datetime.datetime(2026, 12, 31, 23, 1, tzinfo=datetime.timezone.utc),
+          'reason': 'Nieuwjaarsdag',
+          'starts_on': None,
+        }),
+        dict({
+          'ends_on': datetime.datetime(2027, 1, 3, 20, 0, tzinfo=datetime.timezone.utc),
+          'reason': 'Feestdagen',
+          'starts_on': datetime.datetime(2027, 1, 3, 9, 0, tzinfo=datetime.timezone.utc),
+        }),
+      ]),
+      'friday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+      'monday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+      'saturday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+      'sunday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '09:00:00.000Z',
+      }),
+      'thursday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+      'tuesday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+      'wednesday': dict({
+        'closes_at': '20:00:00.000Z',
+        'opens_at': '07:00:00.000Z',
+      }),
+    }),
+    'store_id': '4735',
+    'website_url': 'https://www.jumbo.com/winkel/utrecht/jumbo-utrecht-rijnkade',
+  })
+# ---

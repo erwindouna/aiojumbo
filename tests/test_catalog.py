@@ -1,5 +1,6 @@
 """Tests for the product catalog."""
 
+import json
 from typing import Any
 
 import pytest
@@ -145,3 +146,52 @@ async def test_get_products_promotions(aresponses: ResponsesMockServer, snapshot
 
     assert products == snapshot
     assert [product.promotions[0].text for product in products] == ["50% korting", "2 voor 2,99"]
+
+
+@pytest.mark.parametrize(
+    ("barcode", "terms"),
+    [
+        pytest.param("8711715880154", "8711715880154", id="ean13"),
+        pytest.param(" 8711715880154\n", "8711715880154", id="whitespace"),
+        pytest.param("08711715880154", "8711715880154", id="gtin14"),
+        pytest.param("711715880154", "0711715880154", id="upca"),
+        pytest.param("80730477", "80730477", id="ean8"),
+    ],
+)
+async def test_get_product_by_barcode(aresponses: ResponsesMockServer, barcode: str, terms: str) -> None:
+    """Test a barcode is searched as keyword, the way the scanner of the app does."""
+    requests: list[dict[str, Any]] = []
+    aresponses.add(HOST, PATH, "POST", _capture(requests, "catalog_search_barcode.json"))
+    async with CatalogMixin() as client:
+        product = await client.get_product_by_barcode(barcode)
+
+    assert product is not None
+    assert product.sku == SKU
+    assert product.ean == "8711715880154"
+    assert requests[0]["body"]["variables"] == {"input": {"searchType": "keyword", "searchTerms": terms, "offSet": 0}}
+
+
+@pytest.mark.parametrize(
+    ("products", "sku"),
+    [
+        pytest.param([], None, id="unknown"),
+        pytest.param(
+            [{"sku": "1PAK", "title": "Eerste", "ean": "1"}, {"sku": "2PAK", "title": "Tweede", "ean": "8711715880154"}], "2PAK", id="match"
+        ),
+        pytest.param([{"sku": "1PAK", "title": "Eerste", "ean": None}], "1PAK", id="first"),
+    ],
+)
+async def test_get_product_by_barcode_results(aresponses: ResponsesMockServer, products: list[dict[str, Any]], sku: str | None) -> None:
+    """Test the product with the barcode is preferred over the first search result."""
+    aresponses.add(HOST, PATH, "POST", _json(json.dumps({"data": {"searchProducts": {"count": len(products), "products": products}}})))
+    async with CatalogMixin() as client:
+        product = await client.get_product_by_barcode("8711715880154")
+
+    assert (product.sku if product else None) == sku
+
+
+async def test_get_product_by_barcode_invalid() -> None:
+    """Test text that is not a barcode is refused before calling Jumbo."""
+    async with CatalogMixin() as client:
+        with pytest.raises(ValueError, match="Not a barcode"):
+            await client.get_product_by_barcode("melk")

@@ -1,0 +1,122 @@
+{
+  "data": {
+    "storeV2": {
+      "storeId": "4735",
+      "complexNumber": "32285",
+      "name": "Jumbo Utrecht Rijnkade",
+      "websiteURL": "https://www.jumbo.com/winkel/utrecht/jumbo-utrecht-rijnkade",
+      "openingHours": {
+        "monday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "tuesday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "wednesday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "thursday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "friday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "saturday": {
+          "opensAt": "07:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "sunday": {
+          "opensAt": "09:00:00.000Z",
+          "closesAt": "20:00:00.000Z"
+        },
+        "exceptions": [
+          {
+            "startsOn": "2026-12-20T09:00:00Z",
+            "endsOn": "2026-12-20T20:00:00Z",
+            "reason": "Aanloop feestdagen"
+          },
+          {
+            "startsOn": "2026-12-24T07:00:00Z",
+            "endsOn": "2026-12-24T18:00:00Z",
+            "reason": "Kerstavond"
+          },
+          {
+            "startsOn": null,
+            "endsOn": "2026-12-24T23:01:00Z",
+            "reason": "1e Kerstdag"
+          },
+          {
+            "startsOn": "2026-12-26T09:00:00Z",
+            "endsOn": "2026-12-26T20:00:00Z",
+            "reason": "2e Kerstdag"
+          },
+          {
+            "startsOn": "2026-12-27T09:00:00Z",
+            "endsOn": "2026-12-27T20:00:00Z",
+            "reason": "Aanloop feestdagen"
+          },
+          {
+            "startsOn": "2026-12-31T07:00:00Z",
+            "endsOn": "2026-12-31T18:00:00Z",
+            "reason": "Oudjaarsdag"
+          },
+          {
+            "startsOn": null,
+            "endsOn": "2026-12-31T23:01:00Z",
+            "reason": "Nieuwjaarsdag"
+          },
+          {
+            "startsOn": "2027-01-03T09:00:00Z",
+            "endsOn": "2027-01-03T20:00:00Z",
+            "reason": "Feestdagen"
+          }
+        ]
+      },
+      "location": {
+        "address": {
+          "street": "Rijnkade",
+          "houseNumber": "6",
+          "postalCode": "3511LC",
+          "city": "UTRECHT"
+        },
+        "latitude": 52.089467,
+        "longitude": 5.115441
+      },
+      "facilities": {
+        "locationType": "SUPERMARKET",
+        "cookingStudio": false,
+        "dryCleaning": false,
+        "flowers": true,
+        "kitchen": false,
+        "liquorService": false,
+        "parking": "NO_INFO",
+        "pharmacy": false,
+        "photoService": false,
+        "pickUpType": "NONE",
+        "postOffice": false,
+        "selfCheckout": false,
+        "selfScan": true,
+        "wifi": true
+      },
+      "commerce": {
+        "inStore": {
+          "available": true
+        },
+        "homeDelivery": {
+          "available": true
+        },
+        "collection": {
+          "available": false
+        }
+      },
+      "contact": {
+        "phoneNumber": "0302027460"
+      }
+    }
+  }
+}
