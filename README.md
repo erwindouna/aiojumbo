@@ -13,7 +13,6 @@
 
 [![Build Status][build-shield]][build-url]
 [![Typing Status][typing-shield]][typing-url]
-[![Code Coverage][codecov-shield]][codecov-url]
 
 Asynchronous Python client for the Jumbo supermarket.
 
@@ -190,8 +189,6 @@ SOFTWARE.
 
 [build-shield]: https://github.com/erwindouna/aiojumbo/actions/workflows/tests.yaml/badge.svg
 [build-url]: https://github.com/erwindouna/aiojumbo/actions/workflows/tests.yaml
-[codecov-shield]: https://codecov.io/gh/erwindouna/aiojumbo/branch/main/graph/badge.svg?token=TOKEN
-[codecov-url]: https://codecov.io/gh/erwindouna/aiojumbo
 [commits-shield]: https://img.shields.io/github/commit-activity/y/erwindouna/aiojumbo.svg
 [commits-url]: https://github.com/erwindouna/aiojumbo/commits/main
 [devcontainer-shield]: https://img.shields.io/static/v1?label=Dev%20Containers&message=Open&color=blue&logo=visualstudiocode
