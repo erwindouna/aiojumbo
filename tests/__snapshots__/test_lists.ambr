@@ -38,6 +38,8 @@
             }),
             'promo_price': None,
           }),
+          'promotions': list([
+          ]),
           'quantity_details': dict({
             'default_amount': 1.0,
             'max_amount': 99.0,
@@ -82,6 +84,8 @@
             }),
             'promo_price': None,
           }),
+          'promotions': list([
+          ]),
           'quantity_details': dict({
             'default_amount': 1.0,
             'max_amount': 99.0,
@@ -162,6 +166,8 @@
           }),
           'promo_price': None,
         }),
+        'promotions': list([
+        ]),
         'quantity_details': dict({
           'default_amount': 1.0,
           'max_amount': 99.0,
@@ -197,6 +203,8 @@
           }),
           'promo_price': None,
         }),
+        'promotions': list([
+        ]),
         'quantity_details': dict({
           'default_amount': 1.0,
           'max_amount': 99.0,
@@ -262,6 +270,8 @@
             }),
             'promo_price': None,
           }),
+          'promotions': list([
+          ]),
           'quantity_details': dict({
             'default_amount': 1.0,
             'max_amount': 99.0,
@@ -306,6 +316,8 @@
             }),
             'promo_price': None,
           }),
+          'promotions': list([
+          ]),
           'quantity_details': dict({
             'default_amount': 1.0,
             'max_amount': 99.0,
@@ -381,6 +393,8 @@
             }),
             'promo_price': None,
           }),
+          'promotions': list([
+          ]),
           'quantity_details': dict({
             'default_amount': 1.0,
             'max_amount': 99.0,
@@ -425,6 +439,8 @@
             }),
             'promo_price': None,
           }),
+          'promotions': list([
+          ]),
           'quantity_details': dict({
             'default_amount': 1.0,
             'max_amount': 99.0,
@@ -482,6 +498,8 @@
                 'in_assortment': None,
                 'link': None,
                 'price': None,
+                'promotions': list([
+                ]),
                 'quantity_details': None,
                 'root_category': None,
                 'sku': '305425PAK',
@@ -503,6 +521,8 @@
                 'in_assortment': None,
                 'link': None,
                 'price': None,
+                'promotions': list([
+                ]),
                 'quantity_details': None,
                 'root_category': None,
                 'sku': '498518PAK',
@@ -567,6 +587,8 @@
                 'in_assortment': None,
                 'link': None,
                 'price': None,
+                'promotions': list([
+                ]),
                 'quantity_details': None,
                 'root_category': None,
                 'sku': '305425PAK',
@@ -665,6 +687,8 @@
           }),
           'promo_price': None,
         }),
+        'promotions': list([
+        ]),
         'quantity_details': dict({
           'default_amount': 1.0,
           'max_amount': 99.0,
@@ -710,6 +734,8 @@
           }),
           'promo_price': None,
         }),
+        'promotions': list([
+        ]),
         'quantity_details': dict({
           'default_amount': 1.0,
           'max_amount': 99.0,

@@ -131,6 +131,8 @@ from .models.products import (
     PricePerUnit,
     Product,
     ProductCategory,
+    ProductPromotion,
+    PromotionTag,
     QuantityDetails,
 )
 from .models.recipes import (
@@ -233,10 +235,12 @@ __all__ = [
     "ProductListPage",
     "ProductListQuantity",
     "ProductListSort",
+    "ProductPromotion",
     "ProductSearch",
     "ProductSort",
     "Profile",
     "ProfileName",
+    "PromotionTag",
     "PushNotificationPreferences",
     "QuantityDetails",
     "Receipt",

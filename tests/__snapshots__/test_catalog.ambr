@@ -41,6 +41,8 @@
         }),
         'promo_price': None,
       }),
+      'promotions': list([
+      ]),
       'quantity_details': dict({
         'default_amount': 1.0,
         'max_amount': 99.0,
@@ -92,6 +94,8 @@
         }),
         'promo_price': None,
       }),
+      'promotions': list([
+      ]),
       'quantity_details': dict({
         'default_amount': 1.0,
         'max_amount': 99.0,
@@ -161,6 +165,8 @@
       }),
       'promo_price': None,
     }),
+    'promotions': list([
+    ]),
     'quantity_details': dict({
       'default_amount': 1.0,
       'max_amount': 99.0,
@@ -218,6 +224,8 @@
         }),
         'promo_price': None,
       }),
+      'promotions': list([
+      ]),
       'quantity_details': dict({
         'default_amount': 1.0,
         'max_amount': 99.0,
@@ -275,6 +283,8 @@
           }),
           'promo_price': None,
         }),
+        'promotions': list([
+        ]),
         'quantity_details': dict({
           'default_amount': 1.0,
           'max_amount': 99.0,
@@ -346,6 +356,8 @@
           }),
           'promo_price': None,
         }),
+        'promotions': list([
+        ]),
         'quantity_details': dict({
           'default_amount': 1.0,
           'max_amount': 99.0,
@@ -393,4 +405,148 @@
       }),
     ]),
   })
+# ---
+# name: test_get_products_promotions
+  list([
+    dict({
+      'assortment_eligibility': dict({
+        'orderability_status': None,
+        'orderable': True,
+      }),
+      'availability': dict({
+        'availability': 'AVAILABLE',
+        'is_available': True,
+        'label': None,
+        'reason': None,
+      }),
+      'brand': None,
+      'categories': list([
+        dict({
+          'id': 'SG11',
+          'name': 'Bier en wijn',
+          'path': '/producten/bier-en-wijn/',
+        }),
+        dict({
+          'id': 'SG11HG2_9',
+          'name': 'Alcoholvrij bier',
+          'path': '/producten/bier-en-wijn/alcoholvrij-bier/',
+        }),
+        dict({
+          'id': '005235',
+          'name': 'Pils 0.0',
+          'path': '/producten/bier-en-wijn/alcoholvrij-bier/pils-00/',
+        }),
+      ]),
+      'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/8725000654269_1791189742363_08725000654269_H1N1.png',
+      'in_assortment': None,
+      'link': '/producten/hertog-jan-alcoholvrij-bier-fles-6-x-30-cl-361024PAK',
+      'price': dict({
+        'price': 529,
+        'price_per_unit': dict({
+          'price': 147,
+          'unit': 'l',
+        }),
+        'promo_price': 264,
+      }),
+      'promotions': list([
+        dict({
+          'duration_text': 'ma 14 t/m zo 20 dec',
+          'end': datetime.datetime(2026, 12, 20, 23, 59, 59, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))),
+          'group': 'Week',
+          'id': '3023490',
+          'image': 'https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_16.png',
+          'is_kies_and_mix': False,
+          'max_promotion_quantity': 10,
+          'start': datetime.datetime(2026, 12, 14, 0, 1, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))),
+          'tags': list([
+            dict({
+              'inverse': False,
+              'text': '50% korting',
+            }),
+          ]),
+          'url': '/aanbiedingen/alcoholvrije-bieren-van-hertog-jan-corona-leffe-of-tripel-karmeliet/3023490',
+        }),
+      ]),
+      'quantity_details': dict({
+        'default_amount': 1.0,
+        'max_amount': 99.0,
+        'min_amount': 1.0,
+        'step_amount': 1.0,
+      }),
+      'root_category': 'Bier en wijn',
+      'sku': '361024PAK',
+      'subtitle': '6 x 30 CL',
+      'title': 'Hertog Jan Alcoholvrij Bier Fles 6 x 30 cl',
+    }),
+    dict({
+      'assortment_eligibility': dict({
+        'orderability_status': None,
+        'orderable': True,
+      }),
+      'availability': dict({
+        'availability': 'AVAILABLE',
+        'is_available': True,
+        'label': None,
+        'reason': None,
+      }),
+      'brand': None,
+      'categories': list([
+        dict({
+          'id': 'SG9',
+          'name': 'Koek, snoep, chocolade en chips',
+          'path': '/producten/koek,-snoep,-chocolade-en-chips/',
+        }),
+        dict({
+          'id': 'SG9HG3',
+          'name': 'Chips en popcorn',
+          'path': '/producten/koek,-snoep,-chocolade-en-chips/chips-en-popcorn/',
+        }),
+        dict({
+          'id': '1512726384406',
+          'name': 'Chips met een vormpje',
+          'path': '/producten/koek,-snoep,-chocolade-en-chips/chips-en-popcorn/chips-met-een-vormpje/',
+        }),
+      ]),
+      'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/12082026_1786557498063_1786557502168_8710398502506_1.png',
+      'in_assortment': None,
+      'link': '/producten/cheetos-nibb-it-sticks-naturel-chips-110-gr-170387ZK',
+      'price': dict({
+        'price': 249,
+        'price_per_unit': dict({
+          'price': 2264,
+          'unit': 'kg',
+        }),
+        'promo_price': None,
+      }),
+      'promotions': list([
+        dict({
+          'duration_text': 'ma 14 t/m zo 20 dec',
+          'end': datetime.datetime(2026, 12, 20, 23, 59, 59, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))),
+          'group': 'Week',
+          'id': '3023534',
+          'image': 'https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_73.png',
+          'is_kies_and_mix': False,
+          'max_promotion_quantity': 6,
+          'start': datetime.datetime(2026, 12, 14, 0, 1, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))),
+          'tags': list([
+            dict({
+              'inverse': False,
+              'text': '2 voor 2,99',
+            }),
+          ]),
+          'url': '/aanbiedingen/lays-of-cheetos/3023534',
+        }),
+      ]),
+      'quantity_details': dict({
+        'default_amount': 1.0,
+        'max_amount': 99.0,
+        'min_amount': 1.0,
+        'step_amount': 1.0,
+      }),
+      'root_category': 'Koek, snoep, chocolade en chips',
+      'sku': '170387ZK',
+      'subtitle': '110 Gram',
+      'title': 'Cheetos Nibb-it Sticks Naturel Chips 110 gr',
+    }),
+  ])
 # ---

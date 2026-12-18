@@ -238,6 +238,8 @@
             }),
             'promo_price': None,
           }),
+          'promotions': list([
+          ]),
           'quantity_details': dict({
             'default_amount': 1.0,
             'max_amount': 99.0,
@@ -410,6 +412,8 @@
             }),
             'promo_price': None,
           }),
+          'promotions': list([
+          ]),
           'quantity_details': dict({
             'default_amount': 1.0,
             'max_amount': 99.0,

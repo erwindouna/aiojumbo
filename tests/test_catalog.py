@@ -135,3 +135,13 @@ async def test_get_product_alternatives_unknown(aresponses: ResponsesMockServer)
     aresponses.add(HOST, PATH, "POST", _json('{"data": {"product": null}}'))
     async with CatalogMixin() as client:
         assert await client.get_product_alternatives("000000XXX") == []
+
+
+async def test_get_products_promotions(aresponses: ResponsesMockServer, snapshot: SnapshotAssertion) -> None:
+    """Test the promotions of products, with their labels as one text."""
+    aresponses.add(HOST, PATH, "POST", _json(load_fixtures("catalog_products_promotions.json")))
+    async with CatalogMixin() as client:
+        products = await client.get_products(["361024PAK", "170387ZK"])
+
+    assert products == snapshot
+    assert [product.promotions[0].text for product in products] == ["50% korting", "2 voor 2,99"]

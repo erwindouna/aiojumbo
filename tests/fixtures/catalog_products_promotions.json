@@ -1,0 +1,150 @@
+{
+  "data": {
+    "products": [
+      {
+        "sku": "361024PAK",
+        "title": "Hertog Jan Alcoholvrij Bier Fles 6 x 30 cl",
+        "subtitle": "6 x 30 CL",
+        "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/8725000654269_1791189742363_08725000654269_H1N1.png",
+        "link": "/producten/hertog-jan-alcoholvrij-bier-fles-6-x-30-cl-361024PAK",
+        "assortmentEligibility": {
+          "orderable": true
+        },
+        "availability": {
+          "availability": "AVAILABLE",
+          "isAvailable": true,
+          "reason": null
+        },
+        "price": {
+          "price": 529,
+          "promoPrice": 264,
+          "pricePerUnit": {
+            "price": 147,
+            "unit": "l"
+          }
+        },
+        "quantityDetails": {
+          "minAmount": 1.0,
+          "maxAmount": 99.0,
+          "stepAmount": 1.0,
+          "defaultAmount": 1.0
+        },
+        "rootCategory": "Bier en wijn",
+        "categories": [
+          {
+            "id": "SG11",
+            "name": "Bier en wijn",
+            "path": "/producten/bier-en-wijn/"
+          },
+          {
+            "id": "SG11HG2_9",
+            "name": "Alcoholvrij bier",
+            "path": "/producten/bier-en-wijn/alcoholvrij-bier/"
+          },
+          {
+            "id": "005235",
+            "name": "Pils 0.0",
+            "path": "/producten/bier-en-wijn/alcoholvrij-bier/pils-00/"
+          }
+        ],
+        "promotions": [
+          {
+            "id": "3023490",
+            "tags": [
+              {
+                "text": "50% korting",
+                "inverse": false
+              }
+            ],
+            "durationTexts": {
+              "shortTitle": "ma 14 t/m zo 20 dec"
+            },
+            "start": {
+              "iso": "2026-12-14T00:01:00+01:00"
+            },
+            "end": {
+              "iso": "2026-12-20T23:59:59+01:00"
+            },
+            "group": "Week",
+            "maxPromotionQuantity": 10,
+            "isKiesAndMix": false,
+            "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_16.png",
+            "url": "/aanbiedingen/alcoholvrije-bieren-van-hertog-jan-corona-leffe-of-tripel-karmeliet/3023490"
+          }
+        ]
+      },
+      {
+        "sku": "170387ZK",
+        "title": "Cheetos Nibb-it Sticks Naturel Chips 110 gr",
+        "subtitle": "110 Gram",
+        "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/12082026_1786557498063_1786557502168_8710398502506_1.png",
+        "link": "/producten/cheetos-nibb-it-sticks-naturel-chips-110-gr-170387ZK",
+        "assortmentEligibility": {
+          "orderable": true
+        },
+        "availability": {
+          "availability": "AVAILABLE",
+          "isAvailable": true,
+          "reason": null
+        },
+        "price": {
+          "price": 249,
+          "promoPrice": null,
+          "pricePerUnit": {
+            "price": 2264,
+            "unit": "kg"
+          }
+        },
+        "quantityDetails": {
+          "minAmount": 1.0,
+          "maxAmount": 99.0,
+          "stepAmount": 1.0,
+          "defaultAmount": 1.0
+        },
+        "rootCategory": "Koek, snoep, chocolade en chips",
+        "categories": [
+          {
+            "id": "SG9",
+            "name": "Koek, snoep, chocolade en chips",
+            "path": "/producten/koek,-snoep,-chocolade-en-chips/"
+          },
+          {
+            "id": "SG9HG3",
+            "name": "Chips en popcorn",
+            "path": "/producten/koek,-snoep,-chocolade-en-chips/chips-en-popcorn/"
+          },
+          {
+            "id": "1512726384406",
+            "name": "Chips met een vormpje",
+            "path": "/producten/koek,-snoep,-chocolade-en-chips/chips-en-popcorn/chips-met-een-vormpje/"
+          }
+        ],
+        "promotions": [
+          {
+            "id": "3023534",
+            "tags": [
+              {
+                "text": "2 voor 2,99",
+                "inverse": false
+              }
+            ],
+            "durationTexts": {
+              "shortTitle": "ma 14 t/m zo 20 dec"
+            },
+            "start": {
+              "iso": "2026-12-14T00:01:00+01:00"
+            },
+            "end": {
+              "iso": "2026-12-20T23:59:59+01:00"
+            },
+            "group": "Week",
+            "maxPromotionQuantity": 6,
+            "isKiesAndMix": false,
+            "image": "https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_73.png",
+            "url": "/aanbiedingen/lays-of-cheetos/3023534"
+          }
+        ]
+      }
+    ]
+  }
+}

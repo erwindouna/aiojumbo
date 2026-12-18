@@ -3,6 +3,18 @@
 _PRICE_FIELDS = "price { price promoPrice pricePerUnit { price unit } }"
 _QUANTITY_FIELDS = "quantityDetails { minAmount maxAmount stepAmount defaultAmount }"
 _CATEGORY_FIELDS = "rootCategory categories { id name path }"
+_PROMOTION_FIELDS = """promotions {
+      id
+      tags { text inverse }
+      durationTexts { shortTitle }
+      start { iso }
+      end { iso }
+      group
+      maxPromotionQuantity
+      isKiesAndMix
+      image
+      url
+    }"""
 
 # Product fields of a product card, as the app shows them in search results, alternatives and recipes
 PRODUCT_CARD_FIELDS = f"""
@@ -18,6 +30,7 @@ PRODUCT_CARD_FIELDS = f"""
     availability {{ availability isAvailable label reason }}
     {_PRICE_FIELDS}
     {_QUANTITY_FIELDS}
+    {_PROMOTION_FIELDS}
 """
 
 PRODUCTS = f"""
@@ -33,6 +46,7 @@ query Products($skus: [String!]!) {{
     {_PRICE_FIELDS}
     {_QUANTITY_FIELDS}
     {_CATEGORY_FIELDS}
+    {_PROMOTION_FIELDS}
   }}
 }}
 """
@@ -75,6 +89,7 @@ query productDetail($sku: String!) {{
     availability {{ availability isAvailable label reason }}
     {_PRICE_FIELDS}
     {_QUANTITY_FIELDS}
+    {_PROMOTION_FIELDS}
   }}
 }}
 """
