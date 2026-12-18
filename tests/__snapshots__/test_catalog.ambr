@@ -1,4 +1,114 @@
 # serializer version: 1
+# name: test_catalog[alternatives]
+  list([
+    dict({
+      'assortment_eligibility': dict({
+        'orderability_status': 'ORDERABLE',
+        'orderable': True,
+      }),
+      'availability': dict({
+        'availability': 'AVAILABLE',
+        'is_available': True,
+        'label': None,
+        'reason': None,
+      }),
+      'brand': 'Merkloos',
+      'categories': list([
+        dict({
+          'id': 'SG8',
+          'name': 'Zuivel, boter en eieren',
+          'path': '/producten/zuivel,-boter-en-eieren/',
+        }),
+        dict({
+          'id': 'SG8HG1_1',
+          'name': 'Verse melk',
+          'path': '/producten/zuivel,-boter-en-eieren/verse-melk/',
+        }),
+        dict({
+          'id': '1460967906576',
+          'name': 'Halfvolle melk',
+          'path': '/producten/zuivel,-boter-en-eieren/verse-melk/halfvolle-melk/',
+        }),
+      ]),
+      'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058724578_1789058732239_8717228611773_596.png',
+      'in_assortment': True,
+      'link': '/producten/halfvolle-melk-1-l-751918PAK',
+      'price': dict({
+        'price': 75,
+        'price_per_unit': dict({
+          'price': 75,
+          'unit': 'l',
+        }),
+        'promo_price': None,
+      }),
+      'promotions': list([
+      ]),
+      'quantity_details': dict({
+        'default_amount': 1.0,
+        'max_amount': 99.0,
+        'min_amount': 1.0,
+        'step_amount': 1.0,
+      }),
+      'root_category': 'Zuivel, boter en eieren',
+      'sku': '751918PAK',
+      'subtitle': '1 L',
+      'title': 'Halfvolle Melk 1 L',
+    }),
+    dict({
+      'assortment_eligibility': dict({
+        'orderability_status': 'ORDERABLE',
+        'orderable': True,
+      }),
+      'availability': dict({
+        'availability': 'AVAILABLE',
+        'is_available': True,
+        'label': None,
+        'reason': None,
+      }),
+      'brand': 'Jumbo',
+      'categories': list([
+        dict({
+          'id': 'SG8',
+          'name': 'Zuivel, boter en eieren',
+          'path': '/producten/zuivel,-boter-en-eieren/',
+        }),
+        dict({
+          'id': 'SG8HG1_1',
+          'name': 'Verse melk',
+          'path': '/producten/zuivel,-boter-en-eieren/verse-melk/',
+        }),
+        dict({
+          'id': '1460967906576',
+          'name': 'Halfvolle melk',
+          'path': '/producten/zuivel,-boter-en-eieren/verse-melk/halfvolle-melk/',
+        }),
+      ]),
+      'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/31032026_1774978373001_1774978383147_8717228611483_596.png',
+      'in_assortment': True,
+      'link': '/producten/jumbo-halfvolle-melk-1,5-l-753536PAK',
+      'price': dict({
+        'price': 179,
+        'price_per_unit': dict({
+          'price': 119,
+          'unit': 'l',
+        }),
+        'promo_price': None,
+      }),
+      'promotions': list([
+      ]),
+      'quantity_details': dict({
+        'default_amount': 1.0,
+        'max_amount': 99.0,
+        'min_amount': 1.0,
+        'step_amount': 1.0,
+      }),
+      'root_category': 'Zuivel, boter en eieren',
+      'sku': '753536PAK',
+      'subtitle': '1.5 L',
+      'title': 'Jumbo Halfvolle Melk 1,5 L',
+    }),
+  ])
+# ---
 # name: test_catalog[product]
   dict({
     'alcohol_by_volume': None,
@@ -55,6 +165,8 @@
       }),
       'promo_price': None,
     }),
+    'promotions': list([
+    ]),
     'quantity_details': dict({
       'default_amount': 1.0,
       'max_amount': 99.0,
@@ -84,6 +196,23 @@
         'reason': None,
       }),
       'brand': None,
+      'categories': list([
+        dict({
+          'id': 'SG8',
+          'name': 'Zuivel, boter en eieren',
+          'path': '/producten/zuivel,-boter-en-eieren/',
+        }),
+        dict({
+          'id': 'SG8HG7_1',
+          'name': 'Houdbare melk en chocolademelk',
+          'path': '/producten/zuivel,-boter-en-eieren/houdbare-melk-en-chocolademelk/',
+        }),
+        dict({
+          'id': '1461066920499',
+          'name': 'Halfvolle melk',
+          'path': '/producten/zuivel,-boter-en-eieren/houdbare-melk-en-chocolademelk/halfvolle-melk/',
+        }),
+      ]),
       'image': 'https://example.com/305425PAK.png',
       'in_assortment': None,
       'link': '/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK',
@@ -95,12 +224,15 @@
         }),
         'promo_price': None,
       }),
+      'promotions': list([
+      ]),
       'quantity_details': dict({
         'default_amount': 1.0,
         'max_amount': 99.0,
         'min_amount': 1.0,
         'step_amount': 1.0,
       }),
+      'root_category': 'Zuivel, boter en eieren',
       'sku': '305425PAK',
       'subtitle': '6 x 1 L',
       'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
@@ -139,6 +271,7 @@
           'reason': None,
         }),
         'brand': 'Jumbo',
+        'categories': None,
         'image': None,
         'in_assortment': True,
         'link': '/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK',
@@ -150,12 +283,15 @@
           }),
           'promo_price': None,
         }),
+        'promotions': list([
+        ]),
         'quantity_details': dict({
           'default_amount': 1.0,
           'max_amount': 99.0,
           'min_amount': 1.0,
           'step_amount': 1.0,
         }),
+        'root_category': 'Zuivel, boter en eieren',
         'sku': '305425PAK',
         'subtitle': '6 x 1 L',
         'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
@@ -208,6 +344,7 @@
           'reason': None,
         }),
         'brand': 'Jumbo',
+        'categories': None,
         'image': None,
         'in_assortment': True,
         'link': '/producten/jumbo-houdbare-halfvolle-melk-voordeelverpakking-6-x-1-l-305425PAK',
@@ -219,12 +356,15 @@
           }),
           'promo_price': None,
         }),
+        'promotions': list([
+        ]),
         'quantity_details': dict({
           'default_amount': 1.0,
           'max_amount': 99.0,
           'min_amount': 1.0,
           'step_amount': 1.0,
         }),
+        'root_category': 'Zuivel, boter en eieren',
         'sku': '305425PAK',
         'subtitle': '6 x 1 L',
         'title': 'Jumbo Houdbare Halfvolle Melk Voordeelverpakking 6 x 1 L',
@@ -265,4 +405,148 @@
       }),
     ]),
   })
+# ---
+# name: test_get_products_promotions
+  list([
+    dict({
+      'assortment_eligibility': dict({
+        'orderability_status': None,
+        'orderable': True,
+      }),
+      'availability': dict({
+        'availability': 'AVAILABLE',
+        'is_available': True,
+        'label': None,
+        'reason': None,
+      }),
+      'brand': None,
+      'categories': list([
+        dict({
+          'id': 'SG11',
+          'name': 'Bier en wijn',
+          'path': '/producten/bier-en-wijn/',
+        }),
+        dict({
+          'id': 'SG11HG2_9',
+          'name': 'Alcoholvrij bier',
+          'path': '/producten/bier-en-wijn/alcoholvrij-bier/',
+        }),
+        dict({
+          'id': '005235',
+          'name': 'Pils 0.0',
+          'path': '/producten/bier-en-wijn/alcoholvrij-bier/pils-00/',
+        }),
+      ]),
+      'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/8725000654269_1791189742363_08725000654269_H1N1.png',
+      'in_assortment': None,
+      'link': '/producten/hertog-jan-alcoholvrij-bier-fles-6-x-30-cl-361024PAK',
+      'price': dict({
+        'price': 529,
+        'price_per_unit': dict({
+          'price': 147,
+          'unit': 'l',
+        }),
+        'promo_price': 264,
+      }),
+      'promotions': list([
+        dict({
+          'duration_text': 'ma 14 t/m zo 20 dec',
+          'end': datetime.datetime(2026, 12, 20, 23, 59, 59, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))),
+          'group': 'Week',
+          'id': '3023490',
+          'image': 'https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_16.png',
+          'is_kies_and_mix': False,
+          'max_promotion_quantity': 10,
+          'start': datetime.datetime(2026, 12, 14, 0, 1, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))),
+          'tags': list([
+            dict({
+              'inverse': False,
+              'text': '50% korting',
+            }),
+          ]),
+          'url': '/aanbiedingen/alcoholvrije-bieren-van-hertog-jan-corona-leffe-of-tripel-karmeliet/3023490',
+        }),
+      ]),
+      'quantity_details': dict({
+        'default_amount': 1.0,
+        'max_amount': 99.0,
+        'min_amount': 1.0,
+        'step_amount': 1.0,
+      }),
+      'root_category': 'Bier en wijn',
+      'sku': '361024PAK',
+      'subtitle': '6 x 30 CL',
+      'title': 'Hertog Jan Alcoholvrij Bier Fles 6 x 30 cl',
+    }),
+    dict({
+      'assortment_eligibility': dict({
+        'orderability_status': None,
+        'orderable': True,
+      }),
+      'availability': dict({
+        'availability': 'AVAILABLE',
+        'is_available': True,
+        'label': None,
+        'reason': None,
+      }),
+      'brand': None,
+      'categories': list([
+        dict({
+          'id': 'SG9',
+          'name': 'Koek, snoep, chocolade en chips',
+          'path': '/producten/koek,-snoep,-chocolade-en-chips/',
+        }),
+        dict({
+          'id': 'SG9HG3',
+          'name': 'Chips en popcorn',
+          'path': '/producten/koek,-snoep,-chocolade-en-chips/chips-en-popcorn/',
+        }),
+        dict({
+          'id': '1512726384406',
+          'name': 'Chips met een vormpje',
+          'path': '/producten/koek,-snoep,-chocolade-en-chips/chips-en-popcorn/chips-met-een-vormpje/',
+        }),
+      ]),
+      'image': 'https://www.jumbo.com/dam-images/fit-in/360x360/Products/12082026_1786557498063_1786557502168_8710398502506_1.png',
+      'in_assortment': None,
+      'link': '/producten/cheetos-nibb-it-sticks-naturel-chips-110-gr-170387ZK',
+      'price': dict({
+        'price': 249,
+        'price_per_unit': dict({
+          'price': 2264,
+          'unit': 'kg',
+        }),
+        'promo_price': None,
+      }),
+      'promotions': list([
+        dict({
+          'duration_text': 'ma 14 t/m zo 20 dec',
+          'end': datetime.datetime(2026, 12, 20, 23, 59, 59, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))),
+          'group': 'Week',
+          'id': '3023534',
+          'image': 'https://www.jumbo.com/INTERSHOP/static/WFS/Jumbo-Grocery-Site/-/Jumbo-Grocery/nl_NL/Images_Aanbiedingen/2026/Weekaanbiedingen/Week%2051/Weekaanbiedingen-Week-51_73.png',
+          'is_kies_and_mix': False,
+          'max_promotion_quantity': 6,
+          'start': datetime.datetime(2026, 12, 14, 0, 1, tzinfo=datetime.timezone(datetime.timedelta(seconds=3600))),
+          'tags': list([
+            dict({
+              'inverse': False,
+              'text': '2 voor 2,99',
+            }),
+          ]),
+          'url': '/aanbiedingen/lays-of-cheetos/3023534',
+        }),
+      ]),
+      'quantity_details': dict({
+        'default_amount': 1.0,
+        'max_amount': 99.0,
+        'min_amount': 1.0,
+        'step_amount': 1.0,
+      }),
+      'root_category': 'Koek, snoep, chocolade en chips',
+      'sku': '170387ZK',
+      'subtitle': '110 Gram',
+      'title': 'Cheetos Nibb-it Sticks Naturel Chips 110 gr',
+    }),
+  ])
 # ---

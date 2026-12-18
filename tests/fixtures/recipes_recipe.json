@@ -1,0 +1,367 @@
+{
+  "data": {
+    "recipe": {
+      "id": "506082",
+      "title": "Lasagne met courgette en ricotta",
+      "time": 50,
+      "fullImageUrl": "https://static-images.jumbo.com/product_images/Recipe_506082-01_560x560_2.jpg",
+      "link": "/recepten/lasagne-met-courgette-en-ricotta-506082",
+      "author": {
+        "name": "magazine"
+      },
+      "rating": {
+        "count": 8,
+        "value": 4
+      },
+      "cookingTip": "",
+      "course": "hoofdgerecht",
+      "dishType": "vegetarisch",
+      "calories": 464,
+      "numberOfPersons": 2,
+      "description": "Met deze overheerlijke lasagne met courgette en ricotta waan je jezelf zo in de Italiaanse keuken. Dunne plakjes courgette, heerlijke ricotta en smaakvolle tomatensaus, gegarneerd met cheddar, maken deze lasagne perfect voor elk diner. Geschikt voor 4 personen.",
+      "instructions": [
+        "Verwarm de oven voor tot 200 °C. Vet de ovenschaal in.",
+        "Snijd de knoflook fijn. Verhit de olie in een grote koekenpan of hapjespan en fruit op laag vuur de knoflook 2 min. Voeg de passata toe en verwarm 3 min. Zet het vuur uit.",
+        "Maak linten van de courgette met een dunschiller. Rasp de cheddar en meng met de ricotta.",
+        "Verdeel 2 el tomatensaus over de bodem van de schaal. Verdeel er 3 lasagnebladen over. Verdeel er 1/5 van de tomatensaus, 1/5 deel van de courgetteplakjes en 1/5 van de ricotta over. Herhaal tot alles op is.",
+        "Bak in 30 min. gaar in de oven."
+      ],
+      "kitchenUtensils": [
+        {
+          "name": "ovenschaal (20 x 30 cm)"
+        }
+      ],
+      "nutritions": [
+        {
+          "name": "Energie",
+          "quantity": 464,
+          "unit": "kcal"
+        },
+        {
+          "name": "Koolhydraten",
+          "quantity": 49,
+          "unit": "g"
+        },
+        {
+          "name": "Eiwitten",
+          "quantity": 20,
+          "unit": "g"
+        },
+        {
+          "name": "Vet",
+          "quantity": 20,
+          "unit": "g"
+        }
+      ],
+      "labels": [
+        {
+          "label": "pasta",
+          "relativeUrl": "/recepten/pasta"
+        },
+        {
+          "label": "courgette",
+          "relativeUrl": "/recepten/groente/courgette"
+        },
+        {
+          "label": "ricotta",
+          "relativeUrl": "/recepten/pasta/lasagne/ricotta"
+        }
+      ],
+      "ingredients": [
+        {
+          "quantity": "2 tenen",
+          "name": "knoflook",
+          "quantityOfProductRequired": {
+            "amount": 1
+          },
+          "product": {
+            "sku": "82080NET",
+            "title": "Jumbo Knoflook 100 g",
+            "brand": "Jumbo",
+            "subtitle": null,
+            "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/82080NET-1692280619842.png",
+            "link": "/producten/jumbo-knoflook-100-g-82080NET",
+            "inAssortment": true,
+            "rootCategory": "Aardappelen, groente en fruit",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 119,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 1190,
+                "unit": "kg"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        },
+        {
+          "quantity": "1 el",
+          "name": "milde olijfolie",
+          "quantityOfProductRequired": {
+            "amount": 1
+          },
+          "product": {
+            "sku": "418264FLS",
+            "title": "Jumbo Olijfolie Mild 1 L",
+            "brand": "Jumbo",
+            "subtitle": "1 L",
+            "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/09082023_1691589353956_1691589363813_8718452541157_1.png",
+            "link": "/producten/jumbo-olijfolie-mild-1-l-418264FLS",
+            "inAssortment": true,
+            "rootCategory": "Conserven, soepen, sauzen, oliën",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 799,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 799,
+                "unit": "l"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        },
+        {
+          "quantity": "250 g",
+          "name": "passata",
+          "quantityOfProductRequired": {
+            "amount": 1
+          },
+          "product": {
+            "sku": "723887PAK",
+            "title": "Jumbo Tomaten Gezeefd Passata 500 g",
+            "brand": "Jumbo",
+            "subtitle": "500 g",
+            "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/17022026_1771338830912_1771338836267_8718452504435_1.png",
+            "link": "/producten/jumbo-tomaten-gezeefd-passata-500-g-723887PAK",
+            "inAssortment": true,
+            "rootCategory": "Wereldkeukens, kruiden, pasta en rijst",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 58,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 116,
+                "unit": "kg"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        },
+        {
+          "quantity": "1",
+          "name": "courgettes",
+          "quantityOfProductRequired": {
+            "amount": 1
+          },
+          "product": {
+            "sku": "302245STK",
+            "title": "Jumbo Courgette",
+            "brand": "Jumbo",
+            "subtitle": null,
+            "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/12122024_1734014722570_1734014725364_25003017_1.png",
+            "link": "/producten/jumbo-courgette-302245STK",
+            "inAssortment": true,
+            "rootCategory": "Aardappelen, groente en fruit",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 79,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 79,
+                "unit": "pieces"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        },
+        {
+          "quantity": "36 g",
+          "name": "cheddar (stukje)",
+          "quantityOfProductRequired": {
+            "amount": 1
+          },
+          "product": {
+            "sku": "711295STK",
+            "title": "Jumbo Cheddar Red Kaas 50+ ca. 125 g",
+            "brand": "Jumbo",
+            "subtitle": "0.129 kg",
+            "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/17102025_1760704398069_1760704405592_8718452967728_1.png",
+            "link": "/producten/jumbo-cheddar-red-kaas-50-ca-125-g-711295STK",
+            "inAssortment": true,
+            "rootCategory": "Vleeswaren, kaas en tapas",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 200,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 1600,
+                "unit": "kg"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        },
+        {
+          "quantity": "125 g",
+          "name": "Ricotta",
+          "quantityOfProductRequired": {
+            "amount": 1
+          },
+          "product": {
+            "sku": "630264BKR",
+            "title": "Jumbo Ricotta Fris & Mild 250 g ",
+            "brand": "Jumbo",
+            "subtitle": "250 g",
+            "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058483953_1789058492234_8718452797745_1.png",
+            "link": "/producten/jumbo-ricotta-fris-mild-250-g-630264BKR",
+            "inAssortment": true,
+            "rootCategory": "Vleeswaren, kaas en tapas",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 199,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 796,
+                "unit": "kg"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        },
+        {
+          "quantity": "125 g",
+          "name": "verse lasagnebladen",
+          "quantityOfProductRequired": {
+            "amount": 1
+          },
+          "product": {
+            "sku": "223009ZK",
+            "title": "Jumbo's Verse Eierpasta Lasagnebladen 250 g",
+            "brand": "Jumbo's",
+            "subtitle": "250 g",
+            "image": "https://www.jumbo.com/dam-images/fit-in/360x360/Products/10092026_1789058662397_1789058665052_8718452916566_1.png",
+            "link": "/producten/jumbo-s-verse-eierpasta-lasagnebladen-250-g-223009ZK",
+            "inAssortment": true,
+            "rootCategory": "Wereldkeukens, kruiden, pasta en rijst",
+            "assortmentEligibility": {
+              "orderable": true,
+              "orderabilityStatus": "ORDERABLE"
+            },
+            "availability": {
+              "availability": "AVAILABLE",
+              "isAvailable": true,
+              "label": null,
+              "reason": null
+            },
+            "price": {
+              "price": 249,
+              "promoPrice": null,
+              "pricePerUnit": {
+                "price": 996,
+                "unit": "kg"
+              }
+            },
+            "quantityDetails": {
+              "minAmount": 1.0,
+              "maxAmount": 99.0,
+              "stepAmount": 1.0,
+              "defaultAmount": 1.0
+            }
+          }
+        },
+        {
+          "quantity": "0.5",
+          "name": "ovenschaal (20 x 30 cm)",
+          "quantityOfProductRequired": null,
+          "product": null
+        }
+      ]
+    }
+  }
+}

@@ -37,6 +37,15 @@ def _capture(requests: list[dict[str, Any]], fixture: str) -> Any:
         ),
         pytest.param("get_product", {"sku": SKU}, "catalog_product_detail.json", "product", "productDetail", {"sku": SKU}, id="product"),
         pytest.param(
+            "get_product_alternatives",
+            {"sku": "498518PAK"},
+            "catalog_product_alternatives.json",
+            "product",
+            "GetProductAlternatives",
+            {"sku": "498518PAK"},
+            id="alternatives",
+        ),
+        pytest.param(
             "get_search_suggestions",
             {"terms": "melk"},
             "catalog_search_suggestions.json",
@@ -119,3 +128,20 @@ async def test_get_product_unknown(aresponses: ResponsesMockServer) -> None:
     aresponses.add(HOST, PATH, "POST", _json('{"data": {"product": null}}'))
     async with CatalogMixin() as client:
         assert await client.get_product("000000XXX") is None
+
+
+async def test_get_product_alternatives_unknown(aresponses: ResponsesMockServer) -> None:
+    """Test an unknown product has no alternatives."""
+    aresponses.add(HOST, PATH, "POST", _json('{"data": {"product": null}}'))
+    async with CatalogMixin() as client:
+        assert await client.get_product_alternatives("000000XXX") == []
+
+
+async def test_get_products_promotions(aresponses: ResponsesMockServer, snapshot: SnapshotAssertion) -> None:
+    """Test the promotions of products, with their labels as one text."""
+    aresponses.add(HOST, PATH, "POST", _json(load_fixtures("catalog_products_promotions.json")))
+    async with CatalogMixin() as client:
+        products = await client.get_products(["361024PAK", "170387ZK"])
+
+    assert products == snapshot
+    assert [product.promotions[0].text for product in products] == ["50% korting", "2 voor 2,99"]

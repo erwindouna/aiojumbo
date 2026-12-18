@@ -28,7 +28,25 @@
           "maxAmount": 99.0,
           "stepAmount": 1.0,
           "defaultAmount": 1.0
-        }
+        },
+        "rootCategory": "Zuivel, boter en eieren",
+        "categories": [
+          {
+            "id": "SG8",
+            "name": "Zuivel, boter en eieren",
+            "path": "/producten/zuivel,-boter-en-eieren/"
+          },
+          {
+            "id": "SG8HG7_1",
+            "name": "Houdbare melk en chocolademelk",
+            "path": "/producten/zuivel,-boter-en-eieren/houdbare-melk-en-chocolademelk/"
+          },
+          {
+            "id": "1461066920499",
+            "name": "Halfvolle melk",
+            "path": "/producten/zuivel,-boter-en-eieren/houdbare-melk-en-chocolademelk/halfvolle-melk/"
+          }
+        ]
       },
       {
         "sku": "000000XXX",
@@ -43,7 +61,9 @@
           "reason": "DELISTED"
         },
         "price": null,
-        "quantityDetails": null
+        "quantityDetails": null,
+        "rootCategory": null,
+        "categories": null
       }
     ]
   }

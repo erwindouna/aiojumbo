@@ -95,6 +95,18 @@ REMOVE_BASKET_LINES = (
     + BASKET_FRAGMENT
 )
 
+SWAP_BASKET_LINE = (
+    "mutation SwapBasketItem($input: SwapBasketLineInput!, "
+    + BASKET_VARIABLES
+    + """) {
+  swapBasketLine(input: $input) {"""
+    + BASKET_OR_ERROR
+    + """  }
+}
+"""
+    + BASKET_FRAGMENT
+)
+
 EMPTY_BASKET = """mutation EmptyBasket($type: BasketType!) {
   emptyBasket(type: $type) {
     ... on EmptyBasket { succeeded }

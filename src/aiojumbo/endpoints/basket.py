@@ -75,6 +75,15 @@ class BasketMixin(JumboClient):
             "RemoveBasketItems", queries.REMOVE_BASKET_LINES, "removeBasketLines", {"ids": line_ids, "type": basket_type}
         )
 
+    async def swap_basket_line(self, line_id: str, sku: str, quantity: int = 1, *, basket_type: BasketType = BasketType.ECOMMERCE) -> Basket:
+        """Replace the product of a basket line by another product, such as an alternative, and return the basket."""
+        return await self._basket_mutation(
+            "SwapBasketItem",
+            queries.SWAP_BASKET_LINE,
+            "swapBasketLine",
+            {"lineId": line_id, "newItem": {"sku": sku, "quantity": quantity}, "type": basket_type},
+        )
+
     async def empty_basket(self, basket_type: BasketType = BasketType.ECOMMERCE) -> None:
         """Remove everything from the basket; for the basket of an order that is being changed this drops the changes."""
         data = await self._graphql("basket", "EmptyBasket", queries.EMPTY_BASKET, {"type": basket_type}, authenticated=True)
