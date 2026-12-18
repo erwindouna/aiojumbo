@@ -106,6 +106,21 @@
             "substituteFor": "498517PAK"
           },
           "details": null
+        },
+        {
+          "lineNumber": 3,
+          "sku": "498517PAK",
+          "quantity": 1,
+          "orderedQuantity": 1,
+          "pickedQuantity": 0,
+          "unit": "pieces",
+          "linePriceExDiscount": null,
+          "linePriceIncDiscount": null,
+          "substitution": {
+            "substitutedBy": ["498518PAK"],
+            "substituteFor": null
+          },
+          "details": null
         }
       ],
       "progress": {

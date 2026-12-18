@@ -284,6 +284,23 @@
         }),
         'unit': 'pieces',
       }),
+      dict({
+        'details': None,
+        'line_number': 3,
+        'line_price_ex_discount': None,
+        'line_price_inc_discount': None,
+        'ordered_quantity': 1.0,
+        'picked_quantity': 0.0,
+        'quantity': 1.0,
+        'sku': '498517PAK',
+        'substitution': dict({
+          'substitute_for': None,
+          'substituted_by': list([
+            '498518PAK',
+          ]),
+        }),
+        'unit': 'pieces',
+      }),
     ]),
     'order_id': '1234567',
     'payment_link': dict({
@@ -434,6 +451,23 @@
         'substitution': dict({
           'substitute_for': '498517PAK',
           'substituted_by': None,
+        }),
+        'unit': 'pieces',
+      }),
+      dict({
+        'details': None,
+        'line_number': 3,
+        'line_price_ex_discount': None,
+        'line_price_inc_discount': None,
+        'ordered_quantity': 1.0,
+        'picked_quantity': 0.0,
+        'quantity': 1.0,
+        'sku': '498517PAK',
+        'substitution': dict({
+          'substitute_for': None,
+          'substituted_by': list([
+            '498518PAK',
+          ]),
         }),
         'unit': 'pieces',
       }),
